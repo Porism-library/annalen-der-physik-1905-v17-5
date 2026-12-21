@@ -1,0 +1,76 @@
+entry: einstein-1905
+decisions:
+  - pdf_page: 116
+    pdf_pages: [116, 131]
+    where: "Part I / II headings and the §§ 1–10 subsection headings"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The printed labels I., II. and § 1. to § 10. are already kept in <!-- Original: --> comments before each division, as the standing numbering rule asks. PreTeXt's own division counters cannot print one § run across two sections. Recorded in conventions.md (new rule: printed numbers)."
+  - pdf_page: 120
+    pdf_pages: [120, 127, 133]
+    where: "footnotes on pages 896, 903, 909, each printed 1)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The printed footnote numbers are kept in <!-- Original: footnote 1, page N --> comments. PreTeXt numbers footnotes itself and cannot restart them on each printed page. Covered by the same new rule on printed numbers."
+  - pdf_page: 123
+    pdf_pages: [123, 124]
+    where: "§ 3, 'relativ zum Anfangs- / punkt von k' across the page turn 899/900"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The word was left split ('Anfangs- punkt'). It is now joined as Anfangs<!-- page 900 -->punkt. New rule in conventions.md: words broken at a page turn are joined with the page comment inside the word."
+  - pdf_page: 125
+    where: "§ 3, after the four equations of the twice-applied transformation: 'Da die Beziehungen zwischen …'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "On the page, 'Da die Beziehungen' is indented and starts a new paragraph. The <p> is now closed after the display and a new one opened."
+  - pdf_page: 128
+    pdf_pages: [128, 129]
+    where: "§ 4, 'gegenüber der un- / bewegt gebliebenen' across the page turn 904/905"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Joined as un<!-- page 905 -->bewegt (new page-turn rule)."
+  - pdf_page: 135
+    pdf_pages: [135, 136]
+    where: "§ 7, 'für beliebige Geschwindig- / keiten' across the page turn 911/912"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Joined as Geschwindig<!-- page 912 -->keiten (new page-turn rule)."
+  - pdf_page: 138
+    where: "§ 8, 'im letzten Paragraph'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "This refers to § 7, a division of this same entry. The printed words are now wrapped in <xref ref=\"einstein-1905-sec-7\" text=\"custom\">. Recorded in conventions.md (new rule: references in words)."
+  - pdf_page: 138
+    where: "§ 8, 'durch die Größen A, cos φ, v'"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: fixed
+    note: "At the same 300-dpi zoom the glyph matches the pointed ν of ν' = ν in the display below. It lacks the curl and the round base of the v in v/V. The quantity is the frequency. Changed to \\nu, and the comment now says what the page shows. The transcriber's earlier comment reported a round base at 1200 dpi, which this tool cannot reach. A proofreader with a higher-resolution scan may want to confirm."
+  - pdf_page: 141
+    pdf_pages: [141, 142]
+    where: "§ 10, 'sich im Koordinaten- / sprung befinde' across the page turn 917/918"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The page does print 'Koordinaten-' / 'sprung', a misprint for Koordinatenursprung. It is now joined (new page-turn rule) and kept as printed, with an 'As printed' comment."
+  - pdf_page: 143
+    where: "§ 10, page 919, third line of the rewritten (A): μβ^? d²z/dt²"
+    reviewers: [claude, codex]
+    severity: meaning
+    verdict: question
+    note: "Line 3's exponent has the same shape as line 1's (β³), and line 2's (β²) looks different. But the shape does not decide it here. On PDF 141 the exponent 2 of d²x/dt² and d²z/dt² (certainly 2) shows the same 3-like shape in the x and z lines, while the y line shows the flat 2. PDF 143 has the identical pattern in its d² numerators. The transcription keeps β², which the transverse mass derived below requires, with its existing comment. A person must decide from a sharper scan or another copy whether the page prints β² or a misprinted β³. If it is β³, keep it as printed with an 'As printed' comment. Recorded in conventions.md (new rule: small superscript 2/3)."
+  - pdf_page: 144
+    pdf_pages: [144, 145]
+    where: "§ 10, item 2, 'durchlaufenen Potential- / differenz' across the page turn 920/921"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Joined as Potential<!-- page 921 -->differenz (new page-turn rule)."
+summary: "I fixed eight findings: five words left split at page turns (one of them the printed misprint 'Koordinaten-sprung', now commented), a missed paragraph break, an xref for 'im letzten Paragraph', and v read as ν on PDF 138. I rejected two requests about numbering that PreTeXt cannot reproduce and the comments already record. The β² versus β³ exponent on PDF 143 is left as a question, because in this scan's type a 2 can look like a 3."

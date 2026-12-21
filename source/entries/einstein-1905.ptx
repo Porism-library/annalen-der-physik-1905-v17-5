@@ -220,9 +220,7 @@
                 <md>
                     \xi = aV\left(t - \frac{v}{V^2 - v^2}\,x'\right).
                 </md>
-                Nun bewegt sich aber der Lichtstrahl relativ zum Anfangs-
-                <!-- page 900 (PDF 124) -->
-                punkt von <m>k</m> im ruhenden System gemessen mit der Geschwindigkeit <m>V - v</m>, so daß gilt:
+                Nun bewegt sich aber der Lichtstrahl relativ zum Anfangs<!-- page 900 (PDF 124) -->punkt von <m>k</m> im ruhenden System gemessen mit der Geschwindigkeit <m>V - v</m>, so daß gilt:
                 <md>
                     \frac{x'}{V - v} = t\,.
                 </md>
@@ -292,6 +290,8 @@
                     <mrow>y' \amp = \varphi(-v)\,\eta \amp \amp = \varphi(v)\,\varphi(-v)\,y\,,</mrow>
                     <mrow>z' \amp = \varphi(-v)\,\zeta \amp \amp = \varphi(v)\,\varphi(-v)\,z\,.</mrow>
                 </md>
+            </p>
+            <p>
                 Da die Beziehungen zwischen <m>x', y', z'</m> und <m>x, y, z</m> die Zeit <m>t</m> nicht enthalten, so ruhen die Systeme <m>K</m> und <m>K'</m> gegeneinander,
                 <!-- page 902 (PDF 126) -->
                 und es ist klar, daß die Transformation von <m>K</m> auf <m>K'</m> die identische Transformation sein muß. Es ist also:
@@ -385,9 +385,7 @@
                 Man sieht sofort, daß dies Resultat auch dann noch gilt, wenn die Uhr in einer beliebigen polygonalen Linie sich von <m>A</m> nach <m>B</m> bewegt, und zwar auch dann, wenn die Punkte <m>A</m> und <m>B</m> zusammenfallen.
             </p>
             <p>
-                Nimmt man an, daß das für eine polygonale Linie bewiesene Resultat auch für eine stetig gekrümmte Kurve gelte, so erhält man den Satz: Befinden sich in <m>A</m> zwei synchron gehende Uhren und bewegt man die eine derselben auf einer geschlossenen Kurve mit konstanter Geschwindigkeit, bis sie wieder nach <m>A</m> zurückkommt, was <m>t</m> Sek. dauern möge, so geht die letztere Uhr bei ihrer Ankunft in <m>A</m> gegenüber der un-
-                <!-- page 905 (PDF 129) -->
-                bewegt gebliebenen um <m>\tfrac{1}{2}t(v/V)^2</m> Sek. nach. Man schließt daraus, daß eine am Erdäquator befindliche Unruhuhr um einen sehr kleinen Betrag langsamer laufen muß als eine genau gleich beschaffene, sonst gleichen Bedingungen unterworfene, an einem Erdpole befindliche Uhr.
+                Nimmt man an, daß das für eine polygonale Linie bewiesene Resultat auch für eine stetig gekrümmte Kurve gelte, so erhält man den Satz: Befinden sich in <m>A</m> zwei synchron gehende Uhren und bewegt man die eine derselben auf einer geschlossenen Kurve mit konstanter Geschwindigkeit, bis sie wieder nach <m>A</m> zurückkommt, was <m>t</m> Sek. dauern möge, so geht die letztere Uhr bei ihrer Ankunft in <m>A</m> gegenüber der un<!-- page 905 (PDF 129) -->bewegt gebliebenen um <m>\tfrac{1}{2}t(v/V)^2</m> Sek. nach. Man schließt daraus, daß eine am Erdäquator befindliche Unruhuhr um einen sehr kleinen Betrag langsamer laufen muß als eine genau gleich beschaffene, sonst gleichen Bedingungen unterworfene, an einem Erdpole befindliche Uhr.
             </p>
         </subsection>
 
@@ -586,9 +584,7 @@
                 <md>
                     \nu' = \nu\,\frac{1 - \cos\varphi\,\frac{v}{V}}{\sqrt{1 - \left(\frac{v}{V}\right)^2}}\,.
                 </md>
-                Dies ist das Doppelersche Prinzip für beliebige Geschwindig-
-                <!-- page 912 (PDF 136) -->
-                keiten. Für <m>\varphi = 0</m> nimmt die Gleichung die übersichtliche Form an:
+                Dies ist das Doppelersche Prinzip für beliebige Geschwindig<!-- page 912 (PDF 136) -->keiten. Für <m>\varphi = 0</m> nimmt die Gleichung die übersichtliche Form an:
                 <md>
                     \nu' = \nu\sqrt{\frac{1 - \frac{v}{V}}{1 + \frac{v}{V}}}\,.
                 </md>
@@ -653,11 +649,11 @@
                 Es ist bemerkenswert, daß die Energie und die Frequenz eines Lichtkomplexes sich nach demselben Gesetze mit dem Bewegungszustande des Beobachters ändern.
             </p>
             <p>
-                Es sei nun die Koordinatenebene <m>\xi = 0</m> eine vollkommen spiegelnde Fläche, an welcher die im letzten Paragraph betrachteten ebenen Wellen reflektiert werden. Wir fragen nach dem auf die spiegelnde Fläche ausgeübten Lichtdruck und nach der Richtung, Frequenz und Intensität des Lichtes nach der Reflexion.
+                Es sei nun die Koordinatenebene <m>\xi = 0</m> eine vollkommen spiegelnde Fläche, an welcher die im <xref ref="einstein-1905-sec-7" text="custom">letzten Paragraph</xref> betrachteten ebenen Wellen reflektiert werden. Wir fragen nach dem auf die spiegelnde Fläche ausgeübten Lichtdruck und nach der Richtung, Frequenz und Intensität des Lichtes nach der Reflexion.
             </p>
             <p>
-                <!-- The third quantity is the frequency, but its glyph here (zoomed at 1200 dpi) has the round bottom of Latin v, not the pointed ν of the displays below; transcribed by shape. See notes. -->
-                Das einfallende Licht sei durch die Größen <m>A, \cos\varphi, v</m> (auf das System <m>K</m> bezogen) definiert. Von <m>k</m> aus betrachtet sind die entsprechenden Größen:
+                <!-- The third quantity is the frequency: compared at the same zoom, its glyph matches the ν of ν' = ν in the display below, not the curled v of v/V. -->
+                Das einfallende Licht sei durch die Größen <m>A, \cos\varphi, \nu</m> (auf das System <m>K</m> bezogen) definiert. Von <m>k</m> aus betrachtet sind die entsprechenden Größen:
                 <md>
                     <mrow>A' \amp = A\,\frac{1 - \frac{v}{V}\cos\varphi}{\sqrt{1 - \left(\frac{v}{V}\right)^2}}\,,</mrow>
                     <mrow>\cos\varphi' \amp = \frac{\cos\varphi - \frac{v}{V}}{1 - \frac{v}{V}\cos\varphi}\,,</mrow>
@@ -752,9 +748,7 @@
                 Es besitze nun zweitens das Elektron in einer gewissen Zeitepoche die Geschwindigkeit <m>v</m>. Wir suchen das Gesetz, nach welchem sich das Elektron im unmittelbar darauf folgenden Zeitteilchen bewegt.
             </p>
             <p>
-                Ohne die Allgemeinheit der Betrachtung zu beeinflussen, können und wollen wir annehmen, daß das Elektron in dem Momente, wo wir es ins Auge fassen, sich im Koordinaten-
-                <!-- page 918 (PDF 142) -->
-                sprung befinde und sich längs der <m>X</m>-Achse des Systems <m>K</m> mit der Geschwindigkeit <m>v</m> bewege. Es ist dann einleuchtend, daß das Elektron im genannten Momente (<m>t = 0</m>) relativ zu einem längs der <m>X</m>-Achse mit der konstanten Geschwindigkeit <m>v</m> parallelbewegten Koordinatensystem <m>k</m> ruht.
+                Ohne die Allgemeinheit der Betrachtung zu beeinflussen, können und wollen wir annehmen, daß das Elektron in dem Momente, wo wir es ins Auge fassen, sich im Koordinaten<!-- page 918 (PDF 142) -->sprung<!-- As printed: "Koordinaten-" at the foot of page 917, "sprung" at the head of 918; Koordinatenursprung is meant. --> befinde und sich längs der <m>X</m>-Achse des Systems <m>K</m> mit der Geschwindigkeit <m>v</m> bewege. Es ist dann einleuchtend, daß das Elektron im genannten Momente (<m>t = 0</m>) relativ zu einem längs der <m>X</m>-Achse mit der konstanten Geschwindigkeit <m>v</m> parallelbewegten Koordinatensystem <m>k</m> ruht.
             </p>
             <p>
                 Aus der oben gemachten Voraussetzung in Verbindung mit dem Relativitätsprinzip ist klar, daß sich das Elektron in der unmittelbar folgenden Zeit (für kleine Werte von <m>t</m>) vom System <m>k</m> aus betrachtet nach den Gleichungen bewegt:
@@ -840,9 +834,7 @@
                     </li>
                     <li>
                         <p>
-                            Aus der Ableitung für die kinetische Energie des Elektrons folgt, daß zwischen der durchlaufenen Potential-
-                            <!-- page 921 (PDF 145) -->
-                            differenz und der erlangten Geschwindigkeit <m>v</m> des Elektrons die Beziehung gelten muß:
+                            Aus der Ableitung für die kinetische Energie des Elektrons folgt, daß zwischen der durchlaufenen Potential<!-- page 921 (PDF 145) -->differenz und der erlangten Geschwindigkeit <m>v</m> des Elektrons die Beziehung gelten muß:
                             <md>
                                 P = \int X\,dx = \frac{\mu}{\varepsilon}\,V^2\left\{\frac{1}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} - 1\right\}.
                             </md>
