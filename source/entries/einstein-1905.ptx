@@ -2,7 +2,878 @@
 <!-- Original: 3. Zur Elektrodynamik bewegter Körper -->
 <chapter xml:id="einstein-1905" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Zur Elektrodynamik bewegter Körper</title>
+    <author>A. Einstein</author>
+
+    <introduction>
+    <!-- page 891 (PDF 115) -->
     <p>
-        Not yet transcribed (printed pages 891-921).
+        Daß die Elektrodynamik Maxwells <mdash/> wie dieselbe gegenwärtig aufgefaßt zu werden pflegt <mdash/> in ihrer Anwendung auf bewegte Körper zu Asymmetrien führt, welche den Phänomenen nicht anzuhaften scheinen, ist bekannt. Man denke z. B. an die elektrodynamische Wechselwirkung zwischen einem Magneten und einem Leiter. Das beobachtbare Phänomen hängt hier nur ab von der Relativbewegung von Leiter und Magnet, während nach der üblichen Auffassung die beiden Fälle, daß der eine oder der andere dieser Körper der bewegte sei, streng voneinander zu trennen sind. Bewegt sich nämlich der Magnet und ruht der Leiter, so entsteht in der Umgebung des Magneten ein elektrisches Feld von gewissem Energiewerte, welches an den Orten, wo sich Teile des Leiters befinden, einen Strom erzeugt. Ruht aber der Magnet und bewegt sich der Leiter, so entsteht in der Umgebung des Magneten kein elektrisches Feld, dagegen im Leiter eine elektromotorische Kraft, welcher an sich keine Energie entspricht, die aber <mdash/> Gleichheit der Relativbewegung bei den beiden ins Auge gefaßten Fällen vorausgesetzt <mdash/> zu elektrischen Strömen von derselben Größe und demselben Verlaufe Veranlassung gibt, wie im ersten Falle die elektrischen Kräfte.
     </p>
+    <p>
+        Beispiele ähnlicher Art, sowie die mißlungenen Versuche, eine Bewegung der Erde relativ zum <q>Lichtmedium</q> zu konstatieren, führen zu der Vermutung, daß dem Begriffe der absoluten Ruhe nicht nur in der Mechanik, sondern auch in der Elektrodynamik keine Eigenschaften der Erscheinungen entsprechen, sondern daß vielmehr für alle Koordinatensysteme, für welche die mechanischen Gleichungen gelten, auch die gleichen elektrodynamischen und optischen Gesetze gelten, wie dies für die Größen erster Ordnung bereits erwiesen ist. Wir wollen diese Vermutung (deren Inhalt im folgenden <q>Prinzip der Relativität</q> genannt werden wird) zur Voraussetzung erheben und außerdem die mit ihm nur scheinbar unverträgliche
+        <!-- page 892 (PDF 116) -->
+        Voraussetzung einführen, daß sich das Licht im leeren Raume stets mit einer bestimmten, vom Bewegungszustande des emittierenden Körpers unabhängigen Geschwindigkeit <m>V</m> fortpflanze. Diese beiden Voraussetzungen genügen, um zu einer einfachen und widerspruchsfreien Elektrodynamik bewegter Körper zu gelangen unter Zugrundelegung der Maxwellschen Theorie für ruhende Körper. Die Einführung eines <q>Lichtäthers</q> wird sich insofern als überflüssig erweisen, als nach der zu entwickelnden Auffassung weder ein mit besonderen Eigenschaften ausgestatteter <q>absolut ruhender Raum</q> eingeführt, noch einem Punkte des leeren Raumes, in welchem elektromagnetische Prozesse stattfinden, ein Geschwindigkeitsvektor zugeordnet wird.
+    </p>
+    <p>
+        Die zu entwickelnde Theorie stützt sich <mdash/> wie jede andere Elektrodynamik <mdash/> auf die Kinematik des starren Körpers, da die Aussagen einer jeden Theorie Beziehungen zwischen starren Körpern (Koordinatensystemen), Uhren und elektromagnetischen Prozessen betreffen. Die nicht genügende Berücksichtigung dieses Umstandes ist die Wurzel der Schwierigkeiten, mit denen die Elektrodynamik bewegter Körper gegenwärtig zu kämpfen hat.
+    </p>
+    </introduction>
+
+    <!-- Original: I. Kinematischer Teil -->
+    <section xml:id="einstein-1905-part-kinematic">
+        <title>Kinematischer Teil</title>
+
+        <!-- Original: § 1. -->
+        <subsection xml:id="einstein-1905-sec-1">
+            <title>Definition der Gleichzeitigkeit</title>
+            <p>
+                Es liege ein Koordinatensystem vor, in welchem die Newtonschen mechanischen Gleichungen gelten. Wir nennen dies Koordinatensystem zur sprachlichen Unterscheidung von später einzuführenden Koordinatensystemen und zur Präzisierung der Vorstellung das <q>ruhende System</q>.
+            </p>
+            <p>
+                Ruht ein materieller Punkt relativ zu diesem Koordinatensystem, so kann seine Lage relativ zu letzterem durch starre Maßstäbe unter Benutzung der Methoden der euklidischen Geometrie bestimmt und in kartesischen Koordinaten ausgedrückt werden.
+            </p>
+            <p>
+                Wollen wir die <em>Bewegung</em> eines materiellen Punktes beschreiben, so geben wir die Werte seiner Koordinaten in Funktion der Zeit. Es ist nun wohl im Auge zu behalten, daß eine derartige mathematische Beschreibung erst dann einen physikalischen Sinn hat, wenn man sich vorher darüber klar geworden ist, was hier unter <q>Zeit</q> verstanden wird.
+                <!-- page 893 (PDF 117) -->
+                Wir haben zu berücksichtigen, daß alle unsere Urteile, in welchen die Zeit eine Rolle spielt, immer Urteile über <em>gleichzeitige Ereignisse</em> sind. Wenn ich z. B. sage: <q>Jener Zug kommt hier um 7 Uhr an,</q> so heißt dies etwa: <q>Das Zeigen des kleinen Zeigers meiner Uhr auf 7 und das Ankommen des Zuges sind gleichzeitige Ereignisse.</q><!-- Original: footnote 1, page 893 --><fn xml:id="einstein-1905-fn-simultaneity">Die Ungenauigkeit, welche in dem Begriffe der Gleichzeitigkeit zweier Ereignisse an (annähernd) demselben Orte steckt und gleichfalls durch eine Abstraktion überbrückt werden muß, soll hier nicht erörtert werden.</fn>
+            </p>
+            <p>
+                Es könnte scheinen, daß alle die Definition der <q>Zeit</q> betreffenden Schwierigkeiten dadurch überwunden werden könnten, daß ich an Stelle der <q>Zeit</q> die <q>Stellung des kleinen Zeigers meiner Uhr</q> setze. Eine solche Definition genügt in der Tat, wenn es sich darum handelt, eine Zeit zu definieren ausschließlich für den Ort, an welchem sich die Uhr eben befindet; die Definition genügt aber nicht mehr, sobald es sich darum handelt, an verschiedenen Orten stattfindende Ereignisreihen miteinander zeitlich zu verknüpfen, oder <mdash/> was auf dasselbe hinausläuft <mdash/> Ereignisse zeitlich zu werten, welche in von der Uhr entfernten Orten stattfinden.
+            </p>
+            <p>
+                Wir könnten uns allerdings damit begnügen, die Ereignisse dadurch zeitlich zu werten, daß ein samt der Uhr im Koordinatenursprung befindlicher Beobachter jedem von einem zu wertenden Ereignis Zeugnis gebenden, durch den leeren Raum zu ihm gelangenden Lichtzeichen die entsprechende Uhrzeigerstellung zuordnet. Eine solche Zuordnung bringt aber den Übelstand mit sich, daß sie vom Standpunkte des mit der Uhr versehenen Beobachters nicht unabhängig ist, wie wir durch die Erfahrung wissen. Zu einer weit praktischeren Festsetzung gelangen wir durch folgende Betrachtung.
+            </p>
+            <p>
+                Befindet sich im Punkte <m>A</m> des Raumes eine Uhr, so kann ein in <m>A</m> befindlicher Beobachter die Ereignisse in der unmittelbaren Umgebung von <m>A</m> zeitlich werten durch Aufsuchen der mit diesen Ereignissen gleichzeitigen Uhrzeigerstellungen. Befindet sich auch im Punkte <m>B</m> des Raumes eine Uhr <mdash/> wir wollen hinzufügen, <q>eine Uhr von genau derselben Beschaffenheit wie die in <m>A</m> befindliche</q> <mdash/> so ist auch eine zeitliche Wertung der Ereignisse in der unmittelbaren Umgebung von
+                <!-- page 894 (PDF 118) -->
+                <m>B</m> durch einen in <m>B</m> befindlichen Beobachter möglich. Es ist aber ohne weitere Festsetzung nicht möglich, ein Ereignis in <m>A</m> mit einem Ereignis in <m>B</m> zeitlich zu vergleichen; wir haben bisher nur eine <q><m>A</m>-Zeit</q> und eine <q><m>B</m>-Zeit</q>, aber keine für <m>A</m> und <m>B</m> gemeinsame <q>Zeit</q> definiert. Die letztere Zeit kann nun definiert werden, indem man <em>durch Definition</em> festsetzt, daß die <q>Zeit</q>, welche das Licht braucht, um von <m>A</m> nach <m>B</m> zu gelangen, gleich ist der <q>Zeit</q>, welche es braucht, um von <m>B</m> nach <m>A</m> zu gelangen. Es gehe nämlich ein Lichtstrahl zur <q><m>A</m>-Zeit</q> <m>t_A</m> von <m>A</m> nach <m>B</m> ab, werde zur <q><m>B</m>-Zeit</q> <m>t_B</m> in <m>B</m> gegen <m>A</m> zu reflektiert und gelange zur <q><m>A</m>-Zeit</q> <m>t'_A</m> nach <m>A</m> zurück. Die beiden Uhren laufen definitionsgemäß synchron, wenn
+                <md>
+                    t_B - t_A = t'_A - t_B.
+                </md>
+            </p>
+            <p>
+                Wir nehmen an, daß diese Definition des Synchronismus in widerspruchsfreier Weise möglich sei, und zwar für beliebig viele Punkte, daß also allgemein die Beziehungen gelten:
+                <ol marker="1.">
+                    <li>
+                        <p>
+                            Wenn die Uhr in <m>B</m> synchron mit der Uhr in <m>A</m> läuft, so läuft die Uhr in <m>A</m> synchron mit der Uhr in <m>B</m>.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Wenn die Uhr in <m>A</m> sowohl mit der Uhr in <m>B</m> als auch mit der Uhr in <m>C</m> synchron läuft, so laufen auch die Uhren in <m>B</m> und <m>C</m> synchron relativ zueinander.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+            <p>
+                Wir haben so unter Zuhilfenahme gewisser (gedachter) physikalischer Erfahrungen festgelegt, was unter synchron laufenden, an verschiedenen Orten befindlichen, ruhenden Uhren zu verstehen ist und damit offenbar eine Definition von <q>gleichzeitig</q> und <q>Zeit</q> gewonnen. Die <q>Zeit</q> eines Ereignisses ist die mit dem Ereignis gleichzeitige Angabe einer am Orte des Ereignisses befindlichen, ruhenden Uhr, welche mit einer bestimmten, ruhenden Uhr, und zwar für alle Zeitbestimmungen mit der nämlichen Uhr, synchron läuft.
+            </p>
+            <p>
+                Wir setzen noch der Erfahrung gemäß fest, daß die Größe
+                <md>
+                    \frac{2\,\overline{AB}}{t'_A - t_A} = V
+                </md>
+                eine universelle Konstante (die Lichtgeschwindigkeit im leeren Raume) sei.
+            </p>
+            <p>
+                Wesentlich ist, daß wir die Zeit mittels im ruhenden System
+                <!-- page 895 (PDF 119) -->
+                ruhender Uhren definiert haben; wir nennen die eben definierte Zeit wegen dieser Zugehörigkeit zum ruhenden System <q>die Zeit des ruhenden Systems</q>.
+            </p>
+        </subsection>
+
+        <!-- Original: § 2. -->
+        <subsection xml:id="einstein-1905-sec-2">
+            <title>Über die Relativität von Längen und Zeiten</title>
+            <p>
+                Die folgenden Überlegungen stützen sich auf das Relativitätsprinzip und auf das Prinzip der Konstanz der Lichtgeschwindigkeit, welche beiden Prinzipien wir folgendermaßen definieren.
+                <ol marker="1.">
+                    <li>
+                        <p>
+                            Die Gesetze, nach denen sich die Zustände der physikalischen Systeme ändern, sind unabhängig davon, auf welches von zwei relativ zueinander in gleichförmiger Translationsbewegung befindlichen Koordinatensystemen diese Zustandsänderungen bezogen werden.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Jeder Lichtstrahl bewegt sich im <q>ruhenden</q> Koordinatensystem mit der bestimmten Geschwindigkeit <m>V</m>, unabhängig davon, ob dieser Lichtstrahl von einem ruhenden oder bewegten Körper emittiert ist. Hierbei ist
+                            <md>
+                                \text{Geschwindigkeit} = \frac{\text{Lichtweg}}{\text{Zeitdauer}}\,,
+                            </md>
+                            wobei <q>Zeitdauer</q> im Sinne der Definition des <xref ref="einstein-1905-sec-1" text="custom">§ 1</xref> aufzufassen ist.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+            <p>
+                Es sei ein ruhender starrer Stab gegeben; derselbe besitze, mit einem ebenfalls ruhenden Maßstabe gemessen, die Länge <m>l</m>. Wir denken uns nun die Stabachse in die <m>X</m>-Achse des ruhenden Koordinatensystems gelegt und dem Stabe hierauf eine gleichförmige Paralleltranslationsbewegung (Geschwindigkeit <m>v</m>) längs der <m>X</m>-Achse im Sinne der wachsenden <m>x</m> erteilt. Wir fragen nun nach der Länge des <em>bewegten</em> Stabes, welche wir uns durch folgende zwei Operationen ermittelt denken:
+                <ol marker="a)">
+                    <li xml:id="einstein-1905-operation-a">
+                        <p>
+                            Der Beobachter bewegt sich samt dem vorher genannten Maßstabe mit dem auszumessenden Stabe und mißt direkt durch Anlegen des Maßstabes die Länge des Stabes, ebenso, wie wenn sich auszumessender Stab, Beobachter und Maßstab in Ruhe befänden.
+                        </p>
+                    </li>
+                    <li xml:id="einstein-1905-operation-b">
+                        <p>
+                            Der Beobachter ermittelt mittels im ruhenden Systeme aufgestellter, gemäß <xref ref="einstein-1905-sec-1" text="custom">§ 1</xref> synchroner, ruhender Uhren, in welchen Punkten des ruhenden Systems sich Anfang und Ende des auszumessenden Stabes zu einer bestimmten Zeit <m>t</m> befinden.
+                            <!-- page 896 (PDF 120) -->
+                            Die Entfernung dieser beiden Punkte, gemessen mit dem schon benutzten, in diesem Falle ruhenden Maßstabe ist ebenfalls eine Länge, welche man als <q>Länge des Stabes</q> bezeichnen kann.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+            <p>
+                Nach dem Relativitätsprinzip muß die bei der Operation <xref ref="einstein-1905-operation-a" text="custom">a)</xref> zu findende Länge, welche wir <q>die Länge des Stabes im bewegten System</q> nennen wollen, gleich der Länge <m>l</m> des ruhenden Stabes sein.
+            </p>
+            <p>
+                Die bei der Operation <xref ref="einstein-1905-operation-b" text="custom">b)</xref> zu findende Länge, welche wir <q>die Länge des (bewegten) Stabes im ruhenden System</q> nennen wollen, werden wir unter Zugrundelegung unserer beiden Prinzipien bestimmen und finden, daß sie von <m>l</m> verschieden ist.
+            </p>
+            <p>
+                Die allgemein gebrauchte Kinematik nimmt stillschweigend an, daß die durch die beiden erwähnten Operationen bestimmten Längen einander genau gleich seien, oder mit anderen Worten, daß ein bewegter starrer Körper in der Zeitepoche <m>t</m> in geometrischer Beziehung vollständig durch <em>denselben</em> Körper, wenn er in bestimmter Lage <em>ruht,</em> ersetzbar sei.
+            </p>
+            <p>
+                <!-- The B of "(A und B)" is set upright (roman) on the page, A italic; written as the point B. -->
+                Wir denken uns ferner an den beiden Stabenden (<m>A</m> und <m>B</m>) Uhren angebracht, welche mit den Uhren des ruhenden Systems synchron sind, d. h. deren Angaben jeweilen der <q>Zeit des ruhenden Systems</q> an den Orten, an welchen sie sich gerade befinden, entsprechen; diese Uhren sind also <q>synchron im ruhenden System</q>.
+            </p>
+            <p>
+                Wir denken uns ferner, daß sich bei jeder Uhr ein mit ihr bewegter Beobachter befinde, und daß diese Beobachter auf die beiden Uhren das im <xref ref="einstein-1905-sec-1" text="custom">§ 1</xref> aufgestellte Kriterium für den synchronen Gang zweier Uhren anwenden. Zur Zeit<!-- Original: footnote 1, page 896 --><fn xml:id="einstein-1905-fn-zeit"><q>Zeit</q> bedeutet hier <q>Zeit des ruhenden Systems</q> und zugleich <q>Zeigerstellung der bewegten Uhr, welche sich an dem Orte, von dem die Rede ist, befindet</q>.</fn> <m>t_A</m> gehe ein Lichtstrahl von <m>A</m> aus, werde zur Zeit <m>t_B</m> in <m>B</m> reflektiert und gelange zur Zeit <m>t'_A</m> nach <m>A</m> zurück. Unter Berücksichtigung des Prinzipes von der Konstanz der Lichtgeschwindigkeit finden wir:
+                <md>
+                    t_B - t_A = \frac{r_{AB}}{V - v}
+                </md>
+                <!-- page 897 (PDF 121) -->
+                und
+                <md>
+                    t'_A - t_B = \frac{r_{AB}}{V + v}\,,
+                </md>
+                wobei <m>r_{AB}</m> die Länge des bewegten Stabes <mdash/> im ruhenden System gemessen <mdash/> bedeutet. Mit dem bewegten Stabe bewegte Beobachter würden also die beiden Uhren nicht synchron gehend finden, während im ruhenden System befindliche Beobachter die Uhren als synchron laufend erklären würden.
+            </p>
+            <p>
+                Wir sehen also, daß wir dem Begriffe der Gleichzeitigkeit keine <em>absolute</em> Bedeutung beimessen dürfen, sondern daß zwei Ereignisse, welche, von einem Koordinatensystem aus betrachtet, gleichzeitig sind, von einem relativ zu diesem System bewegten System aus betrachtet, nicht mehr als gleichzeitige Ereignisse aufzufassen sind.
+            </p>
+        </subsection>
+
+        <!-- Original: § 3. -->
+        <subsection xml:id="einstein-1905-sec-3">
+            <title>Theorie der Koordinaten- und Zeittransformation von dem ruhenden auf ein relativ zu diesem in gleichförmiger Translationsbewegung befindliches System</title>
+            <p>
+                Seien im <q>ruhenden</q> Raume zwei Koordinatensysteme, d. h. zwei Systeme von je drei von einem Punkte ausgehenden, aufeinander senkrechten starren materiellen Linien, gegeben. Die <m>X</m>-Achsen beider Systeme mögen zusammenfallen, ihre <m>Y</m>- und <m>Z</m>-Achsen bezüglich parallel sein. Jedem Systeme sei ein starrer Maßstab und eine Anzahl Uhren beigegeben, und es seien beide Maßstäbe sowie alle Uhren beider Systeme einander genau gleich.
+            </p>
+            <p>
+                Es werde nun dem Anfangspunkte des einen der beiden Systeme (<m>k</m>) eine (konstante) Geschwindigkeit <m>v</m> in Richtung der wachsenden <m>x</m> des anderen, ruhenden Systems (<m>K</m>) erteilt, welche sich auch den Koordinatenachsen, dem betreffenden Maßstabe sowie den Uhren mitteilen möge. Jeder Zeit <m>t</m> des ruhenden Systems <m>K</m> entspricht dann eine bestimmte Lage der Achsen des bewegten Systems und wir sind aus Symmetriegründen befugt anzunehmen, daß die Bewegung von <m>k</m> so beschaffen sein kann, daß die Achsen des bewegten Systems zur Zeit <m>t</m> (es ist mit <q><m>t</m></q> immer eine Zeit des ruhenden Systems bezeichnet) den Achsen des ruhenden Systems parallel seien.
+            </p>
+            <p>
+                Wir denken uns nun den Raum sowohl vom ruhenden System <m>K</m> aus mittels des ruhenden Maßstabes als auch vom
+                <!-- page 898 (PDF 122) -->
+                bewegten System <m>k</m> mittels des mit ihm bewegten Maßstabes ausgemessen und so die Koordinaten <m>x, y, z</m> bez. <m>\xi, \eta, \zeta</m> ermittelt. Es werde ferner mittels der im ruhenden System befindlichen ruhenden Uhren durch Lichtsignale in der in <xref ref="einstein-1905-sec-1" text="custom">§ 1</xref> angegebenen Weise die Zeit <m>t</m> des ruhenden Systems für alle Punkte des letzteren bestimmt, in denen sich Uhren befinden; ebenso werde die Zeit <m>\tau</m> des bewegten Systems für alle Punkte des bewegten Systems, in welchen sich relativ zu letzterem ruhende Uhren befinden, bestimmt durch Anwendung der in <xref ref="einstein-1905-sec-1" text="custom">§ 1</xref> genannten Methode der Lichtsignale zwischen den Punkten, in denen sich die letzteren Uhren befinden.
+            </p>
+            <p>
+                Zu jedem Wertsystem <m>x, y, z, t</m>, welches Ort und Zeit eines Ereignisses im ruhenden System vollkommen bestimmt, gehört ein jenes Ereignis relativ zum System <m>k</m> festlegendes Wertsystem <m>\xi, \eta, \zeta, \tau</m>, und es ist nun die Aufgabe zu lösen, das diese Größen verknüpfende Gleichungssystem zu finden.
+            </p>
+            <p>
+                Zunächst ist klar, daß die Gleichungen <em>linear</em> sein müssen wegen der Homogenitätseigenschaften, welche wir Raum und Zeit beilegen.
+            </p>
+            <p>
+                Setzen wir <m>x' = x - vt</m>, so ist klar, daß einem im System <m>k</m> ruhenden Punkte ein bestimmtes, von der Zeit unabhängiges Wertsystem <m>x', y, z</m> zukommt. Wir bestimmen zuerst <m>\tau</m> als Funktion von <m>x', y, z</m> und <m>t</m>. Zu diesem Zwecke haben wir in Gleichungen auszudrücken, daß <m>\tau</m> nichts anderes ist als der Inbegriff der Angaben von im System <m>k</m> ruhenden Uhren, welche nach der im <xref ref="einstein-1905-sec-1" text="custom">§ 1</xref> gegebenen Regel synchron gemacht worden sind.
+            </p>
+            <p>
+                Vom Anfangspunkt des Systems <m>k</m> aus werde ein Lichtstrahl zur Zeit <m>\tau_0</m> längs der <m>X</m>-Achse nach <m>x'</m> gesandt und von dort zur Zeit <m>\tau_1</m> nach dem Koordinatenursprung reflektiert, wo er zur Zeit <m>\tau_2</m> anlange; so muß dann sein:
+                <md>
+                    \tfrac{1}{2}(\tau_0 + \tau_2) = \tau_1
+                </md>
+                oder, indem man die Argumente der Funktion <m>\tau</m> beifügt und das Prinzip der Konstanz der Lichtgeschwindigkeit im ruhenden Systeme anwendet:
+                <md>
+                    <mrow>\tfrac{1}{2}\left[\tau(0,0,0,t) + \tau\left(0,0,0,\left\{t + \frac{x'}{V - v} + \frac{x'}{V + v}\right\}\right)\right]</mrow>
+                    <mrow>\qquad = \tau\left(x',0,0,t + \frac{x'}{V - v}\right).</mrow>
+                </md>
+                <!-- page 899 (PDF 123) -->
+                Hieraus folgt, wenn man <m>x'</m> unendlich klein wählt:
+                <md>
+                    \tfrac{1}{2}\left(\frac{1}{V - v} + \frac{1}{V + v}\right)\frac{\partial\tau}{\partial t} = \frac{\partial\tau}{\partial x'} + \frac{1}{V - v}\,\frac{\partial\tau}{\partial t}\,,
+                </md>
+                oder
+                <md>
+                    \frac{\partial\tau}{\partial x'} + \frac{v}{V^2 - v^2}\,\frac{\partial\tau}{\partial t} = 0\,.
+                </md>
+            </p>
+            <p>
+                Es ist zu bemerken, daß wir statt des Koordinatenursprunges jeden anderen Punkt als Ausgangspunkt des Lichtstrahles hätten wählen können und es gilt deshalb die eben erhaltene Gleichung für alle Werte von <m>x', y, z</m>.
+            </p>
+            <p>
+                <!-- The page prints italic H, the capital Greek Eta of the η-axis (as Ξ for the ξ-axis on page 901); Z is likewise capital Zeta. -->
+                Eine analoge Überlegung <mdash/> auf die <m>H</m>- und <m>Z</m>-Achse angewandt <mdash/> liefert, wenn man beachtet, daß sich das Licht längs dieser Achsen vom ruhenden System aus betrachtet stets mit der Geschwindigkeit <m>\sqrt{V^2 - v^2}</m> fortpflanzt:
+                <md>
+                    <mrow>\frac{\partial\tau}{\partial y} = 0</mrow>
+                    <mrow>\frac{\partial\tau}{\partial z} = 0\,.</mrow>
+                </md>
+                Aus diesen Gleichungen folgt, da <m>\tau</m> eine <em>lineare</em> Funktion ist:
+                <md>
+                    \tau = a\left(t - \frac{v}{V^2 - v^2}\,x'\right),
+                </md>
+                wobei <m>a</m> eine vorläufig unbekannte Funktion <m>\varphi(v)</m> ist und der Kürze halber angenommen ist, daß im Anfangspunkte von <m>k</m> für <m>\tau = 0</m> <m>t = 0</m> sei.
+            </p>
+            <p>
+                Mit Hilfe dieses Resultates ist es leicht, die Größen <m>\xi, \eta, \zeta</m> zu ermitteln, indem man durch Gleichungen ausdrückt, daß sich das Licht (wie das Prinzip der Konstanz der Lichtgeschwindigkeit in Verbindung mit dem Relativitätsprinzip verlangt) auch im bewegten System gemessen mit der Geschwindigkeit <m>V</m> fortpflanzt. Für einen zur Zeit <m>\tau = 0</m> in Richtung der wachsenden <m>\xi</m> ausgesandten Lichtstrahl gilt:
+                <md>
+                    \xi = V\tau\,,
+                </md>
+                oder
+                <md>
+                    \xi = aV\left(t - \frac{v}{V^2 - v^2}\,x'\right).
+                </md>
+                Nun bewegt sich aber der Lichtstrahl relativ zum Anfangs-
+                <!-- page 900 (PDF 124) -->
+                punkt von <m>k</m> im ruhenden System gemessen mit der Geschwindigkeit <m>V - v</m>, so daß gilt:
+                <md>
+                    \frac{x'}{V - v} = t\,.
+                </md>
+                Setzen wir diesen Wert von <m>t</m> in die Gleichung für <m>\xi</m> ein, so erhalten wir:
+                <md>
+                    \xi = a\,\frac{V^2}{V^2 - v^2}\,x'\,.
+                </md>
+                Auf analoge Weise finden wir durch Betrachtung von längs den beiden anderen Achsen bewegte Lichtstrahlen:
+                <md>
+                    \eta = V\tau = aV\left(t - \frac{v}{V^2 - v^2}\,x'\right),
+                </md>
+                wobei
+                <md>
+                    \frac{y}{\sqrt{V^2 - v^2}} = t\,;\quad x' = 0\,;
+                </md>
+                also
+                <md>
+                    \eta = a\,\frac{V}{\sqrt{V^2 - v^2}}\,y
+                </md>
+                und
+                <md>
+                    \zeta = a\,\frac{V}{\sqrt{V^2 - v^2}}\,z\,.
+                </md>
+            </p>
+            <p>
+                Setzen wir für <m>x'</m> seinen Wert ein, so erhalten wir:
+                <md>
+                    <mrow>\tau \amp = \varphi(v)\,\beta\left(t - \frac{v}{V^2}\,x\right),</mrow>
+                    <mrow>\xi \amp = \varphi(v)\,\beta(x - vt),</mrow>
+                    <mrow>\eta \amp = \varphi(v)\,y\,,</mrow>
+                    <mrow>\zeta \amp = \varphi(v)\,z\,,</mrow>
+                </md>
+                wobei
+                <md>
+                    \beta = \frac{1}{\sqrt{1 - \left(\frac{v}{V}\right)^2}}
+                </md>
+                und <m>\varphi</m> eine vorläufig unbekannte Funktion von <m>v</m> ist. Macht man über die Anfangslage des bewegten Systems und über den Nullpunkt von <m>\tau</m> keinerlei Voraussetzung, so ist auf den rechten Seiten dieser Gleichungen je eine additive Konstante zuzufügen.
+            </p>
+            <p>
+                Wir haben nun zu beweisen, daß jeder Lichtstrahl sich, im bewegten System gemessen, mit der Geschwindigkeit <m>V</m> fortpflanzt, falls dies, wie wir angenommen haben, im ruhenden
+                <!-- page 901 (PDF 125) -->
+                System der Fall ist; denn wir haben den Beweis dafür noch nicht geliefert, daß das Prinzip der Konstanz der Lichtgeschwindigkeit mit dem Relativitätsprinzip vereinbar sei.
+            </p>
+            <p>
+                Zur Zeit <m>t = \tau = 0</m> werde von dem zu dieser Zeit gemeinsamen Koordinatenursprung beider Systeme aus eine Kugelwelle ausgesandt, welche sich im System <m>K</m> mit der Geschwindigkeit <m>V</m> ausbreitet. Ist (<m>x, y, z</m>) ein eben von dieser Welle ergriffener Punkt, so ist also
+                <md>
+                    x^2 + y^2 + z^2 = V^2 t^2\,.
+                </md>
+            </p>
+            <p>
+                Diese Gleichung transformieren wir mit Hilfe unserer Transformationsgleichungen und erhalten nach einfacher Rechnung:
+                <md>
+                    \xi^2 + \eta^2 + \zeta^2 = V^2 \tau^2\,.
+                </md>
+            </p>
+            <p>
+                Die betrachtete Welle ist also auch im bewegten System betrachtet eine Kugelwelle von der Ausbreitungsgeschwindigkeit <m>V</m>. Hiermit ist gezeigt, daß unsere beiden Grundprinzipien miteinander vereinbar sind.
+            </p>
+            <p>
+                In den entwickelten Transformationsgleichungen tritt noch eine unbekannte Funktion <m>\varphi</m> von <m>v</m> auf, welche wir nun bestimmen wollen.
+            </p>
+            <p>
+                Wir führen zu diesem Zwecke noch ein drittes Koordinatensystem <m>K'</m> ein, welches relativ zum System <m>k</m> derart in Paralleltranslationsbewegung parallel zur <m>\Xi</m>-Achse begriffen sei, daß sich dessen Koordinatenursprung mit der Geschwindigkeit <m>-v</m> auf der <m>\Xi</m>-Achse bewege. Zur Zeit <m>t = 0</m> mögen alle drei Koordinatenanfangspunkte zusammenfallen und es sei für <m>t = x = y = z = 0</m> die Zeit <m>t'</m> des Systems <m>K'</m> gleich Null. Wir nennen <m>x', y', z'</m> die Koordinaten, im System <m>K'</m> gemessen, und erhalten durch zweimalige Anwendung unserer Transformationsgleichungen:
+                <md>
+                    <mrow>t' \amp = \varphi(-v)\,\beta(-v)\left\{\tau + \frac{v}{V^2}\,\xi\right\} \amp \amp = \varphi(v)\,\varphi(-v)\,t\,,</mrow>
+                    <mrow>x' \amp = \varphi(-v)\,\beta(-v)\{\xi + v\tau\} \amp \amp = \varphi(v)\,\varphi(-v)\,x\,,</mrow>
+                    <mrow>y' \amp = \varphi(-v)\,\eta \amp \amp = \varphi(v)\,\varphi(-v)\,y\,,</mrow>
+                    <mrow>z' \amp = \varphi(-v)\,\zeta \amp \amp = \varphi(v)\,\varphi(-v)\,z\,.</mrow>
+                </md>
+                Da die Beziehungen zwischen <m>x', y', z'</m> und <m>x, y, z</m> die Zeit <m>t</m> nicht enthalten, so ruhen die Systeme <m>K</m> und <m>K'</m> gegeneinander,
+                <!-- page 902 (PDF 126) -->
+                und es ist klar, daß die Transformation von <m>K</m> auf <m>K'</m> die identische Transformation sein muß. Es ist also:
+                <md>
+                    \varphi(v)\,\varphi(-v) = 1\,.
+                </md>
+            </p>
+            <p>
+                <!-- H-Achse: the page prints italic H, capital Eta (the η-axis of k). -->
+                Wir fragen nun nach der Bedeutung von <m>\varphi(v)</m>. Wir fassen das Stück der <m>H</m>-Achse des Systems <m>k</m> ins Auge, das zwischen <m>\xi = 0, \eta = 0, \zeta = 0</m> und <m>\xi = 0, \eta = l, \zeta = 0</m> gelegen ist. Dieses Stück der <m>H</m>-Achse ist ein relativ zum System <m>K</m> mit der Geschwindigkeit <m>v</m> senkrecht zu seiner Achse bewegter Stab, dessen Enden in <m>K</m> die Koordinaten besitzen:
+                <md>
+                    x_1 = vt\,,\quad y_1 = \frac{l}{\varphi(v)}\,,\quad z_1 = 0
+                </md>
+                und
+                <md>
+                    x_2 = vt\,,\quad y_2 = 0\,,\quad z_2 = 0\,.
+                </md>
+                Die Länge des Stabes, in <m>K</m> gemessen, ist also <m>l/\varphi(v)</m>; damit ist die Bedeutung der Funktion <m>\varphi</m> gegeben. Aus Symmetriegründen ist nun einleuchtend, daß die im ruhenden System gemessene Länge eines bestimmten Stabes, welcher senkrecht zu seiner Achse bewegt ist, nur von der Geschwindigkeit, nicht aber von der Richtung und dem Sinne der Bewegung abhängig sein kann. Es ändert sich also die im ruhenden System gemessene Länge des bewegten Stabes nicht, wenn <m>v</m> mit <m>-v</m> vertauscht wird. Hieraus folgt:
+                <md>
+                    \frac{l}{\varphi(v)} = \frac{l}{\varphi(-v)}\,,
+                </md>
+                oder
+                <md>
+                    \varphi(v) = \varphi(-v)\,.
+                </md>
+            </p>
+            <p>
+                Aus dieser und der vorhin gefundenen Relation folgt, daß <m>\varphi(v) = 1</m> sein muß, so daß die gefundenen Transformationsgleichungen übergehen in:
+                <md>
+                    <mrow>\tau \amp = \beta\left(t - \frac{v}{V^2}\,x\right),</mrow>
+                    <mrow>\xi \amp = \beta(x - vt),</mrow>
+                    <mrow>\eta \amp = y\,,</mrow>
+                    <mrow>\zeta \amp = z\,,</mrow>
+                </md>
+                wobei
+                <md>
+                    \beta = \frac{1}{\sqrt{1 - \left(\frac{v}{V}\right)^2}}\,,
+                </md>
+            </p>
+        </subsection>
+
+        <!-- page 903 (PDF 127) -->
+        <!-- Original: § 4. -->
+        <subsection xml:id="einstein-1905-sec-4">
+            <title>Physikalische Bedeutung der erhaltenen Gleichungen, bewegte starre Körper und bewegte Uhren betreffend</title>
+            <p>
+                Wir betrachten eine starre Kugel<!-- Original: footnote 1, page 903 --><fn xml:id="einstein-1905-fn-kugel">Das heißt einen Körper, welcher ruhend untersucht Kugelgestalt besitzt.</fn> vom Radius <m>R</m>, welche relativ zum bewegten System <m>k</m> ruht, und deren Mittelpunkt im Koordinatenursprung von <m>k</m> liegt. Die Gleichung der Oberfläche dieser relativ zum System <m>K</m> mit der Geschwindigkeit <m>v</m> bewegten Kugel ist:
+                <md>
+                    \xi^2 + \eta^2 + \zeta^2 = R^2\,.
+                </md>
+                Die Gleichung dieser Oberfläche ist in <m>x, y, z</m> ausgedrückt zur Zeit <m>t = 0</m>:
+                <!-- The outer exponent of the denominator is a worn blob on the page; read as 2. -->
+                <md>
+                    \frac{x^2}{\left(\sqrt{1 - \left(\frac{v}{V}\right)^2}\right)^2} + y^2 + z^2 = R^2\,.
+                </md>
+                Ein starrer Körper, welcher in ruhendem Zustande ausgemessen die Gestalt einer Kugel hat, hat also in bewegtem Zustande <mdash/> vom ruhenden System aus betrachtet <mdash/> die Gestalt eines Rotationsellipsoides mit den Achsen
+                <md>
+                    R\sqrt{1 - \left(\frac{v}{V}\right)^2}\,,\ R,\ R\,.
+                </md>
+            </p>
+            <p>
+                Während also die <m>Y</m>- und <m>Z</m>-Dimension der Kugel (also auch jedes starren Körpers von beliebiger Gestalt) durch die Bewegung nicht modifiziert erscheinen, erscheint die <m>X</m>-Dimension im Verhältnis <m>1 : \sqrt{1 - (v/V)^2}</m> verkürzt, also um so stärker, je größer <m>v</m> ist. Für <m>v = V</m> schrumpfen alle bewegten Objekte <mdash/> vom <q>ruhenden</q> System aus betrachtet <mdash/> in flächenhafte Gebilde zusammen. Für Überlichtgeschwindigkeiten werden unsere Überlegungen sinnlos; wir werden übrigens in den folgenden Betrachtungen finden, daß die Lichtgeschwindigkeit in unserer Theorie physikalisch die Rolle der unendlich großen Geschwindigkeiten spielt.
+            </p>
+            <p>
+                Es ist klar, daß die gleichen Resultate von im <q>ruhenden</q> System ruhenden Körpern gelten, welche von einem gleichförmig bewegten System aus betrachtet werden. <mdash/>
+            </p>
+            <p>
+                Wir denken uns ferner eine der Uhren, welche relativ zum ruhenden System ruhend die Zeit <m>t</m>, relativ zum bewegten
+                <!-- page 904 (PDF 128) -->
+                System ruhend die Zeit <m>\tau</m> anzugeben befähigt sind, im Koordinatenursprung von <m>k</m> gelegen und so gerichtet, daß sie die Zeit <m>\tau</m> angibt. Wie schnell geht diese Uhr, vom ruhenden System aus betrachtet?
+            </p>
+            <p>
+                Zwischen die Größen <m>x</m>, <m>t</m> und <m>\tau</m>, welche sich auf den Ort dieser Uhr beziehen, gelten offenbar die Gleichungen:
+                <md>
+                    \tau = \frac{1}{\sqrt{1 - \left(\frac{v}{V}\right)^2}}\left(t - \frac{v}{V^2}\,x\right)
+                </md>
+                und
+                <md>
+                    x = vt\,.
+                </md>
+                Es ist also
+                <md>
+                    \tau = t\sqrt{1 - \left(\frac{v}{V}\right)^2} = t - \left(1 - \sqrt{1 - \left(\frac{v}{V}\right)^2}\right)t\,,
+                </md>
+                woraus folgt, daß die Angabe der Uhr (im ruhenden System betrachtet) pro Sekunde um <m>\left(1 - \sqrt{1 - (v/V)^2}\right)</m> Sek. oder <mdash/> bis auf Größen vierter und höherer Ordnung um <m>\tfrac{1}{2}(v/V)^2</m> Sek. zurückbleibt.
+            </p>
+            <p>
+                Hieraus ergibt sich folgende eigentümliche Konsequenz. Sind in den Punkten <m>A</m> und <m>B</m> von <m>K</m> ruhende, im ruhenden System betrachtet, synchron gehende Uhren vorhanden, und bewegt man die Uhr in <m>A</m> mit der Geschwindigkeit <m>v</m> auf der Verbindungslinie nach <m>B</m>, so gehen nach Ankunft dieser Uhr in <m>B</m> die beiden Uhren nicht mehr synchron, sondern die von <m>A</m> nach <m>B</m> bewegte Uhr geht gegenüber der von Anfang an in <m>B</m> befindlichen um <m>\tfrac{1}{2}tv^2/V^2</m> Sek. (bis auf Größen vierter und höherer Ordnung) nach, wenn <m>t</m> die Zeit ist, welche die Uhr von <m>A</m> nach <m>B</m> braucht.
+            </p>
+            <p>
+                Man sieht sofort, daß dies Resultat auch dann noch gilt, wenn die Uhr in einer beliebigen polygonalen Linie sich von <m>A</m> nach <m>B</m> bewegt, und zwar auch dann, wenn die Punkte <m>A</m> und <m>B</m> zusammenfallen.
+            </p>
+            <p>
+                Nimmt man an, daß das für eine polygonale Linie bewiesene Resultat auch für eine stetig gekrümmte Kurve gelte, so erhält man den Satz: Befinden sich in <m>A</m> zwei synchron gehende Uhren und bewegt man die eine derselben auf einer geschlossenen Kurve mit konstanter Geschwindigkeit, bis sie wieder nach <m>A</m> zurückkommt, was <m>t</m> Sek. dauern möge, so geht die letztere Uhr bei ihrer Ankunft in <m>A</m> gegenüber der un-
+                <!-- page 905 (PDF 129) -->
+                bewegt gebliebenen um <m>\tfrac{1}{2}t(v/V)^2</m> Sek. nach. Man schließt daraus, daß eine am Erdäquator befindliche Unruhuhr um einen sehr kleinen Betrag langsamer laufen muß als eine genau gleich beschaffene, sonst gleichen Bedingungen unterworfene, an einem Erdpole befindliche Uhr.
+            </p>
+        </subsection>
+
+        <!-- Original: § 5. -->
+        <subsection xml:id="einstein-1905-sec-5">
+            <title>Additionstheorem der Geschwindigkeiten</title>
+            <p>
+                In dem längs der <m>X</m>-Achse des Systems <m>K</m> mit der Geschwindigkeit <m>v</m> bewegten System <m>k</m> bewege sich ein Punkt gemäß den Gleichungen:
+                <md>
+                    <mrow>\xi \amp = w_\xi\,\tau\,,</mrow>
+                    <mrow>\eta \amp = w_\eta\,\tau\,,</mrow>
+                    <mrow>\zeta \amp = 0\,,</mrow>
+                </md>
+                wobei <m>w_\xi</m> und <m>w_\eta</m> Konstanten bedeuten.
+            </p>
+            <p>
+                Gesucht ist die Bewegung des Punktes relativ zum System <m>K</m>. Führt man in die Bewegungsgleichungen des Punktes mit Hilfe der in <xref ref="einstein-1905-sec-3" text="custom">§ 3</xref> entwickelten Transformationsgleichungen die Größen <m>x, y, z, t</m> ein, so erhält man:
+                <md>
+                    <mrow>x \amp = \frac{w_\xi + v}{1 + \frac{v w_\xi}{V^2}}\,t\,,</mrow>
+                    <mrow>y \amp = \frac{\sqrt{1 - \left(\frac{v}{V}\right)^2}}{1 + \frac{v w_\xi}{V^2}}\,w_\eta\,t\,,</mrow>
+                    <mrow>z \amp = 0\,.</mrow>
+                </md>
+                Das Gesetz vom Parallelogramm der Geschwindigkeiten gilt also nach unserer Theorie nur in erster Annäherung. Wir setzen:
+                <md>
+                    <mrow>U^2 \amp = \left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2,</mrow>
+                    <mrow>w^2 \amp = w_\xi^2 + w_\eta^2</mrow>
+                </md>
+                und
+                <!-- The subscripts are printed y and x here, not η and ξ as in w_ξ, w_η above. -->
+                <md>
+                    \alpha = \operatorname{arctg}\frac{w_y}{w_x}\,;
+                </md>
+                <!-- page 906 (PDF 130) -->
+                <m>\alpha</m> ist dann als der Winkel zwischen den Geschwindigkeiten <m>v</m> und <m>w</m> anzusehen. Nach einfacher Rechnung ergibt sich:
+                <md>
+                    U = \frac{\sqrt{(v^2 + w^2 + 2vw\cos\alpha) - \left(\frac{vw\sin\alpha}{V}\right)^2}}{1 + \frac{vw\cos\alpha}{V^2}}\,.
+                </md>
+                Es ist bemerkenswert, daß <m>v</m> und <m>w</m> in symmetrischer Weise in den Ausdruck für die resultierende Geschwindigkeit eingehen. Hat auch <m>w</m> die Richtung der <m>X</m>-Achse (<m>\Xi</m>-Achse), so erhalten wir:
+                <md>
+                    U = \frac{v + w}{1 + \frac{vw}{V^2}}\,.
+                </md>
+                Aus dieser Gleichung folgt, daß aus der Zusammensetzung zweier Geschwindigkeiten, welche kleiner sind als <m>V</m>, stets eine Geschwindigkeit kleiner als <m>V</m> resultiert. Setzt man nämlich <m>v = V - \kappa</m>, <m>w = V - \lambda</m>, wobei <m>\kappa</m> und <m>\lambda</m> positiv und kleiner als <m>V</m> seien, so ist:
+                <md>
+                    U = V\,\frac{2V - \kappa - \lambda}{2V - \kappa - \lambda + \frac{\kappa\lambda}{V}} \lt V\,.
+                </md>
+            </p>
+            <p>
+                Es folgt ferner, daß die Lichtgeschwindigkeit <m>V</m> durch Zusammensetzung mit einer <q>Unterlichtgeschwindigkeit</q> nicht geändert werden kann. Man erhält für diesen Fall:
+                <md>
+                    U = \frac{V + w}{1 + \frac{w}{V}} = V\,.
+                </md>
+                Wir hätten die Formel für <m>U</m> für den Fall, daß <m>v</m> und <m>w</m> gleiche Richtung besitzen, auch durch Zusammensetzen zweier Transformationen gemäß <xref ref="einstein-1905-sec-3" text="custom">§ 3</xref> erhalten können. Führen wir neben den in <xref ref="einstein-1905-sec-3" text="custom">§ 3</xref> figurierenden Systemen <m>K</m> und <m>k</m> noch ein drittes, zu <m>k</m> in Parallelbewegung begriffenes Koordinatensystem <m>k'</m> ein, dessen Anfangspunkt sich auf der <m>\Xi</m>-Achse mit der Geschwindigkeit <m>w</m> bewegt, so erhalten wir zwischen den Größen <m>x, y, z, t</m> und den entsprechenden Größen von <m>k'</m> Gleichungen, welche sich von den in <xref ref="einstein-1905-sec-3" text="custom">§ 3</xref> gefundenen nur dadurch unterscheiden, daß an Stelle von <q><m>v</m></q> die Größe
+                <md>
+                    \frac{v + w}{1 + \frac{vw}{V^2}}
+                </md>
+                <!-- page 907 (PDF 131) -->
+                tritt; man sieht daraus, daß solche Paralleltransformationen <mdash/> wie dies sein muß <mdash/> eine Gruppe bilden.
+            </p>
+            <p>
+                Wir haben nun die für uns notwendigen Sätze der unseren zwei Prinzipien entsprechenden Kinematik hergeleitet und gehen dazu über, deren Anwendung in der Elektrodynamik zu zeigen.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page 907 (PDF 131) continues: the heading of Part II stands on this page -->
+    <!-- Original: II. Eektrodynamischer Teil (as printed, the l missing; zoomed) -->
+    <section xml:id="einstein-1905-part-electrodynamic">
+        <title>Eektrodynamischer Teil</title>
+
+        <!-- Original: § 6. -->
+        <subsection xml:id="einstein-1905-sec-6">
+            <title>Transformation der Maxwell-Hertzschen Gleichungen für den leeren Raum. Über die Natur der bei Bewegung in einem Magnetfeld auftretenden elektromotorischen Kräfte</title>
+            <p>
+                Die Maxwell-Hertzschen Gleichungen für den leeren Raum mögen gültig sein für das ruhende System <m>K</m>, so daß gelten möge:
+                <md>
+                    <mrow>\frac{1}{V}\,\frac{\partial X}{\partial t} \amp = \frac{\partial N}{\partial y} - \frac{\partial M}{\partial z}\,, \amp \frac{1}{V}\,\frac{\partial L}{\partial t} \amp = \frac{\partial Y}{\partial z} - \frac{\partial Z}{\partial y}\,,</mrow>
+                    <mrow>\frac{1}{V}\,\frac{\partial Y}{\partial t} \amp = \frac{\partial L}{\partial z} - \frac{\partial N}{\partial x}\,, \amp \frac{1}{V}\,\frac{\partial M}{\partial t} \amp = \frac{\partial Z}{\partial x} - \frac{\partial X}{\partial z}\,,</mrow>
+                    <mrow>\frac{1}{V}\,\frac{\partial Z}{\partial t} \amp = \frac{\partial M}{\partial x} - \frac{\partial L}{\partial y}\,, \amp \frac{1}{V}\,\frac{\partial N}{\partial t} \amp = \frac{\partial X}{\partial y} - \frac{\partial Y}{\partial x}\,,</mrow>
+                </md>
+                wobei (<m>X, Y, Z</m>) den Vektor der elektrischen, (<m>L, M, N</m>) den der magnetischen Kraft bedeutet.
+            </p>
+            <p>
+                Wenden wir auf diese Gleichungen die in <xref ref="einstein-1905-sec-3" text="custom">§ 3</xref> entwickelte Transformation an, indem wir die elektromagnetischen Vorgänge auf das dort eingeführte, mit der Geschwindigkeit <m>v</m> bewegte Koordinatensystem beziehen, so erhalten wir die Gleichungen:
+                <md>
+                    <mrow>\frac{1}{V}\,\frac{\partial X}{\partial\tau} \amp = \frac{\partial\beta\left(N - \frac{v}{V}\,Y\right)}{\partial\eta} - \frac{\partial\beta\left(M + \frac{v}{V}\,Z\right)}{\partial\zeta}\,,</mrow>
+                    <mrow>\frac{1}{V}\,\frac{\partial\beta\left(Y - \frac{v}{V}\,N\right)}{\partial\tau} \amp = \frac{\partial L}{\partial\zeta} - \frac{\partial\beta\left(N - \frac{v}{V}\,Y\right)}{\partial\xi}\,,</mrow>
+                    <mrow>\frac{1}{V}\,\frac{\partial\beta\left(Z + \frac{v}{V}\,M\right)}{\partial\tau} \amp = \frac{\partial\beta\left(M + \frac{v}{V}\,Z\right)}{\partial\xi} - \frac{\partial L}{\partial\eta}\,,</mrow>
+                    <mrow>\frac{1}{V}\,\frac{\partial L}{\partial\tau} \amp = \frac{\partial\beta\left(Y - \frac{v}{V}\,N\right)}{\partial\zeta} - \frac{\partial\beta\left(Z + \frac{v}{V}\,M\right)}{\partial\eta}\,,</mrow>
+                    <!-- page 908 (PDF 132) -->
+                    <mrow>\frac{1}{V}\,\frac{\partial\beta\left(M + \frac{v}{V}\,Z\right)}{\partial\tau} \amp = \frac{\partial\beta\left(Z + \frac{v}{V}\,M\right)}{\partial\xi} - \frac{\partial X}{\partial\zeta}\,,</mrow>
+                    <mrow>\frac{1}{V}\,\frac{\partial\beta\left(N - \frac{v}{V}\,Y\right)}{\partial\tau} \amp = \frac{\partial X}{\partial\eta} - \frac{\partial\beta\left(Y - \frac{v}{V}\,N\right)}{\partial\xi}\,,</mrow>
+                </md>
+                wobei
+                <md>
+                    \beta = \frac{1}{\sqrt{1 - \left(\frac{v}{V}\right)^2}}\,.
+                </md>
+            </p>
+            <p>
+                Das Relativitätsprinzip fordert nun, daß die Maxwell-Hertzschen Gleichungen für den leeren Raum auch im System <m>k</m> gelten, wenn sie im System <m>K</m> gelten, d. h. daß für die im bewegten System <m>k</m> durch ihre ponderomotorischen Wirkungen auf elektrische bez. magnetische Massen definierten Vektoren der elektrischen und magnetischen Kraft (<!-- As printed: no comma between Y′ and Z′. -->(<m>X', Y' Z'</m>) und (<m>L', M', N'</m>)) des bewegten Systems <m>k</m> die Gleichungen gelten:
+                <md>
+                    <mrow>\frac{1}{V}\,\frac{\partial X'}{\partial\tau} \amp = \frac{\partial N'}{\partial\eta} - \frac{\partial M'}{\partial\zeta}\,, \amp \frac{1}{V}\,\frac{\partial L'}{\partial\tau} \amp = \frac{\partial Y'}{\partial\zeta} - \frac{\partial Z'}{\partial\eta}\,,</mrow>
+                    <mrow>\frac{1}{V}\,\frac{\partial Y'}{\partial\tau} \amp = \frac{\partial L'}{\partial\zeta} - \frac{\partial N'}{\partial\xi}\,, \amp \frac{1}{V}\,\frac{\partial M'}{\partial\tau} \amp = \frac{\partial Z'}{\partial\xi} - \frac{\partial X'}{\partial\zeta}\,,</mrow>
+                    <mrow>\frac{1}{V}\,\frac{\partial Z'}{\partial\tau} \amp = \frac{\partial M'}{\partial\xi} - \frac{\partial L'}{\partial\eta}\,, \amp \frac{1}{V}\,\frac{\partial N'}{\partial\tau} \amp = \frac{\partial X'}{\partial\eta} - \frac{\partial Y'}{\partial\xi}\,.</mrow>
+                </md>
+            </p>
+            <p>
+                Offenbar müssen nun die beiden für das System <m>k</m> gefundenen Gleichungssysteme genau dasselbe ausdrücken, da beide Gleichungssysteme den Maxwell-Hertzschen Gleichungen für das System <m>K</m> äquivalent sind. Da die Gleichungen beider Systeme ferner bis auf die die Vektoren darstellenden Symbole übereinstimmen, so folgt, daß die in den Gleichungssystemen an entsprechenden Stellen auftretenden Funktionen bis auf einen für alle Funktionen des einen Gleichungssystems gemeinsamen, von <m>\xi, \eta, \zeta</m> und <m>\tau</m> unabhängigen, eventuell von <m>v</m> abhängigen Faktor <m>\psi(v)</m> übereinstimmen müssen. Es gelten also die Beziehungen:
+                <md>
+                    <mrow>X' \amp = \psi(v)\,X\,, \amp L' \amp = \psi(v)\,L\,,</mrow>
+                    <mrow>Y' \amp = \psi(v)\,\beta\left(Y - \frac{v}{V}\,N\right), \amp M' \amp = \psi(v)\,\beta\left(M + \frac{v}{V}\,Z\right),</mrow>
+                    <mrow>Z' \amp = \psi(v)\,\beta\left(Z + \frac{v}{V}\,M\right), \amp N' \amp = \psi(v)\,\beta\left(N - \frac{v}{V}\,Y\right).</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- page 909 (PDF 133) -->
+                Bildet man nun die Umkehrung dieses Gleichungssystems, erstens durch Auflösen der soeben erhaltenen Gleichungen, zweitens durch Anwendung der Gleichungen auf die inverse Transformation (von <m>k</m> auf <m>K</m>), welche durch die Geschwindigkeit <m>-v</m> charakterisiert ist, so folgt, indem man berücksichtigt, daß die beiden so erhaltenen Gleichungssysteme identisch sein müssen:
+                <!-- As printed: φ in these three displays, where the factor introduced on page 908 is ψ (zoomed: the open looped φ). -->
+                <md>
+                    \varphi(v)\cdot\varphi(-v) = 1\,.
+                </md>
+                Ferner folgt aus Symmetriegründen<!-- Original: footnote 1, page 909 --><fn xml:id="einstein-1905-fn-symmetry">Ist z. B. <m>X = Y = Z = L = M = 0</m> und <m>N \neq 0</m>, so ist aus Symmetriegründen klar, daß bei Zeichenwechsel von <m>v</m> ohne Änderung des numerischen Wertes auch <m>Y'</m> sein Vorzeichen ändern muß, ohne seinen numerischen Wert zu ändern.<!-- The page prints the old not-equal sign, = with a vertical stroke; written \neq. --></fn>
+                <md>
+                    \varphi(v) = \varphi(-v)\,;
+                </md>
+                es ist also
+                <md>
+                    \varphi(v) = 1\,,
+                </md>
+                und unsere Gleichungen nehmen die Form an:
+                <md>
+                    <mrow>X' \amp = X\,, \amp L' \amp = L\,,</mrow>
+                    <mrow>Y' \amp = \beta\left(Y - \frac{v}{V}\,N\right), \amp M' \amp = \beta\left(M + \frac{v}{V}\,Z\right),</mrow>
+                    <mrow>Z' \amp = \beta\left(Z + \frac{v}{V}\,M\right), \amp N' \amp = \beta\left(N - \frac{v}{V}\,Y\right).</mrow>
+                </md>
+            </p>
+            <p>
+                Zur Interpretation dieser Gleichungen bemerken wir folgendes. Es liegt eine punktförmige Elektrizitätsmenge vor, welche im ruhenden System <m>K</m> gemessen von der Größe <q>eins</q> sei, d. h. im ruhenden System ruhend auf eine gleiche Elektrizitätsmenge im Abstand 1 cm die Kraft 1 Dyn ausübe. Nach dem Relativitätsprinzip ist diese elektrische Masse auch im bewegten System gemessen von der Größe <q>eins</q>. Ruht diese Elektrizitätsmenge relativ zum ruhenden System, so ist definitionsgemäß der Vektor (<m>X, Y, Z</m>) gleich der auf sie wirkenden Kraft. Ruht die Elektrizitätsmenge gegenüber dem bewegten System (wenigstens in dem betreffenden Augenblick), so ist die auf sie wirkende, in dem bewegten System gemessene Kraft gleich dem Vektor (<m>X', Y', Z'</m>). Die ersten drei der obigen Gleichungen lassen sich mithin auf folgende zwei Weisen in Worte kleiden:
+            </p>
+            <p>
+                <ol marker="1.">
+                    <li>
+                        <p>
+                            Ist ein punktförmiger elektrischer Einheitspol in einem elektromagnetischen Felde bewegt, so wirkt auf ihn außer der
+                            <!-- page 910 (PDF 134) -->
+                            elektrischen Kraft eine <q>elektromotorische Kraft</q>, welche unter Vernachlässigung von mit der zweiten und höheren Potenzen von <m>v/V</m> multiplizierten Gliedern gleich ist dem mit der Lichtgeschwindigkeit dividierten Vektorprodukt der Bewegungsgeschwindigkeit des Einheitspoles und der magnetischen Kraft. (Alte Ausdrucksweise.)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Ist ein punktförmiger elektrischer Einheitspol in einem elektromagnetischen Felde bewegt, so ist die auf ihn wirkende Kraft gleich der an dem Orte des Einheitspoles vorhandenen elektrischen Kraft, welche man durch Transformation des Feldes auf ein relativ zum elektrischen Einheitspol ruhendes Koordinatensystem erhält. (Neue Ausdrucksweise.)
+                        </p>
+                    </li>
+                </ol>
+            </p>
+            <p>
+                Analoges gilt über die <q>magnetomotorischen Kräfte</q>. Man sieht, daß in der entwickelten Theorie die elektromotorische Kraft nur die Rolle eines Hilfsbegriffes spielt, welcher seine Einführung dem Umstande verdankt, daß die elektrischen und magnetischen Kräfte keine von dem Bewegungszustande des Koordinatensystems unabhängige Existenz besitzen.
+            </p>
+            <p>
+                Es ist ferner klar, daß die in der Einleitung angeführte Asymmetrie bei der Betrachtung der durch Relativbewegung eines Magneten und eines Leiters erzeugten Ströme verschwindet. Auch werden die Fragen nach dem <q>Sitz</q> der elektrodynamischen elektromotorischen Kräfte (Unipolarmaschinen) gegenstandslos.
+            </p>
+        </subsection>
+
+        <!-- Original: § 7. (heading prints "Doppelerschen", zoomed) -->
+        <subsection xml:id="einstein-1905-sec-7">
+            <title>Theorie des Doppelerschen Prinzips und der Aberration</title>
+            <p>
+                Im Systeme <m>K</m> befinde sich sehr ferne vom Koordinatenursprung eine Quelle elektrodynamischer Wellen, welche in einem den Koordinatenursprung enthaltenden Raumteil mit genügender Annäherung durch die Gleichungen dargestellt sei:
+                <md>
+                    <mrow>X \amp = X_0\sin\Phi\,, \amp L \amp = L_0\sin\Phi\,,</mrow>
+                    <mrow>Y \amp = Y_0\sin\Phi\,, \amp M \amp = M_0\sin\Phi\,, \amp \Phi \amp = \omega\left(t - \frac{ax + by + cz}{V}\right).</mrow>
+                    <mrow>Z \amp = Z_0\sin\Phi\,, \amp N \amp = N_0\sin\Phi\,,</mrow>
+                </md>
+                Hierbei sind (<m>X_0, Y_0, Z_0</m>) und (<m>L_0, M_0, N_0</m>) die Vektoren, welche die Amplitude des Wellenzuges bestimmen, <m>a, b, c</m> die Richtungskosinus der Wellennormalen.
+            </p>
+            <p>
+                Wir fragen nach der Beschaffenheit dieser Wellen, wenn dieselben von einem in dem bewegten System <m>k</m> ruhenden
+                <!-- page 911 (PDF 135) -->
+                Beobachter untersucht werden. <mdash/> Durch Anwendung der in <xref ref="einstein-1905-sec-6" text="custom">§ 6</xref> gefundenen Transformationsgleichungen für die elektrischen und magnetischen Kräfte und der in <xref ref="einstein-1905-sec-3" text="custom">§ 3</xref> gefundenen Transformationsgleichungen für die Koordinaten und die Zeit erhalten wir unmittelbar:
+                <md>
+                    <mrow>X' \amp = X_0\sin\Phi'\,, \amp L' \amp = L_0\sin\Phi'\,,</mrow>
+                    <mrow>Y' \amp = \beta\left(Y_0 - \frac{v}{V}\,N_0\right)\sin\Phi'\,, \amp M' \amp = \beta\left(M_0 + \frac{v}{V}\,Z_0\right)\sin\Phi'\,,</mrow>
+                    <mrow>Z' \amp = \beta\left(Z_0 + \frac{v}{V}\,M_0\right)\sin\Phi'\,, \amp N' \amp = \beta\left(N_0 - \frac{v}{V}\,Y_0\right)\sin\Phi'\,,</mrow>
+                    <mrow>\amp \amp \Phi' \amp = \omega'\left(\tau - \frac{a'\xi + b'\eta + c'\zeta}{V}\right),</mrow>
+                </md>
+                wobei
+                <md>
+                    <mrow>\omega' \amp = \omega\beta\left(1 - a\,\frac{v}{V}\right),</mrow>
+                    <mrow>a' \amp = \frac{a - \frac{v}{V}}{1 - a\,\frac{v}{V}}\,,</mrow>
+                    <mrow>b' \amp = \frac{b}{\beta\left(1 - a\,\frac{v}{V}\right)}\,,</mrow>
+                    <mrow>c' \amp = \frac{c}{\beta\left(1 - a\,\frac{v}{V}\right)}</mrow>
+                </md>
+                gesetzt ist.
+            </p>
+            <p>
+                Aus der Gleichung für <m>\omega'</m> folgt: Ist ein Beobachter relativ zu einer unendlich fernen Lichtquelle von der Frequenz <m>\nu</m> mit der Geschwindigkeit <m>v</m> derart bewegt, daß die Verbindungslinie <q>Lichtquelle<ndash/>Beobachter</q> mit der auf ein relativ zur Lichtquelle ruhendes Koordinatensystem bezogenen Geschwindigkeit des Beobachters den Winkel <m>\varphi</m> bildet, so ist die von dem Beobachter wahrgenommene Frequenz <m>\nu'</m> des Lichtes durch die Gleichung gegeben:
+                <md>
+                    \nu' = \nu\,\frac{1 - \cos\varphi\,\frac{v}{V}}{\sqrt{1 - \left(\frac{v}{V}\right)^2}}\,.
+                </md>
+                Dies ist das Doppelersche Prinzip für beliebige Geschwindig-
+                <!-- page 912 (PDF 136) -->
+                keiten. Für <m>\varphi = 0</m> nimmt die Gleichung die übersichtliche Form an:
+                <md>
+                    \nu' = \nu\sqrt{\frac{1 - \frac{v}{V}}{1 + \frac{v}{V}}}\,.
+                </md>
+                Man sieht, daß <mdash/> im Gegensatz zu der üblichen Auffassung <mdash/> für <m>v = -\infty</m>, <m>\nu = \infty</m> ist.
+            </p>
+            <p>
+                Nennt man <m>\varphi'</m> den Winkel zwischen Wellennormale (Strahlrichtung) im bewegten System und der Verbindungslinie <q>Lichtquelle<ndash/>Beobachter</q>, so nimmt die Gleichung für <m>a'</m> die Form an:
+                <md>
+                    \cos\varphi' = \frac{\cos\varphi - \frac{v}{V}}{1 - \frac{v}{V}\cos\varphi}\,.
+                </md>
+                Diese Gleichung drückt das Aberrationsgesetz in seiner allgemeinsten Form aus. Ist <m>\varphi = \pi/2</m>, so nimmt die Gleichung die einfache Gestalt an:
+                <md>
+                    \cos\varphi' = -\frac{v}{V}\,.
+                </md>
+            </p>
+            <p>
+                Wir haben nun noch die Amplitude der Wellen, wie dieselbe im bewegten System erscheint, zu suchen. Nennt man <m>A</m> bez. <m>A'</m> die Amplitude der elektrischen oder magnetischen Kraft im ruhenden bez. im bewegten System gemessen, so erhält man:
+                <md>
+                    A'^2 = A^2\,\frac{\left(1 - \frac{v}{V}\cos\varphi\right)^2}{1 - \left(\frac{v}{V}\right)^2}\,,
+                </md>
+                welche Gleichung für <m>\varphi = 0</m> in die einfachere übergeht:
+                <md>
+                    A'^2 = A^2\,\frac{1 - \frac{v}{V}}{1 + \frac{v}{V}}\,.
+                </md>
+            </p>
+            <p>
+                Es folgt aus den entwickelten Gleichungen, daß für einen Beobachter, der sich mit der Geschwindigkeit <m>V</m> einer Lichtquelle näherte, diese Lichtquelle unendlich intensiv erscheinen müßte.
+            </p>
+        </subsection>
+
+        <!-- page 913 (PDF 137) -->
+        <!-- Original: § 8. -->
+        <subsection xml:id="einstein-1905-sec-8">
+            <title>Transformation der Energie der Lichtstrahlen. Theorie des auf vollkommene Spiegel ausgeübten Strahlungsdruckes</title>
+            <p>
+                Da <m>A^2/8\pi</m> gleich der Lichtenergie pro Volumeneinheit ist, so haben wir nach dem Relativitätsprinzip <m>A'^2/8\pi</m> als die Lichtenergie im bewegten System zu betrachten. Es wäre daher <m>A'^2/A^2</m> das Verhältnis der <q>bewegt gemessenen</q> und <q>ruhend gemessenen</q> Energie eines bestimmten Lichtkomplexes, wenn das Volumen eines Lichtkomplexes in <m>K</m> gemessen und in <m>k</m> gemessen das gleiche wäre. Dies ist jedoch nicht der Fall. Sind <m>a, b, c</m> die Richtungskosinus der Wellennormalen des Lichtes im ruhenden System, so wandert durch die Oberflächenelemente der mit Lichtgeschwindigkeit bewegten Kugelfläche
+                <md>
+                    (x - Vat)^2 + (y - Vbt)^2 + (z - Vct)^2 = R^2
+                </md>
+                keine Energie hindurch; wir können daher sagen, daß diese Fläche dauernd denselben Lichtkomplex umschließt. Wir fragen nach der Energiemenge, welche diese Fläche im System <m>k</m> betrachtet umschließt, d. h. nach der Energie des Lichtkomplexes relativ zum System <m>k</m>.
+            </p>
+            <p>
+                Die Kugelfläche ist <mdash/> im bewegten System betrachtet <mdash/> eine Ellipsoidfläche, welche zur Zeit <m>\tau = 0</m> die Gleichung besitzt:
+                <md>
+                    \left(\beta\xi - a\beta\,\frac{v}{V}\,\xi\right)^2 + \left(\eta - b\beta\,\frac{v}{V}\,\xi\right)^2 + \left(\zeta - c\beta\,\frac{v}{V}\,\xi\right)^2 = R^2\,.
+                </md>
+                Nennt man <m>S</m> das Volumen der Kugel, <m>S'</m> dasjenige dieses Ellipsoides, so ist, wie eine einfache Rechnung zeigt:
+                <md>
+                    \frac{S'}{S} = \frac{\sqrt{1 - \left(\frac{v}{V}\right)^2}}{1 - \frac{v}{V}\cos\varphi}\,.
+                </md>
+                Nennt man also <m>E</m> die im ruhenden System gemessene, <m>E'</m> die im bewegten System gemessene Lichtenergie, welche von der betrachteten Fläche umschlossen wird, so erhält man:
+                <md>
+                    \frac{E'}{E} = \frac{\frac{A'^2}{8\pi}\,S'}{\frac{A^2}{8\pi}\,S} = \frac{1 - \frac{v}{V}\cos\varphi}{\sqrt{1 - \left(\frac{v}{V}\right)^2}}\,,
+                </md>
+                <!-- page 914 (PDF 138) -->
+                welche Formel für <m>\varphi = 0</m> in die einfachere übergeht:
+                <md>
+                    \frac{E'}{E} = \sqrt{\frac{1 - \frac{v}{V}}{1 + \frac{v}{V}}}\,.
+                </md>
+            </p>
+            <p>
+                Es ist bemerkenswert, daß die Energie und die Frequenz eines Lichtkomplexes sich nach demselben Gesetze mit dem Bewegungszustande des Beobachters ändern.
+            </p>
+            <p>
+                Es sei nun die Koordinatenebene <m>\xi = 0</m> eine vollkommen spiegelnde Fläche, an welcher die im letzten Paragraph betrachteten ebenen Wellen reflektiert werden. Wir fragen nach dem auf die spiegelnde Fläche ausgeübten Lichtdruck und nach der Richtung, Frequenz und Intensität des Lichtes nach der Reflexion.
+            </p>
+            <p>
+                <!-- The third quantity is the frequency, but its glyph here (zoomed at 1200 dpi) has the round bottom of Latin v, not the pointed ν of the displays below; transcribed by shape. See notes. -->
+                Das einfallende Licht sei durch die Größen <m>A, \cos\varphi, v</m> (auf das System <m>K</m> bezogen) definiert. Von <m>k</m> aus betrachtet sind die entsprechenden Größen:
+                <md>
+                    <mrow>A' \amp = A\,\frac{1 - \frac{v}{V}\cos\varphi}{\sqrt{1 - \left(\frac{v}{V}\right)^2}}\,,</mrow>
+                    <mrow>\cos\varphi' \amp = \frac{\cos\varphi - \frac{v}{V}}{1 - \frac{v}{V}\cos\varphi}\,,</mrow>
+                    <mrow>\nu' \amp = \nu\,\frac{1 - \frac{v}{V}\cos\varphi}{\sqrt{1 - \left(\frac{v}{V}\right)^2}}\,.</mrow>
+                </md>
+                Für das reflektierte Licht erhalten wir, wenn wir den Vorgang auf das System <m>k</m> beziehen:
+                <md>
+                    <mrow>A'' \amp = A'\,,</mrow>
+                    <mrow>\cos\varphi'' \amp = -\cos\varphi'\,,</mrow>
+                    <mrow>\nu'' \amp = \nu'\,.</mrow>
+                </md>
+                Endlich erhält man durch Rücktransformieren aufs ruhende System <m>K</m> für das reflektierte Licht:
+                <!-- page 915 (PDF 139) -->
+                <md>
+                    <mrow>A''' \amp = A''\,\frac{1 + \frac{v}{V}\cos\varphi''}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} = A\,\frac{1 - 2\,\frac{v}{V}\cos\varphi + \left(\frac{v}{V}\right)^2}{1 - \left(\frac{v}{V}\right)^2}\,,</mrow>
+                    <mrow>\cos\varphi''' \amp = \frac{\cos\varphi'' + \frac{v}{V}}{1 + \frac{v}{V}\cos\varphi''} = -\frac{\left(1 + \left(\frac{v}{V}\right)^2\right)\cos\varphi - 2\,\frac{v}{V}}{1 - 2\,\frac{v}{V}\cos\varphi + \left(\frac{v}{V}\right)^2}\,,</mrow>
+                    <!-- As printed: the last denominator is (1 - v/V)^2, not 1 - (v/V)^2 as in the line for A'''. -->
+                    <mrow>\nu''' \amp = \nu''\,\frac{1 + \frac{v}{V}\cos\varphi''}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} = \nu\,\frac{1 - 2\,\frac{v}{V}\cos\varphi + \left(\frac{v}{V}\right)^2}{\left(1 - \frac{v}{V}\right)^2}\,.</mrow>
+                </md>
+            </p>
+            <p>
+                Die auf die Flächeneinheit des Spiegels pro Zeiteinheit auftreffende (im ruhenden System gemessene) Energie ist offenbar <m>A^2/8\pi\,(V\cos\varphi - v)</m>. Die von der Flächeneinheit des Spiegels in der Zeiteinheit sich entfernende Energie ist <m>A'''^2/8\pi\,(-V\cos\varphi''' + v)</m>. Die Differenz dieser beiden Ausdrücke ist nach dem Energieprinzip die vom Lichtdrucke in der Zeiteinheit geleistete Arbeit. Setzt man die letztere gleich dem Produkt <m>P\,.\,v</m>, wobei <m>P</m> der Lichtdruck ist, so erhält man:
+                <md>
+                    P = 2\,\frac{A^2}{8\pi}\,\frac{\left(\cos\varphi - \frac{v}{V}\right)^2}{1 - \left(\frac{v}{V}\right)^2}\,.
+                </md>
+                In erster Annäherung erhält man in Übereinstimmung mit der Erfahrung und mit anderen Theorien
+                <md>
+                    P = 2\,\frac{A^2}{8\pi}\cos^2\varphi\,.
+                </md>
+            </p>
+            <p>
+                Nach der hier benutzten Methode können alle Probleme der Optik bewegter Körper gelöst werden. Das Wesentliche ist, daß die elektrische und magnetische Kraft des Lichtes, welches durch einen bewegten Körper beeinflußt wird, auf ein relativ zu dem Körper ruhendes Koordinatensystem transformiert werden. Dadurch wird jedes Problem der Optik bewegter Körper auf eine Reihe von Problemen der Optik ruhender Körper zurückgeführt.
+            </p>
+        </subsection>
+
+        <!-- page 916 (PDF 140) -->
+        <!-- Original: § 9. -->
+        <subsection xml:id="einstein-1905-sec-9">
+            <title>Transformation der Maxwell-Hertzschen Gleichungen mit Berücksichtigung der Konvektionsströme</title>
+            <p>
+                Wir gehen aus von den Gleichungen:
+                <md>
+                    <mrow>\frac{1}{V}\left\{u_x\rho + \frac{\partial X}{\partial t}\right\} \amp = \frac{\partial N}{\partial y} - \frac{\partial M}{\partial z}\,, \amp \frac{1}{V}\,\frac{\partial L}{\partial t} \amp = \frac{\partial Y}{\partial z} - \frac{\partial Z}{\partial y}\,,</mrow>
+                    <mrow>\frac{1}{V}\left\{u_y\rho + \frac{\partial Y}{\partial t}\right\} \amp = \frac{\partial L}{\partial z} - \frac{\partial N}{\partial x}\,, \amp \frac{1}{V}\,\frac{\partial M}{\partial t} \amp = \frac{\partial Z}{\partial x} - \frac{\partial X}{\partial z}\,,</mrow>
+                    <mrow>\frac{1}{V}\left\{u_z\rho + \frac{\partial Z}{\partial t}\right\} \amp = \frac{\partial M}{\partial x} - \frac{\partial L}{\partial y}\,, \amp \frac{1}{V}\,\frac{\partial N}{\partial t} \amp = \frac{\partial X}{\partial y} - \frac{\partial Y}{\partial x}\,,</mrow>
+                </md>
+                wobei
+                <md>
+                    \rho = \frac{\partial X}{\partial x} + \frac{\partial Y}{\partial y} + \frac{\partial Z}{\partial z}
+                </md>
+                <!-- The mark after u_x is worn and looks like a raised point; read as the comma that follows u_y. -->
+                die <m>4\pi</m>-fache Dichte der Elektrizität und (<m>u_x, u_y, u_z</m>) den Geschwindigkeitsvektor der Elektrizität bedeutet. Denkt man sich die elektrischen Massen unveränderlich an kleine, starre Körper (Ionen, Elektronen) gebunden, so sind diese Gleichungen die elektromagnetische Grundlage der Lorentzschen Elektrodynamik und Optik bewegter Körper.
+            </p>
+            <p>
+                Transformiert man diese Gleichungen, welche im System <m>K</m> gelten mögen, mit Hilfe der Transformationsgleichungen von <xref ref="einstein-1905-sec-3" text="custom">§ 3</xref> und <xref ref="einstein-1905-sec-6" text="custom">§ 6</xref> auf das System <m>k</m>, so erhält man die Gleichungen:
+                <!-- As printed: the right-hand column has no factor 1/V (zoomed). -->
+                <md>
+                    <mrow>\frac{1}{V}\left\{u_\xi\rho' + \frac{\partial X'}{\partial\tau}\right\} \amp = \frac{\partial N'}{\partial\eta} - \frac{\partial M'}{\partial\zeta}\,, \amp \frac{\partial L'}{\partial\tau} \amp = \frac{\partial Y'}{\partial\zeta} - \frac{\partial Z'}{\partial\eta}\,,</mrow>
+                    <mrow>\frac{1}{V}\left\{u_\eta\rho' + \frac{\partial Y'}{\partial\tau}\right\} \amp = \frac{\partial L'}{\partial\zeta} - \frac{\partial N'}{\partial\xi}\,, \amp \frac{\partial M'}{\partial\tau} \amp = \frac{\partial Z'}{\partial\xi} - \frac{\partial X'}{\partial\zeta}\,,</mrow>
+                    <mrow>\frac{1}{V}\left\{u_\zeta\rho' + \frac{\partial Z'}{\partial\tau}\right\} \amp = \frac{\partial M'}{\partial\xi} - \frac{\partial L'}{\partial\eta}\,, \amp \frac{\partial N'}{\partial\tau} \amp = \frac{\partial X'}{\partial\eta} - \frac{\partial Y'}{\partial\xi}\,,</mrow>
+                </md>
+                wobei
+                <md>
+                    <mrow>\frac{u_x - v}{1 - \frac{u_x v}{V^2}} \amp = u_\xi\,,</mrow>
+                    <mrow>\frac{u_y}{\beta\left(1 - \frac{u_x v}{V^2}\right)} \amp = u_\eta\,, \quad \rho' = \frac{\partial X'}{\partial\xi} + \frac{\partial Y'}{\partial\eta} + \frac{\partial Z'}{\partial\zeta} = \beta\left(1 - \frac{v u_x}{V^2}\right)\rho\,.</mrow>
+                    <mrow>\frac{u_z}{\beta\left(1 - \frac{u_x v}{V^2}\right)} \amp = u_\zeta\,.</mrow>
+                </md>
+                <!-- page 917 (PDF 141) -->
+                Da <mdash/> wie aus dem Additionstheorem der Geschwindigkeiten (<xref ref="einstein-1905-sec-5" text="custom">§ 5</xref>) folgt <mdash/> der Vektor (<m>u_\xi, u_\eta, u_\zeta</m>) nichts anderes ist als die Geschwindigkeit der elektrischen Massen im System <m>k</m> gemessen, so ist damit gezeigt, daß unter Zugrundelegung unserer kinematischen Prinzipien die elektrodynamische Grundlage der Lorentzschen Theorie der Elektrodynamik bewegter Körper dem Relativitätsprinzip entspricht.
+            </p>
+            <p>
+                Es möge noch kurz bemerkt werden, daß aus den entwickelten Gleichungen leicht der folgende wichtige Satz gefolgert werden kann: Bewegt sich ein elektrisch geladener Körper beliebig im Raume und ändert sich hierbei seine Ladung nicht, von einem mit dem Körper bewegten Koordinatensystem aus betrachtet, so bleibt seine Ladung auch <mdash/> von dem <q>ruhenden</q> System <m>K</m> aus betrachtet <mdash/> konstant.
+            </p>
+        </subsection>
+
+        <!-- Original: § 10. -->
+        <subsection xml:id="einstein-1905-sec-10">
+            <title>Dynamik des (langsam beschleunigten) Elektrons</title>
+            <p>
+                In einem elektromagnetischen Felde bewege sich ein punktförmiges, mit einer elektrischen Ladung <m>\varepsilon</m> versehenes Teilchen (im folgenden <q>Elektron</q> genannt), über dessen Bewegungsgesetz wir nur folgendes annehmen:
+            </p>
+            <p>
+                Ruht das Elektron in einer bestimmten Epoche, so erfolgt in dem nächsten Zeitteilchen die Bewegung des Elektrons nach den Gleichungen
+                <md>
+                    <mrow>\mu\,\frac{d^2x}{dt^2} \amp = \varepsilon X</mrow>
+                    <mrow>\mu\,\frac{d^2y}{dt^2} \amp = \varepsilon Y</mrow>
+                    <mrow>\mu\,\frac{d^2z}{dt^2} \amp = \varepsilon Z\,,</mrow>
+                </md>
+                wobei <m>x, y, z</m> die Koordinaten des Elektrons, <m>\mu</m> die Masse des Elektrons bedeutet, sofern dasselbe langsam bewegt ist.
+            </p>
+            <p>
+                Es besitze nun zweitens das Elektron in einer gewissen Zeitepoche die Geschwindigkeit <m>v</m>. Wir suchen das Gesetz, nach welchem sich das Elektron im unmittelbar darauf folgenden Zeitteilchen bewegt.
+            </p>
+            <p>
+                Ohne die Allgemeinheit der Betrachtung zu beeinflussen, können und wollen wir annehmen, daß das Elektron in dem Momente, wo wir es ins Auge fassen, sich im Koordinaten-
+                <!-- page 918 (PDF 142) -->
+                sprung befinde und sich längs der <m>X</m>-Achse des Systems <m>K</m> mit der Geschwindigkeit <m>v</m> bewege. Es ist dann einleuchtend, daß das Elektron im genannten Momente (<m>t = 0</m>) relativ zu einem längs der <m>X</m>-Achse mit der konstanten Geschwindigkeit <m>v</m> parallelbewegten Koordinatensystem <m>k</m> ruht.
+            </p>
+            <p>
+                Aus der oben gemachten Voraussetzung in Verbindung mit dem Relativitätsprinzip ist klar, daß sich das Elektron in der unmittelbar folgenden Zeit (für kleine Werte von <m>t</m>) vom System <m>k</m> aus betrachtet nach den Gleichungen bewegt:
+                <md>
+                    <mrow>\mu\,\frac{d^2\xi}{d\tau^2} \amp = \varepsilon X'\,,</mrow>
+                    <mrow>\mu\,\frac{d^2\eta}{d\tau^2} \amp = \varepsilon Y'\,,</mrow>
+                    <mrow>\mu\,\frac{d^2\zeta}{d\tau^2} \amp = \varepsilon Z'\,,</mrow>
+                </md>
+                wobei die Zeichen <m>\xi, \eta, \zeta, \tau, X', Y', Z'</m> sich auf das System <m>k</m> beziehen. Setzen wir noch fest, daß für <m>t = x = y = z = 0</m> <m>\tau = \xi = \eta = \zeta = 0</m> sein soll, so gelten die Transformationsgleichungen der §§ <xref ref="einstein-1905-sec-3" text="custom">3</xref> und <xref ref="einstein-1905-sec-6" text="custom">6</xref>, so daß gilt:
+                <md>
+                    <mrow>\tau \amp = \beta\left(t - \frac{v}{V^2}\,x\right),</mrow>
+                    <mrow>\xi \amp = \beta(x - vt)\,, \amp X' \amp = X\,,</mrow>
+                    <mrow>\eta \amp = y\,, \amp Y' \amp = \beta\left(Y - \frac{v}{V}\,N\right),</mrow>
+                    <mrow>\zeta \amp = z\,, \amp Z' \amp = \beta\left(Z + \frac{v}{V}\,M\right).</mrow>
+                </md>
+            </p>
+            <p>
+                Mit Hilfe dieser Gleichungen transformieren wir die obigen Bewegungsgleichungen vom System <m>k</m> auf das System <m>K</m> und erhalten:
+                <!-- Original: (A), printed at the left of a brace grouping three lines -->
+                <md xml:id="einstein-1905-eq-A">
+                    \left\{\begin{aligned}
+                    \frac{d^2x}{dt^2} \amp = \frac{\varepsilon}{\mu}\,\frac{1}{\beta^3}\,X\,,\\
+                    \frac{d^2y}{dt^2} \amp = \frac{\varepsilon}{\mu}\,\frac{1}{\beta}\left(Y - \frac{v}{V}\,N\right),\\
+                    \frac{d^2z}{dt^2} \amp = \frac{\varepsilon}{\mu}\,\frac{1}{\beta}\left(Z + \frac{v}{V}\,M\right).
+                    \end{aligned}\right.\tag{A}
+                </md>
+            </p>
+            <p>
+                Wir fragen nun in Anlehnung an die übliche Betrachtungsweise nach der <q>longitudinalen</q> und <q>transversalen</q> Masse
+                <!-- page 919 (PDF 143) -->
+                des bewegten Elektrons. Wir schreiben die Gleichungen <xref ref="einstein-1905-eq-A" text="custom">(A)</xref> in der Form
+                <!-- The small exponents 2 and 3 are hard to tell apart in this scan (the 2 of d^2 x looks like a 3). The second line's exponent is clearly 2; the first is read 3 and the third 2, as the masses derived below require. See notes. -->
+                <md>
+                    <mrow>\mu\beta^3\,\frac{d^2x}{dt^2} \amp = \varepsilon X = \varepsilon X'\,,</mrow>
+                    <mrow>\mu\beta^2\,\frac{d^2y}{dt^2} \amp = \varepsilon\beta\left(Y - \frac{v}{V}\,N\right) = \varepsilon Y'\,,</mrow>
+                    <mrow>\mu\beta^2\,\frac{d^2z}{dt^2} \amp = \varepsilon\beta\left(Z + \frac{v}{V}\,M\right) = \varepsilon Z'</mrow>
+                </md>
+                und bemerken zunächst, daß <m>\varepsilon X', \varepsilon Y', \varepsilon Z'</m> die Komponenten der auf das Elektron wirkenden ponderomotorischen Kraft sind, und zwar in einem in diesem Moment mit dem Elektron mit gleicher Geschwindigkeit wie dieses bewegten System betrachtet. (Diese Kraft könnte beispielsweise mit einer im letzten System ruhenden Federwage gemessen werden.) Wenn wir nun diese Kraft schlechtweg <q>die auf das Elektron wirkende Kraft</q> nennen und die Gleichung
+                <md>
+                    \text{Massenzahl} \times \text{Beschleunigungszahl} = \text{Kraftzahl}
+                </md>
+                aufrechterhalten, und wenn wir ferner festsetzen, daß die Beschleunigungen im ruhenden System <m>K</m> gemessen werden sollen, so erhalten wir aus obigen Gleichungen:
+                <md>
+                    <mrow>\text{Longitudinale Masse} \amp = \frac{\mu}{\left(\sqrt{1 - \left(\frac{v}{V}\right)^2}\right)^3}\,,</mrow>
+                    <mrow>\text{Transversale Masse} \amp = \frac{\mu}{1 - \left(\frac{v}{V}\right)^2}\,.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- "Kraft": the f is broken at the top and looks like t ("Kratt"); kept at its reading. -->
+                Natürlich würde man bei anderer Definition der Kraft und der Beschleunigung andere Zahlen für die Massen erhalten; man ersieht daraus, daß man bei der Vergleichung verschiedener Theorien der Bewegung des Elektrons sehr vorsichtig verfahren muß.
+            </p>
+            <p>
+                Wir bemerken, daß diese Resultate über die Masse auch für die ponderabeln materiellen Punkte gilt; denn ein ponderabler materieller Punkt kann durch Zufügen einer <em>beliebig kleinen</em> elektrischen Ladung zu einem Elektron (in unserem Sinne) gemacht werden.
+            </p>
+            <p>
+                Wir bestimmen die kinetische Energie des Elektrons. Bewegt sich ein Elektron vom Koordinatenursprung des Systems <m>K</m> aus mit der Anfangsgeschwindigkeit 0 beständig auf der
+                <!-- page 920 (PDF 144) -->
+                <m>X</m>-Achse unter der Wirkung einer elektrostatischen Kraft <m>X</m>, so ist klar, daß die dem elektrostatischen Felde entzogene Energie den Wert <m>\int\varepsilon X\,dx</m> hat. Da das Elektron langsam beschleunigt sein soll und infolgedessen keine Energie in Form von Strahlung abgeben möge, so muß die dem elektrostatischen Felde entzogene Energie gleich der Bewegungsenergie <m>W</m> des Elektrons gesetzt werden. Man erhält daher, indem man beachtet, daß während des ganzen betrachteten Bewegungsvorganges die erste der Gleichungen <xref ref="einstein-1905-eq-A" text="custom">(A)</xref> gilt:
+                <!-- As printed: no factor μ before the second integral. Its upper limit is a worn mark, read v. -->
+                <md>
+                    W = \int\varepsilon X\,dx = \int_0^v\beta^3 v\,dv = \mu V^2\left\{\frac{1}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} - 1\right\}.
+                </md>
+            </p>
+            <p>
+                <m>W</m> wird also für <m>v = V</m> unendlich groß. Überlichtgeschwindigkeiten haben <mdash/> wie bei unseren früheren Resultaten <mdash/> keine Existenzmöglichkeit.
+            </p>
+            <p>
+                Auch dieser Ausdruck für die kinetische Energie muß dem oben angeführten Argument zufolge ebenso für ponderable Massen gelten.
+            </p>
+            <p>
+                Wir wollen nun die aus dem Gleichungssystem <xref ref="einstein-1905-eq-A" text="custom">(A)</xref> resultierenden, dem Experimente zugänglichen Eigenschaften der Bewegung des Elektrons aufzählen.
+                <ol marker="1.">
+                    <li>
+                        <p>
+                            Aus der zweiten Gleichung des Systems <xref ref="einstein-1905-eq-A" text="custom">(A)</xref> folgt, daß eine elektrische Kraft <m>Y</m> und eine magnetische Kraft <m>N</m> dann gleich stark ablenkend wirken auf ein mit der Geschwindigkeit <m>v</m> bewegtes Elektron, wenn <m>Y = N\,.\,v/V</m>. Man ersieht also, daß die Ermittelung der Geschwindigkeit des Elektrons aus dem Verhältnis der magnetischen Ablenkbarkeit <m>A_m</m> und der elektrischen Ablenkbarkeit <m>A_e</m> nach unserer Theorie für beliebige Geschwindigkeiten möglich ist durch Anwendung des Gesetzes:
+                            <md>
+                                \frac{A_m}{A_e} = \frac{v}{V}\,.
+                            </md>
+                        </p>
+                        <p>
+                            Diese Beziehung ist der Prüfung durch das Experiment zugänglich, da die Geschwindigkeit des Elektrons auch direkt, z. B. mittels rasch oszillierender elektrischer und magnetischer Felder, gemessen werden kann.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Aus der Ableitung für die kinetische Energie des Elektrons folgt, daß zwischen der durchlaufenen Potential-
+                            <!-- page 921 (PDF 145) -->
+                            differenz und der erlangten Geschwindigkeit <m>v</m> des Elektrons die Beziehung gelten muß:
+                            <md>
+                                P = \int X\,dx = \frac{\mu}{\varepsilon}\,V^2\left\{\frac{1}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} - 1\right\}.
+                            </md>
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Wir berechnen den Krümmungsradius <m>R</m> der Bahn, wenn eine senkrecht zur Geschwindigkeit des Elektrons wirkende magnetische Kraft <m>N</m> (als einzige ablenkende Kraft) vorhanden ist. Aus der zweiten der Gleichungen <xref ref="einstein-1905-eq-A" text="custom">(A)</xref> erhalten wir:
+                            <md>
+                                -\frac{d^2y}{dt^2} = \frac{v^2}{R} = \frac{\varepsilon}{\mu}\,\frac{v}{V}\,N\,.\,\sqrt{1 - \left(\frac{v}{V}\right)^2}
+                            </md>
+                            oder
+                            <md>
+                                R = V^2\,\frac{\mu}{\varepsilon}\cdot\frac{\frac{v}{V}}{\sqrt{1 - \left(\frac{v}{V}\right)^2}}\cdot\frac{1}{N}\,.
+                            </md>
+                        </p>
+                    </li>
+                </ol>
+            </p>
+            <p>
+                Diese drei Beziehungen sind ein vollständiger Ausdruck für die Gesetze, nach denen sich gemäß vorliegender Theorie das Elektron bewegen muß.
+            </p>
+            <p>
+                Zum Schlusse bemerke ich, daß mir beim Arbeiten an dem hier behandelten Probleme mein Freund und Kollege M. Besso treu zur Seite stand und daß ich demselben manche wertvolle Anregung verdanke.
+            </p>
+            <p>
+                Bern, Juni 1905.
+            </p>
+            <p>
+                (Eingegangen 30. Juni 1905.)
+            </p>
+        </subsection>
+    </section>
 </chapter>
