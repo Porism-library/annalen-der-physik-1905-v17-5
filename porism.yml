@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: annalen-der-physik-1905-v17-5
+scan: {provider: internet-archive, provider_id: "sim_annalen-der-physik_1905_17_5", sha256: fc81b533b7f2679b4583235f351052493cedcaf147ed8e6e39f3ee0a276540f3}
