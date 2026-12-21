@@ -780,7 +780,7 @@
                 Wir fragen nun in Anlehnung an die übliche Betrachtungsweise nach der <q>longitudinalen</q> und <q>transversalen</q> Masse
                 <!-- page 919 (PDF 143) -->
                 des bewegten Elektrons. Wir schreiben die Gleichungen <xref ref="einstein-1905-eq-A" text="custom">(A)</xref> in der Form
-                <!-- The small exponents 2 and 3 are hard to tell apart in this scan (the 2 of d^2 x looks like a 3). The second line's exponent is clearly 2; the first is read 3 and the third 2, as the masses derived below require. See notes. -->
+                <!-- The small exponents 2 and 3 are hard to tell apart in this scan (the 2 of d^2 x looks like a 3). The second line's exponent is clearly 2; the first is read 3. The third line's exponent is 2, as a reviewer (znorwood2) read it on the page, 2026-12-21; the masses derived below agree. -->
                 <md>
                     <mrow>\mu\beta^3\,\frac{d^2x}{dt^2} \amp = \varepsilon X = \varepsilon X'\,,</mrow>
                     <mrow>\mu\beta^2\,\frac{d^2y}{dt^2} \amp = \varepsilon\beta\left(Y - \frac{v}{V}\,N\right) = \varepsilon Y'\,,</mrow>
