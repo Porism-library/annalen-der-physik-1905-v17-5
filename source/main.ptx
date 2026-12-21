@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Annalen der Physik, Vierte Folge, Band 17, Heft 5, Leipzig, Johann Ambrosius Barth, 1905. -->
+<!-- Catalog record: books/annalen-der-physik-1905-v17-5.yml.  Scan: internet-archive sim_annalen-der-physik_1905_17_5. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-annalen-der-physik-1905-v17-5">
+        <title>Annalen der Physik, Vierte Folge, Band 17, Heft 5</title>
+
+        <frontmatter>
+            <bibinfo>
+
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+
+        </frontmatter>
+
+        <!-- Original: 1. Die Spitzenentladung in ein- und zweiatomigen Gasen, printed pages 781-860 -->
+        <xi:include href="entries/ewers-1905.ptx"/>
+        <!-- Original: 2. Über Magnetisierung durch schnellverlaufende Ströme und die Wirkungsweise des Rutherford-Marconischen Magnetdetektors, printed pages 861-890 -->
+        <xi:include href="entries/madelung-1905.ptx"/>
+        <!-- Original: 3. Zur Elektrodynamik bewegter Körper, printed pages 891-921 -->
+        <xi:include href="entries/einstein-1905.ptx"/>
+        <!-- Original: 4. Über eine an dünnen Isolatorschichten beobachtete Erscheinung, printed pages 922-934 -->
+        <xi:include href="entries/greinacher-1905.ptx"/>
+        <!-- Original: 5. Lichtelektrische Zerstreuung an Isolatoren bei Atmosphärendruck, printed pages 935-946 -->
+        <xi:include href="entries/reiger-1905.ptx"/>
+        <!-- Original: 6. Über das Verhältnis ε/μ bei Kathodenstrahlen verschiedenen Ursprunges, printed pages 947-959 -->
+        <xi:include href="entries/reiger-1905-2.ptx"/>
+        <!-- Original: 7. Die Wärmestrahlung der Metalle, printed pages 960-976 -->
+        <xi:include href="entries/aschkinass-1905.ptx"/>
+        <!-- Original: 8. Über die Reflexion der Kathodenstrahlen an dünnen Metallblättchen. Nach Versuchen von S. Williams mitgeteilt, printed pages 977-985 -->
+        <xi:include href="entries/warburg-1905.ptx"/>
+        <!-- Original: 9. Ein Beitrag zur Bestimmung des kritischen Punktes des Wasserstoffs, printed pages 986-993 -->
+        <xi:include href="entries/olszewski-1905.ptx"/>
+        <!-- Original: 10. Weitere Versuche, das Helium zu verflüssigen, printed pages 994-998 -->
+        <xi:include href="entries/olszewski-1905-2.ptx"/>
+        <!-- Original: 11. Über die Deutlichkeit akustischer Reproduktionen unter dem Einfluß der Eigentöne, sowie über Membranen zur möglichst deutlichen Wiedergabe der Sprache, printed pages 999-1004 -->
+        <xi:include href="entries/wiersch-1905.ptx"/>
+        <!-- Original: 12. Über die Bildung von Helium aus der Radiumemanation, printed pages 1005-1008 -->
+        <xi:include href="entries/himstedt-1905.ptx"/>
+        <!-- Original: 13. Notiz über die verzerrten Bilder, welche durch Radiumbromid auf der photographischen Platte hervorgerufen werden, printed pages 1009-1011 -->
+        <xi:include href="entries/kahlbaum-1905.ptx"/>
+        <!-- Original: 14. Das Molekularvolum des gelösten Naphtalins, printed pages 1012-1017 -->
+        <xi:include href="entries/forch-1905.ptx"/>
+        <!-- Original: 15. Zur Bestimmung der Gefrierpunkte verdünnter Lösungen (Antwort an Hrn. Meyer-Wildermann), printed pages 1018-1020 -->
+        <xi:include href="entries/nernst-1905.ptx"/>
+
+    </book>
+</pretext>
