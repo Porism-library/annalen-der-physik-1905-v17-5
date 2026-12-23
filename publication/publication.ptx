@@ -17,6 +17,8 @@
         <footnotes level="0"/>
     </numbering>
     <html>
+        <!-- Open the site at the list of articles, not at the title page. -->
+        <index-page ref="book-annalen-der-physik-1905-v17-5"/>
         <!-- A link at the foot of every page; xsl/porism-html.xsl adds the page and its entry to it. -->
         <feedback href="https://github.com/porism-library/annalen-der-physik-1905-v17-5/issues/new?template=report.yml">Report a problem</feedback>
     </html>
