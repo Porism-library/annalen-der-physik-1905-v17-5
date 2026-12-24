@@ -15,12 +15,14 @@
         <title>Annalen der Physik, Vierte Folge, Band 17, Heft 5</title>
 
         <frontmatter>
-            <bibinfo>
-
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
 
         </frontmatter>
 
