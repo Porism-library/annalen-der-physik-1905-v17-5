@@ -1,0 +1,24 @@
+entry: warburg-1905
+decisions:
+  - pdf_page: 205
+    where: "§ 5, second line of the display for J_II/J_I, \"(§ 4)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page sets \"(§ 4).\" inside the display, on its last line after r Kupfer. An xref cannot stand inside md, and moving the reference out of the display would break the printed layout. The comment above the display already names the target (warburg-1905-sec-4)."
+  - pdf_page: 206
+    where: "the whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Below three lines of text the page holds only the graphs Kurve 1–4 and their captions (\"Entladungspotential … Volt. Blättchendicke = 0,53 μ.\"). It has no displayed formulas; the captions are transcribed as figure captions."
+  - pdf_page: 207
+    where: "the whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page holds only the graphs Kurve 5–9 and their captions. It has no displayed formulas; the caption lines are what the check took for formulas."
+summary: "No changes. The one reviewer finding (the \"(§ 4)\" inside a display on PDF 205) is rejected because PreTeXt cannot put an xref inside md. The two check findings about missing displays on PDF 206–207 are rejected: those pages are graphs with captions only."
