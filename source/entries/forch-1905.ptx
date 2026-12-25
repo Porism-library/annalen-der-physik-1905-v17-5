@@ -3,7 +3,211 @@
 <chapter xml:id="forch-1905" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Das Molekularvolum des gelösten Naphtalins</title>
     <author>Carl Forch</author>
+
+    <!-- page 1012 (PDF 236) -->
     <p>
-        Not yet transcribed (printed pages 1012-1017).
+        In einer früheren Arbeit<!-- Original: footnote 1, page 1012 --><fn xml:id="forch-1905-fn-forch-1903">C. Forch, <pubtitle>Ann. d. Phys.</pubtitle> 12. p. 591. 1903.</fn> ist ausgeführt, daß man für Lösungen die molekularen Volumina <m>\varphi_s</m> bez. <m>\varphi_w</m> der gelösten Stoffe bez. der Lösungsmittel aus den Dichten berechnen kann, indem man die Messungen an je zwei benachbarten Konzentrationen kombiniert. Während bei den damals behandelten Lösungen das Lösungsmittel in allen Fällen das gleiche <mdash/> nämlich Wasser <mdash/> war und die gelösten Stoffe wechselten, sind an anderer Stelle<!-- Original: footnote 2, page 1012 --><fn xml:id="forch-1905-fn-festschrift-696">C. Forch, <pubtitle>Boltzmann-Festschrift</pubtitle> p. 696. 1904.</fn> Bestimmungen der Dichte und Wärmeausdehnung gegeben, bei denen stets der gleiche Körper in vier verschiedenen Lösungsmitteln gelöst war, so daß sich hier der Einfluß der letzteren studieren läßt. Im folgenden soll für diese Lösungen die Berechnung der Molekularvolumina der beiden in den Lösungen vorhandenen Stoffe durchgeführt werden.
     </p>
+    <p>
+        Bezeichnen wie früher<!-- The page prints the footnote mark 1) again here; page 1012 has only one footnote 1), attached above to "Arbeit". --> <m>m_s</m> und <m>\varphi_s</m> den Molekulargehalt bez. das Molekularvolumen des gelösten festen Körpers und <m>m_w</m> und <m>\varphi_w</m> die gleichen Größen des Lösungsmittels jedesmal bezogen auf den in der Lösung vorhandenen Zustand und ein Liter Lösung, so gilt unter der schon früher erwähnten Bedingung, daß in der Lösung beide Stoffe ein selbständiges Molekulardasein führen, die Beziehung:
+        <!-- As printed: the second product is w_w · φ_w, where the text defines m_w. -->
+        <md>
+            m_s \cdot \varphi_s + w_w \cdot \varphi_w = 1000\,.
+        </md>
+        Ebenso muß sein:
+        <!-- The multiplication dots of this display are printed low, on the baseline (m_s . dφ_s), unlike the centred dots of the display above. -->
+        <md>
+            m_s \cdot d\varphi_s + m_w \cdot d\varphi_w = dv\,,
+        </md>
+        wenn <m>d\varphi_s</m> bez. <m>d\varphi_w</m> die Änderungen von <m>\varphi_s</m> bez. <m>\varphi_w</m> für 1<degree/> Temperaturerhöhung sind, wobei man unter <m>dv</m> die Volum<!-- page 1013 (PDF 237) -->zunahme eines Liters der Lösung für die gleiche Temperaturzunahme verstehen muß. Auch diese Gleichung enthält wie die erstgenannte zwei Unbekannte, läßt sich also gleichfalls durch Kombination der für zwei benachbarte Konzentrationen geltenden Versuchsdaten lösen.
+    </p>
+    <p>
+        <xref ref="forch-1905-tab-1" text="custom">Tab. I</xref> gibt die so berechneten Werte für Naphtalin in Toluol, Chloroform, Schwefelkohlenstoff und Äthyläther.
+    </p>
+    <!-- Original: Tabelle I. (no caption). The table staggers its rows: m_s and m_w stand on the line of each concentration; phi_s, phi_w, d phi_s, d phi_w, computed from two neighbouring concentrations, stand on a line between them. -->
+    <table xml:id="forch-1905-tab-1">
+        <title/>
+        <tabular halign="right">
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <row bottom="minor">
+                <cell><m>m_s</m></cell>
+                <cell><m>m_w</m></cell>
+                <cell><m>\varphi_s</m></cell>
+                <cell><m>\varphi_w</m></cell>
+                <cell><m>d\varphi_s</m></cell>
+                <cell><m>d\varphi_w</m></cell>
+            </row>
+            <row halign="center">
+                <cell colspan="6">Naphtalin in Toluol.</cell>
+            </row>
+            <row><cell>0,3382</cell><cell>9,0248</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>123,37</cell><cell>106,18</cell><cell>0,0799</cell><cell>0,1138</cell></row>
+            <row><cell>0,6248</cell><cell>8,6918</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>123,31</cell><cell>106,18</cell><cell>0,0882</cell><cell>0,1132</cell></row>
+            <row><cell>1,0173</cell><cell>8,2360</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>123,60</cell><cell>106,15</cell><cell>0,0862</cell><cell>0,1134</cell></row>
+            <row><cell>1,4096</cell><cell>7,7792</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>123,56</cell><cell>106,16</cell><cell>0,0990</cell><cell>0,1111</cell></row>
+            <row><cell>1,7721</cell><cell>7,3573</cell><cell/><cell/><cell/><cell/></row>
+            <row halign="center">
+                <cell colspan="6">Naphtalin in Chloroform.</cell>
+            </row>
+            <row><cell>0,5385</cell><cell>11,5727</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>123,50</cell><cell>80,66</cell><cell>0,0804</cell><cell>0,1026</cell></row>
+            <row><cell>1,1234</cell><cell>10,6772</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>123,42</cell><cell>80,67</cell><cell>0,0758</cell><cell>0,1032</cell></row>
+            <row><cell>1,7091</cell><cell>9,7812</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>123,49</cell><cell>80,65</cell><cell>0,1038</cell><cell>0,0983</cell></row>
+            <row><cell>2,0422</cell><cell>9,2711</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>123,33</cell><cell>80,70</cell><cell>0,0958</cell><cell>0,0999</cell></row>
+            <row><cell>2,6117</cell><cell>8,4008</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>123,73</cell><cell>80,58</cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell>3,1664</cell><cell>7,5491</cell><cell/><cell/><cell/><cell/></row>
+            <row halign="center">
+                <cell colspan="6">Naphtalin in Schwefelkohlenstoff.</cell>
+            </row>
+            <row><cell>0,4853</cell><cell>15,6289</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>124,67</cell><cell>60,087</cell><cell>0,0919</cell><cell>0,0708</cell></row>
+            <row><cell>0,9586</cell><cell>14,6469</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>124,52</cell><cell>60,121</cell><cell>0,1066</cell><cell>0,0698</cell></row>
+            <row><cell>1,3269</cell><cell>13,8841</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>124,56</cell><cell>60,121</cell><cell>0,1019</cell><cell>0,0711</cell></row>
+            <row><cell>1,8752</cell><cell>12,7481</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>124,07</cell><cell>60,192</cell><cell>0,0969</cell><cell>0,0705</cell></row>
+            <row><cell>2,3465</cell><cell>11,7767</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>125,00</cell><cell>60,004</cell><cell>0,0724</cell><cell>0,0761</cell></row>
+            <row><cell>2,7528</cell><cell>10,9302</cell><cell/><cell/><cell/><cell/></row>
+            <row halign="center">
+                <cell colspan="6">Naphtalin in Äthyläther.</cell>
+            </row>
+            <row><cell>0,2990</cell><cell>9,3483</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>114,3</cell><cell>103,4</cell><cell>0,011</cell><cell>0,165</cell></row>
+            <row><cell>0,5704</cell><cell>9,0432</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>115,8</cell><cell>103,0</cell><cell>0,038</cell><cell>0,157</cell></row>
+            <row><cell>0,8931</cell><cell>8,6813</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>117,1</cell><cell>103,13</cell><cell>0,002</cell><cell>0,166</cell></row>
+            <row><cell>1,1985</cell><cell>8,3346</cell><cell/><cell/><cell/><cell/></row>
+            <row><cell/><cell/><cell>117,43</cell><cell>103,08</cell><cell>0,070</cell><cell>0,157</cell></row>
+            <row><cell>1,5679</cell><cell>7,9134</cell><cell/><cell/><cell/><cell/></row>
+            <!-- The 0 after the comma in 103,08 of this row is broken in the print (it looks like C). -->
+            <row><cell/><cell/><cell>117,43</cell><cell>103,08</cell><cell>0,038</cell><cell>0,160</cell></row>
+            <row><cell>1,8511</cell><cell>7,5905</cell><cell/><cell/><cell/><cell/></row>
+        </tabular>
+    </table>
+
+    <!-- page 1014 (PDF 238) -->
+    <p>
+        Was die Genauigkeit anlangt, welche die berechneten <m>\varphi</m> und <m>d\varphi</m> beanspruchen dürfen, so sei bemerkt, daß ein Fehler in <m>m_s</m> von beispielsweise 0,1 Proz. in <m>\varphi_s</m> als ein Fehler von 0,2<ndash/>0,5 Proz. erscheint, je nach der Konzentration, für welche gerade die Rechnung durchgeführt wird. Weit ungünstiger liegen die Verhältnisse für <m>d\varphi</m>; hier kann ein Fehler von 0,5 Proz. in <m>dv</m> als solcher von 12 Proz. in <m>d\varphi_s</m> wiederkehren. Es sind nun aber derartige Fehler bei den Messungen der Dichte und Wärmeausdehnung der hier behandelten Lösungen mit Lösungsmitteln von hohem Dampfdruck und großer Wärmeausdehnung nicht ausgeschlossen.<!-- Original: footnote 1, page 1014 --><fn xml:id="forch-1905-fn-festschrift-698">Vgl. die Schätzung der Beobachtungsfehler; <pubtitle>Boltzmann-Festschrift</pubtitle> p. 698 u. 704. 1904.</fn> Sieht man von den <m>d\varphi_s</m> für die Ätherlösungen ab, so wird man die Übereinstimmung der Werte für jedes Lösungsmittel unter sich als recht befriedigend bezeichnen dürfen.
+    </p>
+    <p>
+        Um das im weiteren nötige Molekularvolum des festen Naphtalins zu bestimmen, wurde dessen Dichte nach der Schwebemethode in Kochsalzlösungen bei 22<degree/> ermittelt. Sie ist bezogen auf Wasser von 4<degree/> gleich 1,168. Man wird also für 18<degree/> 1,170 annehmen dürfen. [Der in der Literatur meist aufgeführte Wert 1,145 ist nicht unwesentlich kleiner. In Kochsalzlösung von dieser Dichte schwimmen aber <em>vollkommen luftfreie</em> Naphtalinpartikeln stets.] Aus dieser Dichte erhält man das Molekularvolumen des festen Naphtalins zu 109,4, also bedeutend kleiner als hier in den Lösungen. Berücksichtigt man aber die <em>Volumkontraktion</em>, die Naphtalin beim Festwerden wohl infolge der Kristallisation zeigt, so erhält man ein vollkommen anderes Resultat. Die Volumkontraktion hat A. Heydweiller bestimmt, indem er das Volum von festem und unterkühltem flüssigen Naphtalin bei der gleichen Temperatur maß und auf die Erstarrungstemperatur graphisch extrapolierte.<!-- Original: footnote 2, page 1014 --><fn xml:id="forch-1905-fn-heydweiller-538">A. Heydweiller, <pubtitle>Wied. Ann.</pubtitle> 61. p. 538. 1897.</fn> Sie beträgt im Mittel 15,0 Proz. des Volums des schmelzenden Naphtalins.
+    </p>
+    <p>
+        Denkt man sich das Naphtalin bei 18<degree/> gleichsam <em>ohne Temperaturerhöhung</em> geschmolzen, indem man seinem Molekularvolum eine der Kristallisationskontraktion entsprechende Ver<!-- page 1015 (PDF 239) -->größerung erteilt, so erhält man als Molekularvolum <m>\Phi_s'</m> der <em>so</em> verflüssigten Phase 125,7, also einen Wert, der nicht wesentlich größer ist, als die in Chloroform, Schwefelkohlenstoff und Toluol gefundenen. Gleichwohl sind diese merklich und wohl auch verbürgt kleiner als <m>\Phi_s'</m>, bis zu gut 2 Proz. bei Toluol und Chloroform. Die gute Übereinstimmung, die bei Toluol <m>\pm 0{,}10</m> Proz., bei Chloroform <m>\pm 0{,}09</m> und bei Schwefelkohlenstoff <m>\pm 0{,}16</m> Proz. beträgt, spricht dafür, daß es sich hier um Volumverhältnisse handelt, bei denen eine wenn auch geringe Kontraktion eintritt, und zwar scheint diese sich wesentlich auf das Naphtalin und nicht auf die Lösungsmittel zu erstrecken; denn die <m>\varphi_w</m> weichen von den <m>\Phi_w</m> der reinen Stoffe nicht weiter ab, als die Fehlergrenzen gestatten. <mdash/> Auch die <m>d\varphi_w</m> sind von den <m>d\varphi</m> der reinen Lösungsmittel wenig verschieden.
+    </p>
+    <p>
+        Wesentlich anders liegen die Verhältnisse bei Äthyläther; hier nimmt <m>\varphi_s</m> mit wachsender Verdünnung ab und ist auch bei stärkeren Konzentrationen viel kleiner als bei den anderen Lösungsmitteln. Ein ausgesprochener Gang in <m>\varphi_w</m> ist nicht nachgewiesen, wohl aber ist hier <m>\varphi_w</m> von <m>\Phi_w</m> merklich <mdash/> im Mittel 0,3 Proz. <mdash/> verschieden. Auf die <m>d\varphi</m> ist hier weniger Gewicht zu legen, da die benutzten <m>dv</m> weniger genau sind und graphisch ausgeglichen werden mußten. Gleichwohl erkennt man, daß der Mittelwert für <m>d\varphi_s</m> hier sehr abweicht von den für die drei anderen Lösungsmitteln gefundenen. <mdash/> Jedenfalls geht aus allem hervor, daß bei Äther die Verhältnisse bei weitem nicht so einfach liegen, wie bei den drei zuerst behandelten Lösungsmitteln und daß die Lösungen von Naphtalin in Äther schon eher an die von schwach dissoziierten Salzen oder Säuren in Wasser erinnern.
+    </p>
+    <p>
+        Für die Wärmeausdehnung des <em>festen</em> Naphtalins war mir in der Literatur kein Wert zugänglich. Es wurde deshalb eine wenn auch nur angenäherte Bestimmung ausgeführt. Versuche nach der Methode des Auftriebes in Wasser führten nicht zu einem befriedigenden Resultate, da es nicht gelang, größere Stücke bez. Mengen festen Naphtalins unter Wasser ohne Verluste vollkommen luftfrei zu erhalten. Es wurde darum die Längenausdehnung eines 25 cm langen Stabes aus Naphtalin mit Spiegel und Skala gemessen. Die fünf endgültigen <em>Einzel<!-- page 1016 (PDF 240) -->werte</em> weichen im Maximum nur um 4 Proz. voneinander ab, der Mittelwert hat also für die vorliegenden Zwecke ausreichende Genauigkeit. Der Längenausdehnungskoeffizient zwischen 15<degree/> und 34<degree/> ist gleich 0,0000516, also die Volumausdehnung 0,000 155. Für festes kristallinisches Naphtalin ist also <m>d\varphi_s = 0{,}017</m>. Legt man <m>\Phi_s'</m> mit 125,7 zugrunde, so kommt man auf 0,019. Am nächsten kommt von den in den Lösungen gefundenen <m>d\varphi_s</m> diesem Werte der in Äther, doch sind <mdash/> wie schon erwähnt <mdash/> die zugrunde liegenden <m>dv</m>-Werte zu ungenau, als daß man hieran weitere Schlüsse knüpfen dürfte. Die aus den besseren <m>dv</m>-Werten in Toluol, Chloroform und Schwefelkohlenstoff gewonnenen <m>d\varphi_s</m> liegen weit höher, aber andererseits sehr nahe bei den für flüssiges reines Naphtalin sich ergebenden Werten der Wärmeausdehnung. Aus den Angaben von Heydweiller, Kopp, Lossen und Zander<!-- Original: footnote 1, page 1016 --><fn xml:id="forch-1905-fn-heydweiller-537">A. Heydweiller, <pubtitle>Wied. Ann.</pubtitle> 61. p. 537. 1897; Kopp, Lossen u. Zander nach: <pubtitle>Tabellen von Landolt u. Börnstein</pubtitle>, 2. Aufl. p. 107. 1894.</fn> erhält man im Mittel, indem man <m>\varphi_s = 124</m> zugrunde legt, für das Intervall 80<ndash/>100<degree/> <m>d\varphi_{\text{Flüssig}} = 0{,}095</m> (etwa).
+    </p>
+    <p>
+        Eine Übersicht der aus <xref ref="forch-1905-tab-1" text="custom">Tab. I</xref> folgenden Mittelwerte gibt <xref ref="forch-1905-tab-2" text="custom">Tab. II</xref>.
+    </p>
+    <!-- Original: Tabelle II. Mittelwerte. In the first column the word "Naphtalin" is set vertically, with a brace that spans all four rows; here it stands in the first row only. -->
+    <table xml:id="forch-1905-tab-2">
+        <title>Mittelwerte</title>
+        <tabular halign="right">
+            <col halign="left"/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <col halign="left"/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <row bottom="minor">
+                <cell/>
+                <cell><m>\varphi_s</m></cell>
+                <cell><m>\Phi_s'</m></cell>
+                <cell><m>d\varphi_s</m></cell>
+                <cell><m>d\varphi_{\text{Fl.}}</m></cell>
+                <cell/>
+                <cell><m>\varphi_w</m></cell>
+                <cell><m>\Phi_w</m></cell>
+                <cell><m>d\varphi_w</m></cell>
+                <cell><m>d\varphi_{\text{rein}}</m></cell>
+            </row>
+            <row>
+                <cell>Naphtalin</cell>
+                <cell>123,46</cell>
+                <cell>125,7</cell>
+                <cell>0,0883</cell>
+                <cell>0,095</cell>
+                <cell>Tol.</cell>
+                <cell>106,17</cell>
+                <cell>106,18</cell>
+                <cell>0,1129</cell>
+                <cell>0,1134</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>123,49</cell>
+                <cell>125,7</cell>
+                <cell>0,0889</cell>
+                <cell>0,095</cell>
+                <cell>Chlf.</cell>
+                <cell>80,65</cell>
+                <cell>80,69</cell>
+                <cell>0,1010</cell>
+                <cell>0,1021</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>124,56</cell>
+                <cell>125,7</cell>
+                <cell>0,0939</cell>
+                <cell>0,095</cell>
+                <cell><m>\text{CS}_2</m></cell>
+                <cell>60,105</cell>
+                <cell>60,106</cell>
+                <cell>0,0716</cell>
+                <cell>0,0703</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>114,3 bis 117,4</cell>
+                <cell>125,7</cell>
+                <cell>0,03</cell>
+                <cell>0,095</cell>
+                <cell>Äth.</cell>
+                <cell>103,1</cell>
+                <cell>103,40</cell>
+                <cell>0,161</cell>
+                <cell>0,1652</cell>
+            </row>
+        </tabular>
+    </table>
+
+    <paragraphs xml:id="forch-1905-zusammenfassung">
+        <title>Zusammenfassung</title>
+        <p>
+            In Chloroform, Toluol und Schwefelkohlenstoff gelöstes Naphtalin zeigt Volumverhältnisse, als wäre es bei niederer Temperatur verflüssigt; die Volumina sind in bezug auf gelösten Körper wie auf Lösungsmittel wesentlich additiv und unabhängig von der Konzentration, wie auch früher die spezifischen Wärmen, aus denen der betreffenden Substanzen
+            <!-- page 1017 (PDF 241) -->
+            sich nahezu additiv berechnen ließen, und die Lösungswärme unabhängig von der Konzentration und bei Schwefelkohlenstoff und Toluol nahe gleich der Schmelzwärme gefunden wurde.<!-- Original: footnote 1, page 1017 --><fn xml:id="forch-1905-fn-forch-1903-209">C. Forch, <pubtitle>Ann. d. Phys.</pubtitle> 12. p. 209 u. 216. 1903.</fn> Im Gegensatz steht das Verhalten in Äther; diese Lösungen haben <mdash/> analog hierzu <mdash/> von der Konzentration abhängige Lösungswärmen und höhere spezifische Wärmen als den additiv berechneten Werten entspricht.
+        </p>
+        <p>
+            Darmstadt, Technische Hochschule.
+        </p>
+        <p>
+            (Eingegangen 17. Juli 1905.)
+        </p>
+    </paragraphs>
 </chapter>

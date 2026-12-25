@@ -1,0 +1,10 @@
+entry: forch-1905
+decisions:
+  - pdf_page: 236
+    where: "second paragraph, first line: \"Bezeichnen wie früher¹)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "A repeated footnote mark pointing back to the same footnote 1) is a doubled footnote mark, which the standing rules settle: the footnote is set once, at its first mark, and the second mark is recorded in a comment, as the file already does."
+summary: "The one finding (a repeated footnote mark 1) on PDF 236) is settled by the standing rule for doubled footnote marks and was rejected; the transcription is unchanged."
