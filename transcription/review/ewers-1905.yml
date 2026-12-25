@@ -1,0 +1,46 @@
+entry: ewers-1905
+decisions:
+  - pdf_page: 45
+    where: "the whole page (Tabellen 8 and 9)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page holds only Tabellen 8 and 9 and one line of running text; the lines the check took for displays are table headings (p = ..., M = ...), not formulas"
+  - pdf_page: 66
+    where: "the whole page (Tabellen 22 and 23)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page is all table (Tabellen 22, 23); no displayed formulas"
+  - pdf_page: 69
+    where: "the whole page (Tabellen 24 and 25)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page is all table (Tabellen 24, 25) under a heading; no displayed formulas"
+  - pdf_page: 73
+    where: "Stickstoff, Reihe I, 1. Minimumpotentiale, '... negative Entladung bei 18°. Bei der positiven Entladung ...'"
+    pdf_pages: [72, 73]
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "the page runs on with no break after 'bei 18°.'; the two paragraphs are joined, and the xml:id ewers-1905-p-stickstoff-150 (target of the 'p. 849' xref) moved to the opening tag of the joined paragraph, which begins on PDF 72"
+  - pdf_page: 76
+    where: "the whole page (end of Tabelle 30, Tabelle 31)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page holds tables and one paragraph of prose that names formulas (I), (II) only by number; nothing is displayed"
+  - pdf_page: 79
+    where: "Zusammenfassung, 2., italic statement before (Ia): 'M und, der Wurzel'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "zoomed at 300 dpi, the mark after 'und' has the same shape as the comma after 'L,' on the next line: a printed stray comma. It is now kept as printed, with a comment marking it as a misprint"
+summary: "Two reviewer findings fixed: a paragraph break the page doesn't have on PDF 73 (the xref target id moved to the joined paragraph), and a stray printed comma on PDF 79 now kept with a misprint comment. All four checks about missing displays were rejected because those pages hold only tables."

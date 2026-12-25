@@ -1578,12 +1578,10 @@
                             <row><cell/><cell><m>-</m></cell><cell>1525</cell><cell>1270</cell><cell>950</cell><cell>680</cell></row>
                         </tabular>
                     </table>
-                    <p>
+                    <p xml:id="ewers-1905-p-stickstoff-150">
                         Trägt man diese Werte wieder, wie <xref ref="ewers-1905-p-tab1-intro" text="custom">p. 813</xref> angegeben, graphisch auf, so erkennt man, daß der Stickstoff hinsichtlich seines Minimumpotentiales dasselbe Gesetz befolgt, welches wir schon bei allen anderen Gasen angetroffen haben; es ändert sich also auch hier das Minimumpotential proportional der Quadratwurzel aus den Drucken. Während nun aber beim Wasserstoff bei 703 mm Hg und <m>18^{\circ}</m> der Unterschied der Minimumpotentiale für positives und negatives Vorzeichen nur etwa 300 Volt betrug, ergibt sich hier beim Stickstoff bei demselben Druck und derselben Temperatur ein Unterschied von über 1000 Volt, und zwar in erster Linie infolge des sehr hohen positiven Minimumpotentiales. So kommt es denn, daß beim Wasserstoff die Minimumpotentialwerte für positives
                         <!-- page 849 (PDF 73) -->
                         Vorzeichen bei tieferen Temperaturen schon in den Bereich der Minimumpotentiale für negatives Vorzeichen bei höheren Temperaturen fallen, während beim Stickstoff selbst bei den tiefsten Temperaturen die Minimumpotentialwerte für positive Entladung noch etwa um 700 Volt höher liegen, als die bei gleicher Dichte erhaltenen Werte für die negative Entladung bei <m>18^{\circ}</m>.
-                    </p>
-                    <p xml:id="ewers-1905-p-stickstoff-150">
                         Bei der positiven Entladung laufen die Geraden, welche den obigen Zusammenhang für verschiedene Temperaturen darstellen, einander nahezu parallel, und zwar nimmt mit abnehmender Temperatur zugleich mit dem Druck auch das Minimumpotential beständig ab. Indessen ergibt sich auch hier wieder (vgl. <xref ref="ewers-1905-p-stillstand" text="custom">p. 835</xref>), daß bei einem Drucke von etwa 150 mm Hg die Gültigkeit des obigen Gesetzes aufhört, und die Minimumpotentiale sodann, und zwar hier beim Stickstoff höchstwahrscheinlich bei allen Temperaturen, bei weiterer Druckerniedrigung eine Weile nur sehr wenig abnehmen.
                     </p>
                     <p>
@@ -1764,7 +1762,7 @@
         </p>
         <p>
             <!-- The law is set in italics as a paragraph of its own, without a heading; kept as emphasis (see notes). -->
-            <em>Das Produkt aus dem Minimumpotential <m>M</m> und der Wurzel aus der mittleren freien Weglänge <m>L</m>, dividiert durch die Wurzel aus der Anzahl <m>n</m> der Atome in Molekül, also der Ausdruck</em>
+            <em>Das Produkt aus dem Minimumpotential <m>M</m> und,<!-- as printed: a stray comma after "und" (misprint) --> der Wurzel aus der mittleren freien Weglänge <m>L</m>, dividiert durch die Wurzel aus der Anzahl <m>n</m> der Atome in Molekül, also der Ausdruck</em>
             <!-- Original: (Ia), label at the left -->
             <md xml:id="ewers-1905-eq-Ia">
                 \sqrt{\frac{L}{n}} \cdot M = A \tag{Ia}
