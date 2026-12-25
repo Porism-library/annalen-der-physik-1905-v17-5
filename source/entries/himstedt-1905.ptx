@@ -1,10 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 12. Über die Bildung von Helium aus der Radiumemanation -->
 <chapter xml:id="himstedt-1905" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 1005 (PDF 229) -->
+    <!-- The heading prints a semicolon after the title, before the byline. -->
     <title>Über die Bildung von Helium aus der Radiumemanation</title>
+    <!-- Byline as printed: "von F. Himstedt und G. Meyer." -->
     <author>F. Himstedt</author>
     <author>G. Meyer</author>
+
+    <!-- The next two lines are centred under the byline, in small type; a chapter allows no subtitle, so they are paragraphs. The volume number 16 is in bold. -->
     <p>
-        Not yet transcribed (printed pages 1005-1008).
+        Zweite Mitteilung.
+    </p>
+    <p>
+        (Aus <pubtitle>Freib. Ber.</pubtitle> 16. p. 10. 1905.)
+    </p>
+    <p>
+        Verschiedene mündliche wie schriftliche Anfragen und Mitteilungen, die an uns bezüglich unserer Publikation über den oben genannten Vorgang<!-- Original: footnote 1, page 1005 --><fn xml:id="himstedt-1905-fn-erste-mitteilung"><pubtitle>Berichte d. naturf. Ges. Freiburg i. B.</pubtitle> 16. p. 222f. 1904.</fn> gekommen sind, veranlassen uns, in Kürze noch über einige Versuche zu berichten, die wir zum Teil schon vor der ersten Mitteilung, zum Teil aber erst kürzlich ausgeführt haben.
+    </p>
+    <!-- Original: the numbers 1. to 4. begin paragraphs in the running text; kept as words of the paragraphs. -->
+    <p>
+        1. Wir haben dieselben Versuche, die wir mit <m>\mathrm{RaBr_2}</m><!-- The small subscript is cut like a 3 here and throughout (see conventions); the formula is radium bromide, RaBr₂. --> angestellt haben, auch mit <m>\mathrm{BaBr_2}</m> in genau derselben Weise ausgeführt. Trotzdem wir hierbei viel größere Substanzmengen verwenden konnten, haben wir nie eine Spur einer Heliumlinie entdecken können. Wir besitzen noch drei Röhren, die mit Radiumemanation gefüllt wurden, in denen das Heliumspektrum jederzeit mit Leichtigkeit gesehen werden kann. Daß in jenen Kontrollröhren nicht die Spur davon zu sehen ist, dient uns als Beweis dafür, daß das He nicht auf andere Weise, etwa aus der Zimmerluft etc., in unsere Röhren hineingekommen sein kann.
+    </p>
+    <p>
+        2. Wir haben in unserer ersten Mitteilung darauf hingewiesen, daß es vor allem darauf ankommt, den Einwand zu beseitigen, das Helium könne <q>verschlepptes</q> Gas sein, herstammend aus den Mineralien, welche als Ausgangsmaterial für die Gewinnung des Radiums gedient haben, und von denen es bekannt ist, daß sie Helium abgeben können. Erscheint es an sich auch recht unwahrscheinlich, daß sich das Gas durch die vielen für die Darstellung des Ra erforderlichen chemischen Prozesse hindurchgerettet haben soll, so läßt sich andererseits, wie wir selbst ausdrücklich erwähnt haben, als
+        <!-- page 1006 (PDF 230) -->
+        Stütze für eine solche Annahme die Hartnäckigkeit anführen, mit der z. B. Palladium den Wasserstoff festhält.
+    </p>
+    <p>
+        Wir haben ein mit Wasserstoff beladenes Palladiumblech im Vakuum einer Quarzröhre mit der Gebläseflamme 30 Minuten lang bei fortwährendem Arbeiten einer vorzüglich wirkenden Kahlbaumschen<!-- letter-spaced name, set as plain text --> Pumpe auf helle Rotglut erhitzt, und haben mit <m>\mathrm{CO_2}</m> dann so lange gespült, bis der Wasserstoff spektral nicht mehr nachweisbar war. Nach 3 Tagen ließ sich nach dem Erhitzen auf Rotglut wieder Wasserstoff nachweisen. Nachdem dieser wieder in der oben angegebenen Weise fortgeschafft war, konnte nach 8 Tagen noch einmal Wasserstoff nachgewiesen werden. Eine Wiederholung der gleichen Prozedur nach längerer Pause gab leider kein einwandfreies Resultat mehr, da die Röhre durchschlagen wurde.
+    </p>
+    <p>
+        Ganz anders verliefen aber Versuche mit Cleveit. Wir haben im Vakuum eines schwer schmelzbaren Glasrohres 0,3 g Cleveit mit <m>\mathrm{SO_4KH}</m> mit kräftiger Bunsenflamme 15 Minuten lang erhitzt, haben mit Wasserstoff ausgespült, bis keine Heliumlinie mehr zu sehen war, und soweit als möglich ausgepumpt. Nach 3 Tagen war bei abermaligem Erhitzen vielleicht noch eine Andeutung der <m>D_3</m>-Linie vorhanden, doch konnte man hierüber im Zweifel sein, und das um so mehr, als selbst 30 Minuten langes Erhitzen keine Verstärkung der in Frage kommenden Linie ergab. Wiederholtes Erhitzen der Röhre nach 14 Tagen hat uns nie spektral nachweisbare Mengen von Helium geliefert.
+    </p>
+    <p>
+        Wir haben ferner 0,25 g pulverisierten Cleveit allein (ohne <m>\mathrm{SO_4KH}</m>) 30 Minuten lang mit der Gebläseflamme im Vakuum des Quarzrohres auf helle Rotglut erhitzt, dabei fortgesetzt das frei werdende Helium weggepumpt und mit Wasserstoff weggespült, und haben dann bei späteren vielfach wiederholten Erhitzungen nie mehr in dem Rohre Helium nachweisen können.
+    </p>
+    <p>
+        3. Im Hinblick auf die Resultate dieser Versuche mit Cleveit scheint uns der folgende Versuch mit <m>\mathrm{RaBr_2}</m> besondere Beachtung zu verdienen.
+    </p>
+    <p>
+        Zirka 40 mg <m>\mathrm{RaBr_2}</m> wurden in einem langen Quarzrohre im Vakuum so stark erhitzt, daß die Substanz an das andere gekühlte Ende des Rohres hinüber sublimierte. Das Rohr wurde hierauf sehr gründlich mit Wasserstoff gespült und aufs
+        <!-- page 1007 (PDF 231) -->
+        äußerste evakuiert. Am folgenden Tage wurde das Radium, soweit möglich, wieder zurücksublimiert. Hierbei erschien das Rohr kurze Zeit wie mit einer schwach rötlich leuchtenden Wolke erfüllt zu sein, und im Spektrum traten in auffallender Weise die Linien 4341 und 4686 hervor, die offenbar identisch sind mit den stärksten Ra-Linien dieses Spektralbezirkes. Ob die übrigen Ra-Linien auch vorhanden waren, können wir nicht angeben, da wir nach ihnen nicht gesucht haben, weil unsere Aufmerksamkeit auf die He-Linien gerichtet war. Von diesen war keine Spur zu sehen. Nachdem das Rohr noch einmal mit Wasserstoff gespült war, wurde dasselbe soweit ausgepumpt, daß es durch Teslaströme gerade noch zum Leuchten gebracht werden konnte.
+    </p>
+    <!-- The whole of the next paragraph is set in bold type. -->
+    <p>
+        <alert>Nach 6 Wochen konnte in diesem Rohre, ohne daß dasselbe wieder erwärmt worden war, Helium nachgewiesen werden.</alert>
+    </p>
+    <p>
+        Durch diesen Versuch scheint uns der Einwand vom <q>verschleppten</q> und <q>okkludierten</q> Helium unhaltbar geworden zu sein, denn wir kennen keinen Vorgang, bei welchem eine Substanz, trotzdem sie durch Sublimation in den gas- bez. dampfförmigen Zustand übergeführt wird, ein fremdes Gas absolut festhält, um es nachher freiwillig langsam abzugeben. Die Vorstellung, welche sehr wohl geeignet erscheint, die Beobachtungen am Palladium zu erklären, daß nämlich das okkludierte Gas nur langsam aus dem Inneren des Metalles an die Oberfläche diffundieren kann, läßt sich im vorliegenden Falle wohl sicher nicht anwenden.
+    </p>
+    <p>
+        4. Eine Möglichkeit bliebe allerdings noch übrig, um die vorstehend beschriebenen Tatsachen auch ohne die Annahme einer Umwandlung von Radiumemanation in Helium erklären zu können. Man könnte sich nämlich vorstellen, daß eine kleine Menge von aus den Uranerzen stammenden Heliums bei der Darstellung des Ra mit einem Teile desselben ein Helid gebildet hätte, so daß also das, was man bisher als reines <m>\mathrm{RaBr_2}</m> angesehen hat, in Wirklichkeit ein Gemisch von <m>\mathrm{RaBr_2}</m> mit einer vielleicht nur ganz geringen Menge eines hypothetischen Helids sein würde. Es wäre nun natürlich denkbar, daß dieses Helid des Radiums sich ohne Zersetzung sublimieren ließe, aber dann müßte man, um das Resultat des obigen Versuches erklären
+        <!-- page 1008 (PDF 232) -->
+        zu können, annehmen, daß dieselbe Substanz, die trotz der hohen Sublimationstemperatur keine nachweisbare Zersetzung bez. Abspaltung von He gezeigt hat, nachträglich sich ganz unabhängig von der Temperatur zersetzt, und He abgibt, und zwar in derselben regelmäßigen Weise, in der die Bildung der Emanation vor sich geht, denn daß ein inniger Zusammenhang zwischen Radiumemanation und Helium besteht, scheint uns nach allen vorliegenden Versuchen über jeden Zweifel erhaben.
+    </p>
+    <!-- "Freiburg" is letter-spaced on the page. -->
+    <p>
+        Freiburg i. B., den 20. April 1905.
+    </p>
+    <p>
+        (Eingegangen 14. Juli 1905.)
     </p>
 </chapter>
