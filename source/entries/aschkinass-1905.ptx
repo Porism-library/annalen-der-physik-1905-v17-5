@@ -3,7 +3,385 @@
 <chapter xml:id="aschkinass-1905" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Die Wärmestrahlung der Metalle</title>
     <author>E. Aschkinass</author>
+
+    <!-- page 960 (PDF 184) -->
     <p>
-        Not yet transcribed (printed pages 960-976).
+        Die spektrale Verteilung der von einem absolut schwarzen Körper ausgestrahlten Energie läßt sich in Übereinstimmung mit der Erfahrung durch die von Hrn. Planck<!-- Original: footnote 1, page 960 --><fn xml:id="aschkinass-1905-fn-planck">M. Planck, <pubtitle>Ann. d. Phys.</pubtitle> 4. p. 553. 1901.</fn> auf theoretischem Wege abgeleitete Formel
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-1" number="yes">E = c_1\, \lambda^{-5} \left(e^{\frac{c_2}{\lambda T}} - 1\right)^{-1}</mrow>
+        </md>
+        darstellen, in welcher <m>E</m> die Intensität der Strahlung von der Wellenlänge <m>\lambda</m> und der absoluten Temperatur <m>T</m> bedeutet; <m>c_1</m> und <m>c_2</m> sind dabei konstante Größen, von denen <m>c_2</m> den Wert 14600 besitzt, wenn, wie es geschehen soll, 1 μ als Maßeinheit der Wellenlänge benutzt wird. Aus der Planckschen Formel ergeben sich ohne weiteres die drei Grundgesetze der schwarzen Strahlung, nämlich, indem wir mit <m>\lambda_m</m> die Wellenlänge des der Temperatur <m>T</m> entsprechenden Energiemaximums <m>E_m</m> bezeichnen, erstens das Verschiebungsgesetz:
+        <!-- Original: (2) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-2" number="yes">\lambda_m T = \text{const.} = \frac{c_2}{4{,}9651} = 2940,</mrow>
+        </md>
+        ferner die Beziehung
+        <!-- Original: (3) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-3" number="yes">E_m = \text{const.} \cdot T^5</mrow>
+        </md>
+        und schließlich das Stefan-Boltzmannsche Gesetz der Gesamtstrahlung
+        <!-- Original: (4) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-4" number="yes">\int_0^\infty E\, d\lambda = \text{const.} \cdot T^4.</mrow>
+        </md>
+    </p>
+    <p>
+        Haben wir es nun mit einem <em>nicht</em> schwarzen Körper zu tun, so wird von diesem bei der Wellenlänge <m>\lambda</m> und der Temperatur <m>T</m> eine Strahlung <m>S</m> ausgesandt, die außer von <m>\lambda</m> und <m>T</m> auch noch von seinem Reflexionsvermögen abhängt, im übrigen aber von keiner weiteren Größe, sofern wir die Festsetzung treffen <mdash/> und dies möge im folgenden stets vorausgesetzt werden <mdash/>, daß die Schichtdicke der emittierenden
+        <!-- page 961 (PDF 185) -->
+        Substanz genügend groß sei, um von den in Betracht kommenden Strahlen keinen merklichen Bruchteil hindurchzulassen. Bezeichnen wir dann mit <m>R</m> das prozentische Reflexionsvermögen des betreffenden Körpers für Strahlen der Wellenlänge <m>\lambda</m>, so ist nach dem Kirchhoffschen Satze
+        <!-- Original: (5) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-5" number="yes">S = \frac{100 - R}{100}\, E = c_1\, \frac{100 - R}{100}\, \lambda^{-5} \left(e^{\frac{c_2}{\lambda T}} - 1\right)^{-1}.</mrow>
+        </md>
+        Hierin ist <m>R</m> eine im allgemeinen unregelmäßige Funktion von <m>\lambda</m> und <m>T</m>; infolgedessen erscheint es ausgeschlossen, daß für die Strahlung eines nicht schwarzen Körpers <em>allgemein</em> gültige Gesetze von der Art der durch Gleichung <xref ref="aschkinass-1905-eq-2" text="custom">(2)</xref> bis <xref ref="aschkinass-1905-eq-4" text="custom">(4)</xref> dargestellten Beziehungen bestehen.
+    </p>
+    <p>
+        Von zuverlässigen Beobachtungen über die Strahlung gewöhnlicher Körper liegt bisher nur ein spärliches Material vor. Am gründlichsten ist die Emission des Platins untersucht worden. Lummer und Kurlbaum bez. Lummer und Pringsheim fanden, daß für dieses Metall innerhalb eines ziemlich weiten Wellenlängen- und Temperaturbereiches, ähnlich wie für den absolut schwarzen Körper, einfache Beziehungen der Größen <m>\lambda_m</m>, <m>S_m</m> und <m>\int_0^\infty S\, d\lambda</m> zur absoluten Temperatur zutage treten. Daraus kann man bereits entnehmen, daß die funktionelle Abhängigkeit des Reflexionsvermögens des Platins von <m>\lambda</m> und <m>T</m> innerhalb jener Gültigkeitsgrenzen eine <em>einfache</em> Gestalt besitzen muß.
+    </p>
+    <p>
+        Im folgenden möge nun gezeigt werden, daß sich aus bereits vorliegenden Kenntnissen Strahlungsgesetze von beschränkter Gültigkeit für alle Metalle ableiten lassen.
+    </p>
+    <p>
+        Aus den Untersuchungen von Hagen und Rubens<!-- Original: footnote 1, page 961 --><fn xml:id="aschkinass-1905-fn-hagen-rubens-1903">E. Hagen und H. Rubens, <pubtitle>Ann. d. Phys.</pubtitle> 11. p. 873. 1903.</fn> hat sich eine einfache Beziehung zwischen der elektrischen Leitungsfähigkeit der Metalle und ihrem Reflexionsvermögen für Strahlen relativ großer Wellenlänge ergeben, eine Gesetzmäßigkeit, zu welcher auch, wie die Herren Drude u. Planck gezeigt haben<!-- Original: footnote 2, page 961 --><fn xml:id="aschkinass-1905-fn-drude-planck">P. Drude, <pubtitle>Physik des Äthers</pubtitle> p. 574. 1894; <pubtitle>Verh. d. Deutschen Physik. Gesellsch.</pubtitle> 5. p. 142. 1903; M. Planck, <pubtitle>Sitzungsber. d. k. Akad. d. Wiss. zu Berlin</pubtitle> 1903. p. 278; vgl. auch E. Cohn, <pubtitle>Das elektromagnetische Feld</pubtitle> p. 444. 1900.</fn>,
+        <!-- page 962 (PDF 186) -->
+        die Maxwellsche elektromagnetische Theorie des Lichtes führt. Nach den eben genannten Autoren ist nämlich
+        <!-- Original: (6) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-6" number="yes">100 - R = \frac{36{,}5}{\sqrt{\lambda}} \sqrt{w},</mrow>
+        </md>
+        worin <m>w</m> den spezifischen Ohmschen Widerstand des betreffenden Metalles bedeutet. Betrachten wir nun die Strahlung <m>S</m> eines solchen Metalles lediglich in dem Gebiete des langwelligen Spektrums, in welchem die Gleichung <xref ref="aschkinass-1905-eq-6" text="custom">(6)</xref> erfüllt wird, so erhalten wir aus <xref ref="aschkinass-1905-eq-5" text="custom">(5)</xref> und <xref ref="aschkinass-1905-eq-6" text="custom">(6)</xref> den Ausdruck
+        <md>
+            S = \frac{0{,}365}{\sqrt{\lambda}} \sqrt{w}\, E,
+        </md>
+        also
+        <!-- Original: (7) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-7" number="yes">S = c_1 \cdot 0{,}365 \sqrt{w}\, \lambda^{-5{,}5} \left(e^{\frac{c_2}{\lambda T}} - 1\right)^{-1}.</mrow>
+        </md>
+        Hierin ist <m>w</m> natürlich noch eine Funktion von <m>T</m>.
+    </p>
+    <p>
+        Beschränken wir unsere Betrachtung ferner auf so tiefe Temperaturen, daß das Energiemaximum <m>S_m</m> selbst noch innerhalb des Gültigkeitsbereiches der Gleichung <xref ref="aschkinass-1905-eq-6" text="custom">(6)</xref> fällt, so erhalten wir die spektrale Lage von <m>S_m</m>, indem wir in üblicher Weise <m>\partial S / \partial \lambda = 0</m> setzen, wobei ja die Abhängigkeit des Widerstandes von der Temperatur nicht in Frage kommt. Es ergibt sich dann zunächst die transzendente Gleichung
+        <md>
+            e^{\frac{c_2}{\lambda_m T}} \left(1 - \frac{c_2}{5{,}5\, \lambda_m T}\right) = 1.
+        </md>
+        Als Lösung dieser Gleichung findet man
+        <md>
+            \frac{c_2}{\lambda_m T} = 5{,}4770;
+        </md>
+        folglich ist
+        <md>
+            \lambda_m T = \frac{14600}{5{,}4770},
+        </md>
+        also
+        <!-- Original: (8) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-8" number="yes">\lambda_m T = 2666.</mrow>
+        </md>
+    </p>
+    <p>
+        Es ergibt sich demnach, daß bei tiefen Temperaturen auch die Metalle ein dem Wienschen analoges Verschiebungsgesetz befolgen, indem das Produkt aus der Wellenlänge des Energiemaximums und der absoluten Temperatur hier gleichfalls eine Konstante darstellt. Während aber der Wert dieser Konstanten für den absolut schwarzen Körper 2940 beträgt,
+        <!-- page 963 (PDF 187) -->
+        ist er für die Metalle 2666, so daß bei gleichen Temperaturen das Energiemaximum für die letzteren bei kürzeren Wellen liegt als für den schwarzen Körper. (Das Verhältnis der <m>\lambda_m</m> für Metalle zu derjenigen für den schwarzen Körper ist gleich 0,91.)
+    </p>
+    <p>
+        Aus dem Verschiebungsgesetze <xref ref="aschkinass-1905-eq-8" text="custom">(8)</xref> in Verbindung mit Gleichung <xref ref="aschkinass-1905-eq-7" text="custom">(7)</xref> folgt nun sofort für die Größe des Energiemaximums <m>S_m</m>:
+        <md>
+            S_m = \frac{c_1 \cdot 0{,}365 \sqrt{w}}{2666^{5{,}5} \left(e^{5{,}4770} - 1\right)}\, T^{5{,}5},
+        </md>
+        also
+        <!-- Original: (9) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-9" number="yes">S_m = c_1 \cdot 2{,}204 \cdot 10^{-22} \sqrt{w}\, T^{5{,}5}.</mrow>
+        </md>
+        Die Beziehungen <xref ref="aschkinass-1905-eq-8" text="custom">(8)</xref> und <xref ref="aschkinass-1905-eq-9" text="custom">(9)</xref> müssen bei genügend langen Wellen (und tiefen Temperaturen) strenge Gültigkeit besitzen.
+    </p>
+    <p>
+        Wir führen nun noch die weitere Beschränkung ein, daß die Energiemaxima bei so langen Wellen liegen, d. h. die Temperaturen so tief sein mögen, daß diejenige Strahlungsenergie, welche auf die kurzen, schon außerhalb des Gültigkeitsbereiches der Gleichung <xref ref="aschkinass-1905-eq-6" text="custom">(6)</xref> liegenden, Wellen entfällt <mdash/> oder doch die Differenz zwischen dieser tatsächlich vorhandenen Energie und der nach Gleichung <xref ref="aschkinass-1905-eq-7" text="custom">(7)</xref> auch für jene Spektralgebiete berechneten Intensitätswerte <mdash/> gegenüber der langwelligen Energie vernachlässigt werden kann. In diesem Falle werden wir aus unserer Gleichung <xref ref="aschkinass-1905-eq-7" text="custom">(7)</xref> einen angenähert richtigen Wert auch für die Gesamtstrahlung erhalten, nämlich
+        <md>
+            \int_0^\infty S\, d\lambda = c_1 \cdot 0{,}365 \sqrt{w} \int_0^\infty \lambda^{-5{,}5} \left(e^{\frac{c_2}{\lambda T}} - 1\right)^{-1} d\lambda.
+        </md>
+        Zur Berechnung des Integrals führe man die Substitution
+        <md>
+            \frac{c_2}{\lambda T} = x
+        </md>
+        ein, also
+        <md>
+            d\lambda = -\frac{c_2}{T x^2}\, dx.
+        </md>
+        Es folgt dann
+        <md>
+            \int_0^\infty S\, d\lambda = \frac{c_1 \cdot 0{,}365 \sqrt{w}\, T^{4{,}5}}{c_2^{4{,}5}} \int_0^\infty \frac{x^{3{,}5}\, dx}{e^x - 1}.
+        </md>
+        <!-- page 964 (PDF 188) -->
+        Bezeichnen wir das Integral auf der rechten Seite mit <m>Z</m>, so erhalten wir durch Reihenentwickelung
+        <md>
+            Z = \int_0^\infty x^{3{,}5} \left(e^{-x} + e^{-2x} + e^{-3x} + \dots\right) dx.
+        </md>
+        Hieraus ergibt sich weiter
+        <md>
+            Z = \int_0^\infty x^{3{,}5}\, e^{-x}\, dx \left(1 + \frac{1}{2^{4{,}5}} + \frac{1}{3^{4{,}5}} + \dots\right),
+        </md>
+        also
+        <md>
+            Z = 1{,}0547 \int_0^\infty x^{3{,}5}\, e^{-x}\, dx.
+        </md>
+        Somit haben wir das obige Integral auf ein Eulersches Integral zweiter Gattung, nämlich auf die Gammafunktion des Argumentes 4,5, zurückgeführt, so daß wir schreiben können
+        <md>
+            Z = 1{,}0547\, \Gamma(4{,}5).
+        </md>
+        Nach einem bekannten Satze aus der Theorie der <m>\Gamma</m>-Funktionen ist nun
+        <md>
+            \Gamma(4{,}5) = \frac{\sqrt{\pi}}{2^7}\, \frac{\Gamma(8)}{\Gamma(4)} = \frac{\sqrt{\pi}}{2^7}\, \frac{7!}{3!},
+        </md>
+        folglich
+        <md>
+            Z = 1{,}0547\, \frac{\sqrt{\pi}}{2^7}\, \frac{7!}{3!} = 12{,}2680
+        </md>
+        und demnach ergibt sich für die gesuchte Gesamtstrahlung
+        <md>
+            \int_0^\infty S\, d\lambda = \frac{c_1 \cdot 0{,}365 \sqrt{w}\, T^{4{,}5}}{c_2^{4{,}5}}\, 12{,}2680,
+        </md>
+        also
+        <!-- Original: (10) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-10" number="yes">\int_0^\infty S\, d\lambda = c_1 \cdot 8{,}156 \cdot 10^{-19} \sqrt{w}\, T^{4{,}5}.</mrow>
+        </md>
+    </p>
+    <p>
+        Die Gleichungen <xref ref="aschkinass-1905-eq-8" text="custom">(8)</xref>, <xref ref="aschkinass-1905-eq-9" text="custom">(9)</xref> und <xref ref="aschkinass-1905-eq-10" text="custom">(10)</xref> enthalten die für alle Metalle bei tiefen Temperaturen gültigen Strahlungsgesetze. Was zunächst das Verschiebungsgesetz <xref ref="aschkinass-1905-eq-8" text="custom">(8)</xref> anbelangt, so zeigt es eine bemerkenswerte Übereinstimmung mit den Resultaten
+        <!-- page 965 (PDF 189) -->
+        der Lummer-Pringsheimschen Untersuchungen<!-- Original: footnote 1, page 965 --><fn xml:id="aschkinass-1905-fn-lp-1899-a">O. Lummer u. E. Pringsheim, <pubtitle>Verh. d. Deutschen Physik. Gesellsch. zu Berlin</pubtitle> 1. p. 215. 1899.</fn> über die Energieverteilung im Spektrum des blanken Platins. Diese Messungen erstreckten sich auf ein Temperaturintervall von 802<ndash/>1845<degree/> abs., wobei die Lage des Energiemaximums von 3,2 μ bis 1,4 μ wanderte, und ergaben das Verschiebungsgesetz
+        <md>
+            \lambda_m T = \text{const.} = 2630.
+        </md>
+        Der Zahlenwert dieses Produktes variierte innerhalb des angegebenen Beobachtungsbereiches zwischen 2570 und 2690, ohne jedoch einen regelmäßigen Gang mit der Temperatur erkennen zu lassen. Die Übereinstimmung mit unserem theoretisch gefundenen Werte 2666 ist daher als vollkommen zu betrachten. Das Spektralgebiet, auf welches sich jene experimentellen Beobachtungen beziehen, liegt nun aber schon ziemlich weit außerhalb des Bereiches, für das die Voraussetzungen unserer Theorie erfüllt zu sein schienen. Damit die Verschiebung der Energiemaxima streng nach Maßgabe der Gleichung <xref ref="aschkinass-1905-eq-8" text="custom">(8)</xref> vor sich gehe, ist es ja erforderlich, daß die Absorption <m>(100 - R)</m> umgekehrt proportional der Wurzel aus der Wellenlänge verlaufe.<!-- Original: footnote 2, page 965 --><fn xml:id="aschkinass-1905-fn-rueckwaerts">Man kann auch rückwärts aus der auf experimentellem Wege von Lummer und Pringsheim gefundenen Beziehung <m>\lambda_m T = 2630</m> den Zusammenhang zwischen<!-- A speck after "zwischen" on the page, read as dirt. --> <m>100 - R</m> und <m>\lambda</m> berechnen, indem man von dem Ansatz <m>S = \frac{100 - R}{100}\, E = f(\lambda)\, E</m><!-- The page sets this formula on its own line; PreTeXt allows no display in a footnote. --> ausgeht. Man findet dann sehr leicht, daß <m>f(\lambda)</m> <mdash/> bei konstanter Temperatur <mdash/> sehr nahe proportional <m>1 / \sqrt{\lambda}</m> sein muß, falls <m>\lambda_m T = 2630</m> ist.</fn> Aus den Beobachtungen von Hagen und Rubens<!-- Original: footnote 3, page 965 --><fn xml:id="aschkinass-1905-fn-hagen-rubens-1902-a">E. Hagen u. H. Rubens, <pubtitle>Ann. d. Phys.</pubtitle> 8. p. 1. 1902.</fn> geht aber hervor, daß diese Bedingung zwischen 1,4 und 3,2 μ auch beim Platin keineswegs erfüllt ist. Allerdings ist zu beachten, daß jene Hagen-Rubensschen Reflexionsmessungen sich sämtlich nur auf Zimmertemperatur beziehen; für die Lage der Energiemaxima kommt es aber darauf an, welche spektrale Verteilung die Reflexion bei der Temperatur des strahlenden Körpers besitzt. Es läßt sich daher wohl die Schlußfolgerung ziehen, daß sich das Reflexionsvermögen im kurzwelligen Teile des ultraroten Spektrums in der Weise mit
+        <!-- page 966 (PDF 190) -->
+        der Temperatur ändert, daß das Produkt <m>(100 - R) \sqrt{\lambda}</m> daselbst bei höheren Temperaturen weniger stark mit <m>\lambda</m> variiert als bei Zimmertemperatur. Freilich kommt aber noch der Umstand hinzu, daß die Lage der Energiemaxima gegen geringe Schwankungen des Reflexionsvermögens überhaupt ziemlich unempfindlich ist.
+    </p>
+    <p>
+        Die Gleichungen <xref ref="aschkinass-1905-eq-9" text="custom">(9)</xref> und <xref ref="aschkinass-1905-eq-10" text="custom">(10)</xref> enthalten noch nicht die vollständigen Beziehungen zwischen maximaler Energie bez. Gesamtstrahlung und Temperatur; denn der spezifische Widerstand <m>w</m>, der in diesen Formeln und auch in Gleichung <xref ref="aschkinass-1905-eq-7" text="custom">(7)</xref> auftritt, ist ja selbst noch eine Funktion von <m>T</m>.<!-- Original: footnote 1, page 966, running on to page 967. The page sets three formulas of this note on lines of their own and a table in it; a footnote holds neither a display nor a table, so the formulas are inline here and the table follows the paragraph, with a comment. --><fn xml:id="aschkinass-1905-fn-hagen-rubens-total">Man kann die oben bezeichneten Formeln offenbar zur Berechnung spezieller Fälle benutzen, wenn die Größe des spezifischen Widerstandes auch für die in Frage kommenden Temperaturen bekannt ist. Hagen und Rubens haben in ihrer schon zitierten Arbeit behufs Richtigstellung älterer, ersichtlich fehlerhafter, Messungen von O. Wiedeburg gelegentlich auch die Gesamtstrahlung einiger Metalle, nämlich von Silber, Platin, Stahl und Manganin, bei 100<degree/> C. miteinander verglichen. Für diese Temperatur liegt das Energiemaximum zwischen 7 und 8 μ, d. h. der wesentliche Teil der Gesamtstrahlung in einem Spektralgebiete, in welchem sich die Beziehung <m>100 - R = \frac{0{,}365}{\sqrt{\lambda}} \sqrt{w}</m><!-- As printed: 0,365 here, where equation (6) has 36,5. --> in den meisten Fällen noch einigermaßen erfüllt zeigt. Da die Verfasser in derselben Arbeit auch die spezifischen Widerstände der von ihnen benutzten Metalle und deren Temperaturkoeffizienten mitteilen, so habe ich versucht, die oben für die Gesamtstrahlung abgeleitete Gleichung <xref ref="aschkinass-1905-eq-10" text="custom">(10)</xref> auf jene Messungsergebnisse anzuwenden. Unter Berücksichtigung des Umstandes, daß bei den Messungen ein Schirm von Zimmertemperatur (18<degree/> C.) benutzt wurde, müßten die für die einzelnen Metalle beobachteten Werte gemäß unserer Formel der Größe <m>\sqrt{w_{373^\circ}}\, 373^{4{,}5} - \sqrt{w_{291^\circ}}\, 291^{4{,}5}</m> proportional sein. Dieser Ausdruck liefert, wenn wir den für Manganin hiernach berechneten Wert gleich 1 setzen, folgende relative Strahlungsintensitäten (vgl. unter <q>berechnet</q>). Die zweite Reihe enthält (unter <q>beobachtet</q>)<!-- Here the page sets the table of this note; it follows this paragraph in the text. --> die entsprechenden von Hagen und Rubens (<pubtitle>Ann. d. Phys.</pubtitle> 11. p. 888.<!-- The last digit of 888 is worn and could be read as 3 (883); the old-style 3 and 8 of this type are much alike. --> <!-- the note continues at the foot of page 967 (PDF 191) -->1903) experimentell ermittelten Werte (wiederum auf die Strahlung von Manganin als Einheit bezogen). Wie man sieht, ist die Übereinstimmung zwischen Rechnung und Beobachtung für Platin und Stahl eine vorzügliche, während sich freilich für Silber eine bedeutende Diskrepanz zeigt. Auch die Reflexionsmessungen derselben Autoren lassen erkennen, daß von jenen Metallen sich in der Gegend von 7<ndash/>8 μ das Silber am schlechtesten der Beziehung <m>\frac{(100 - R) \sqrt{\lambda}}{\sqrt{w}} = \text{konst.}</m> fügt. Immerhin wäre aber auch nach den Reflexionsbeobachtungen der Herren Hagen und Rubens ein höherer Wert als 0,12 für die relative Strahlungsintensität des Silbers zu erwarten gewesen; doch mag wohl den Emissionsmessungen eine größere Sicherheit zukommen.</fn> In erster
+        <!-- page 967 (PDF 191) -->
+        Annäherung kann man nun bekanntlich den Temperaturkoeffizienten des Widerstandes der reinen Metalle dem Ausdehnungskoeffizienten der permanenten Gase gleichsetzen, so daß sich ihr spezifischer Widerstand <m>w</m> bei einer beliebigen absoluten Temperatur <m>T</m> zu
+        <!-- Original: (11) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-11" number="yes">w = w_0\, \frac{T}{273}</mrow>
+        </md>
+        ergibt, wenn unter <m>w_0</m> der spezifische Widerstand bei 0<degree/> C. verstanden wird.
+    </p>
+    <!-- The table of the footnote on page 966 (PDF 190), set there between "(unter „beobachtet“)" and "die entsprechenden von Hagen und Rubens". -->
+    <tabular top="major" halign="center">
+        <col halign="left" right="major"/>
+        <col right="minor"/>
+        <col right="minor"/>
+        <col right="minor"/>
+        <col/>
+        <row bottom="major">
+            <cell/>
+            <cell>Silber</cell>
+            <cell>Platin</cell>
+            <cell>Stahl</cell>
+            <cell>Manganin</cell>
+        </row>
+        <row>
+            <cell>berechnet</cell>
+            <cell>0,23</cell>
+            <cell>0,58</cell>
+            <cell>0,79</cell>
+            <cell>1</cell>
+        </row>
+        <row>
+            <cell>beobachtet</cell>
+            <cell>0,12</cell>
+            <cell>0,58</cell>
+            <cell>0,83</cell>
+            <cell>1</cell>
+        </row>
+    </tabular>
+    <p>
+        Streng genommen ist der Temperaturkoeffizient ja allerdings weder für alle Metalle der gleiche, noch auch innerhalb weiter Temperaturintervalle für ein und denselben Leiter konstant. Man darf indessen den Fehler, den man begeht, indem man den Widerstand nach jener angenäherten Beziehung zur absoluten Temperatur berechnet, nicht überschätzen. Die genauesten Beobachtungen über die Abhängigkeit des Widerstandes von der Temperatur sind für Platin angestellt worden. So gibt u. a. Holborn<!-- Original: footnote 1, page 967 --><fn xml:id="aschkinass-1905-fn-holborn">L. Holborn, <pubtitle>Ann. d. Phys.</pubtitle> 6. p. 242. 1901.</fn> eine zweikonstantige Formel an, durch welche sich seine diesbezüglichen Messungen zwischen 0 und 500<degree/> C. vorzüglich darstellen lassen. Berechnet man nun den Wert von <m>\sqrt{w}</m> <mdash/> in allen unseren Strahlungsformeln tritt ja niemals der Widerstand selbst, sondern nur die Wurzel aus <m>w</m> auf <mdash/> einerseits nach Gleichung <xref ref="aschkinass-1905-eq-11" text="custom">(11)</xref> und andererseits nach der empirischen Formel von Holborn, so bleiben die Differenzen dieser Wertepaare bis zu der höchsten Temperatur (500<degree/> C.), bei welcher Messungen angestellt worden sind, unter<!-- page 968 (PDF 192) -->halb 1 Proz. Auch für Temperaturen weit unter 0<degree/> C. ergeben sich aus Gleichung <xref ref="aschkinass-1905-eq-11" text="custom">(11)</xref> für <m>\sqrt{w}</m> Werte, die bis auf wenige Prozente mit den vorliegenden Beobachtungen übereinstimmen. Ähnlich liegen die Verhältnisse auch bei den anderen Metallen, soweit uns für solche schon das erforderliche Beobachtungsmaterial zur Verfügung steht. Wie groß die Fehler bei sehr hohen Temperaturen werden, läßt sich einstweilen nicht übersehen, da diesbezügliche zuverlässige Beobachtungen noch vollständig fehlen. Die Mehrzahl unserer Betrachtungen sollte sich ja aber ohnedies auf mäßige Temperaturen beschränken.
+    </p>
+    <p>
+        Führen wir nun die Beziehung <xref ref="aschkinass-1905-eq-11" text="custom">(11)</xref> in unsere Strahlungsformeln ein, so erhalten wir zunächst aus Gleichung <xref ref="aschkinass-1905-eq-7" text="custom">(7)</xref> für die bei irgend einer Temperatur und Wellenlänge <mdash/> natürlich wieder innerhalb des beschränkten Geltungsbereiches <mdash/> von einem Metall emittierte Energie den Ausdruck
+        <!-- Original: (12) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-12" number="yes">S = c_1 \cdot 0{,}0221 \sqrt{w_0} \sqrt{T}\, \lambda^{-5{,}5} \left(e^{\frac{c_2}{\lambda T}} - 1\right)^{-1}.</mrow>
+        </md>
+        Ferner ergibt sich aus Gleichung <xref ref="aschkinass-1905-eq-9" text="custom">(9)</xref> für das Energiemaximum
+        <!-- Original: (13) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-13" number="yes">S_m = c_1 \cdot 1{,}334 \cdot 10^{-23} \sqrt{w_0}\, T^6</mrow>
+        </md>
+        und aus Gleichung <xref ref="aschkinass-1905-eq-10" text="custom">(10)</xref> für die Gesamtstrahlung
+        <!-- Original: (14) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-14" number="yes">\int_0^\infty S\, d\lambda = c_1 \cdot 4{,}936 \cdot 10^{-20} \sqrt{w_0}\, T^5.</mrow>
+        </md>
+        Bei der Emission der reinen Metalle ist demnach bei relativ niedrigen Temperaturen die <em>Maximalenergie der sechsten</em> und <em>die Gesamtstrahlung der fünften Potenz der absoluten Temperatur</em> (und beide der Wurzel aus den spezifischen Widerständen der betreffenden Strahlungsquellen) proportional. Das sind nun wieder dieselben Beziehungen, die sich auf empirischem Wege für die Strahlung des Platins bereits früher ergeben haben. Lummer und Kurlbaum<!-- Original: footnote 1, page 968 --><fn xml:id="aschkinass-1905-fn-lk-1898-a">O. Lummer u. F. Kurlbaum, <pubtitle>Verh. d. Physik. Gesellsch. zu Berlin</pubtitle> 17. p. 106. 1898.</fn> fanden nämlich, daß die Gesamtemission dieses Metalles innerhalb des Temperaturintervalles von 700<ndash/>1800<degree/> abs. mit der fünften Potenz der absoluten Temperatur fortschreitet, und die Versuche von
+        <!-- page 969 (PDF 193) -->
+        Lummer und Pringsheim<!-- Original: footnote 1, page 969 --><fn xml:id="aschkinass-1905-fn-lp-1899-b">O. Lummer u. E. Pringsheim, <pubtitle>Verh. d. Deutschen Physik. Gesellsch. zu Berlin</pubtitle> 1. p. 215. 1899.</fn> führten zu dem Resultate, daß die Energiemaxima des Platins zwischen 800 und 1850<degree/> abs. der sechsten Potenz von <m>T</m> proportional seien. Wir begegnen hier also analogen Verhältnissen wie bei dem Verschiebungsgesetze <xref ref="aschkinass-1905-eq-8" text="custom">(8)</xref>, indem wir sehen, daß die für relativ niedrige Temperaturen abgeleiteten Strahlungsgesetze <xref ref="aschkinass-1905-eq-13" text="custom">(13)</xref> und <xref ref="aschkinass-1905-eq-14" text="custom">(14)</xref> noch innerhalb recht weiter Temperaturgrenzen <mdash/> wenigstens bei Platin <mdash/> erfüllt werden. Es ist nicht unwahrscheinlich, daß dies auch für die meisten anderen reinen Metalle zutreffen wird. Starke Abweichungen dürften dagegen schon für tiefe Temperaturen bei solchen Legierungen zu erwarten sein, die, wie z. B. Manganin, einen außerordentlich kleinen Temperaturkoeffizienten des Widerstandes besitzen. Es kann ferner keinem Zweifel unterliegen, daß bei den hohen Temperaturen der Lummer-Kurlbaum-Pringsheimschen Beobachtungen den Gesetzen <xref ref="aschkinass-1905-eq-13" text="custom">(13)</xref> und <xref ref="aschkinass-1905-eq-14" text="custom">(14)</xref> keine <em>absolute</em> Genauigkeit zukommt. Auch den genannten Autoren zufolge handelt es sich hier nur um angenähert gültige Beziehungen.
+    </p>
+    <p>
+        Wir wollen nun noch die Strahlung des absolut schwarzen Körpers mit derjenigen der Metalle, wie sie sich aus den obigen Entwickelungen ergeben hat, vergleichen. Aus <xref ref="aschkinass-1905-eq-1" text="custom">(1)</xref> und <xref ref="aschkinass-1905-eq-12" text="custom">(12)</xref> erhalten wir
+        <!-- Original: (15) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-15" number="yes">\frac{E}{S} = \frac{1}{0{,}0221 \sqrt{w_0}}\, \frac{\sqrt{\lambda}}{\sqrt{T}}.</mrow>
+        </md>
+        Die Metalle werden hiernach um so <q>schwärzer</q>, je höher ihre Temperatur steigt. Selbstverständlich gilt auch die letzte Gleichung nur bis zu einer gewissen Temperaturgrenze, da ja der Quotient <m>E / S</m> niemals kleiner als 1 werden kann.
+    </p>
+    <p>
+        Da sich ferner <m>E_m</m> und <m>\int E\, d\lambda</m> zahlenmäßig aus der Planckschen Formel <xref ref="aschkinass-1905-eq-1" text="custom">(1)</xref> der Energieverteilung berechnen läßt <mdash/> es ist nämlich
+        <!-- Original: (16) -->
+        <!-- As printed: the middle member has 1 in its numerator, without c_1. -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-16" number="yes">E_m = \frac{1}{2940^5 \left(e^{4{,}9651} - 1\right)}\, T^5 = c_1 \cdot 3{,}196 \cdot 10^{-20}\, T^5</mrow>
+        </md>
+        und
+        <!-- Original: (17) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-17" number="yes">\int_0^\infty E\, d\lambda = \frac{c_1}{c_2^4}\, 6{,}4938\, T^4 = c_1 \cdot 1{,}429 \cdot 10^{-16}\, T^4 \;\text{—},</mrow>
+        </md>
+        <!-- page 970 (PDF 194) -->
+        so ergeben sich aus <xref ref="aschkinass-1905-eq-13" text="custom">(13)</xref> und <xref ref="aschkinass-1905-eq-14" text="custom">(14)</xref> in Verbindung mit diesen Werten folgende Ausdrücke für die Verhältnisse der Energiemaxima bez. der Gesamtstrahlungen des absolut schwarzen Körpers und eines Metalles:
+        <!-- Original: (18) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-18" number="yes">\frac{E_m}{S_m} = \frac{2396}{\sqrt{w_0}\, T}</mrow>
+        </md>
+        und
+        <!-- Original: (19) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-19" number="yes">\frac{\displaystyle\int_0^\infty E\, d\lambda}{\displaystyle\int_0^\infty S\, d\lambda} = \frac{2895}{\sqrt{w_0}\, T}.</mrow>
+        </md>
+        Jeder dieser beiden Quotienten ist also der absoluten Temperatur umgekehrt proportional.
+    </p>
+    <p>
+        Lummer und Kurlbaum haben die Gesamtstrahlung des blanken Platins mit der des schwarzen Körpers bei verschiedenen, relativ hohen, Temperaturen unmittelbar miteinander verglichen. Sie geben in ihrer Mitteilung<!-- Original: footnote 1, page 970 --><fn xml:id="aschkinass-1905-fn-lk-1898-b">O. Lummer u. F. Kurlbaum, <pubtitle>Verh. d. Deutschen Physik. Gesellsch. zu Berlin</pubtitle> 17. p. 106. 1898.</fn> Zahlenwerte an für die Größen
+        <md>
+            \frac{\varepsilon}{T_2^4 - T_1^4} \quad \text{und} \quad \frac{\sigma}{T_2^4 - T_1^4},
+        </md>
+        wobei <m>T_1</m> die Temperatur des Bolometers (290<degree/> abs.) und <m>T_2</m> diejenige der Strahlungsquelle, <m>\varepsilon</m> die relative Gesamtstrahlung des schwarzen Körpers, <m>\sigma</m> diejenige des Metalles gegen das Bolometer bedeutet. Man braucht also die zusammengehörigen jener Wertepaare nur durcheinander zu dividieren, um die Größe <m>\varepsilon / \sigma</m> aus den Beobachtungen zu erhalten. Da sich die Größe <m>\varepsilon / T_2^4 - T_1^4</m> im Einklange mit dem Stefan-Boltzmannschen Gesetze bis auf durchschnittlich 1 Proz. als konstant erweist, so habe ich ihren Mittelwert zur Berechnung jener Quotienten benutzt. Die so gewonnenen Zahlen sind in der folgenden Tabelle unter <q><m>\varepsilon / \sigma</m> beob.</q> nebst den zugehörigen absoluten Temperaturen zusammengestellt.
+    </p>
+    <p>
+        Da ich gezeigt hatte, daß die Resultate unserer theoretischen Betrachtungen in mehrfacher Hinsicht auch noch bei hohen Temperaturen mit den Beobachtungen an Platin über<!-- page 971 (PDF 195) -->einstimmen, so erschien es von Interesse, zu prüfen, inwieweit eine Übereinstimmung etwa auch in quantitativer Beziehung vorhanden wäre. Es wurden daher die Quotienten <m>\varepsilon / \sigma</m> für die Temperaturen der Lummer-Kurlbaumschen Messungen nach unseren oben abgeleiteten Formeln berechnet. Für die höchsten Temperaturen kann man zu diesem Zwecke offenbar die Gleichung <xref ref="aschkinass-1905-eq-19" text="custom">(19)</xref> selbst benutzen, da man in diesen Fällen die relative Strahlung der absoluten Strahlung gleich setzen darf. Allgemein wird jedoch
+        <md>
+            \frac{\varepsilon}{\sigma} = \frac{\left[\displaystyle\int_0^\infty E\, d\lambda\right]_{T_2} - \left[\displaystyle\int_0^\infty E\, d\lambda\right]_{T_1}}{\left[\displaystyle\int_0^\infty S\, d\lambda\right]_{T_2} - \left[\displaystyle\int_0^\infty S\, d\lambda\right]_{T_1}}
+        </md>
+        zu setzen sein. Daher ergibt sich
+        <md>
+            \frac{\varepsilon}{\sigma} = \frac{2895}{\sqrt{w_0}}\, \frac{T_2^4 - T_1^4}{T_2^5 - T_1^5}.
+        </md>
+        Setzen wir hierin noch für <m>w_0</m> den spezifischen Widerstand des reinen Platins <mdash/> <m>w_0 = 0{,}108</m> <mdash/> ein, so wird für dieses Metall
+        <md>
+            \frac{\varepsilon}{\sigma} = 8810\, \frac{T_2^4 - T_1^4}{T_2^5 - T_1^5}.
+        </md>
+        Nach dieser Formel sind (für <m>T_1 = 290</m>) die in der Tabelle unter <q><m>\varepsilon / \sigma</m> ber.</q> verzeichneten Werte berechnet worden.
+    </p>
+    <tabular top="major" halign="center">
+        <col right="minor"/>
+        <col right="minor"/>
+        <col/>
+        <row bottom="major">
+            <cell><m>T_2</m></cell>
+            <cell><m>\frac{\varepsilon}{\sigma}</m> beob.</cell>
+            <cell><m>\frac{\varepsilon}{\sigma}</m> ber.</cell>
+        </row>
+        <row>
+            <cell>492</cell>
+            <cell>25,5</cell>
+            <cell>16,9</cell>
+        </row>
+        <row>
+            <cell>654</cell>
+            <cell>16,7</cell>
+            <cell>13,2</cell>
+        </row>
+        <row>
+            <cell>795</cell>
+            <cell>13,4</cell>
+            <cell>10,9</cell>
+        </row>
+        <row>
+            <cell>1108</cell>
+            <cell>9,0</cell>
+            <cell>7,9</cell>
+        </row>
+        <row>
+            <cell>1481</cell>
+            <cell>6,5</cell>
+            <cell>5,9</cell>
+        </row>
+        <row>
+            <cell>1761</cell>
+            <cell>5,6</cell>
+            <cell>5,0</cell>
+        </row>
+    </tabular>
+    <p>
+        Die beiden Zahlenreihen lassen erkennen, daß unsere Theorie zum mindesten der Größenordnung nach den tatsächlichen Verhältnissen in befriedigender Weise gerecht wird. Bei den höchsten Temperaturen ist die Übereinstimmung zwischen
+        <!-- page 972 (PDF 196) -->
+        den beobachteten und den berechneten Werten sogar weit besser, als zunächst erwartet werden konnte. Auffällig ist allerdings, daß die Abweichungen gerade bei den tiefsten Temperaturen, insbesondere bei <m>T_2 = 492</m>, so groß werden. Dafür läßt sich, falls die Beobachtungen fehlerfrei sind, ein Grund kaum erkennen. Für 492<degree/> abs. liegt das Energiemaximum der schwarzen Strahlung bei 6 μ. In dieser Gegend zeigt sich beim Platin die Beziehung <xref ref="aschkinass-1905-eq-6" text="custom">(6)</xref> zwischen Reflexion und Wellenlänge in erster Annäherung noch ziemlich gut erfüllt. Soweit aber hier und zumal bei kürzeren Wellen Abweichungen vorhanden sind, liefert die Berechnung nach Gleichung <xref ref="aschkinass-1905-eq-6" text="custom">(6)</xref> für <m>100 - R</m> (wenigstens bei Zimmertemperatur, für die allein Beobachtungen vorliegen) stets zu kleine Werte.<!-- Original: footnote 1, page 972 --><fn xml:id="aschkinass-1905-fn-hagen-rubens-both">Vgl. E. Hagen u. H. Rubens, <pubtitle>Ann. d. Phys.</pubtitle> 8. p. 1. 1902; 11. p. 873. 1903.</fn> Man dürfte demnach wohl erwarten, daß <q><m>\varepsilon / \sigma</m> ber.</q> einen etwas zu großen, aber nicht einen zu kleinen Wert bei <m>T_2 = 492</m> ergeben würde. Ebenso ist es nach den früheren Darlegungen ausgeschlossen, daß jene beträchtliche Diskrepanz von der Benutzung der nur angenähert richtigen Beziehung des Widerstandes zur Temperatur herrühren könnte. Wäre ferner das bei den Versuchen benutzte Platin nicht rein gewesen, so würde jedenfalls sein spezifischer Widerstand nicht gleich 0,108 sein, sondern einen höheren Wert besitzen. Auch das könnte nur zur Folge haben, daß <q><m>\varepsilon / \sigma</m> ber.</q> gegenüber den beobachteten Zahlen zu groß ausgefallen wäre. Man könnte schließlich noch daran denken, daß die Oberfläche des strahlenden Platinbleches nicht völlig blank gewesen wäre. Dann hätte die Beobachtung einen zu hohen Wert für <m>\sigma</m> gegeben, <q><m>\varepsilon / \sigma</m> ber.</q> würde daher auch in diesem Falle höchstens zu groß erscheinen können. Mag immerhin ein Teil der Differenzen zwischen Rechnung und Beobachtung der Theorie zur Last fallen, so möchte ich es unter diesen Umständen doch nicht für ausgeschlossen halten, daß bei den tiefsten Temperaturen die beobachteten Werte jener Quotienten zu hoch ausgefallen sind, d. h. daß die Platinstrahlung als zu klein gemessen worden ist. Die Emission der blanken Metalle ist ja bei jenen Temperaturen in der Tat außerordentlich gering, und ihre Messung daher sehr leicht Fehlern ausgesetzt. Freilich geht aber die Tendenz solcher
+        <!-- page 973 (PDF 197) -->
+        Fehler im allgemeinen gerade dahin, die Strahlungswerte zu groß erscheinen zu lassen.<!-- Original: footnote 1, page 973 --><fn xml:id="aschkinass-1905-fn-kurlbaum">Vgl. auch F. Kurlbaum, <pubtitle>Wied. Ann.</pubtitle> 67. p. 846. 1899.</fn>
+    </p>
+    <p>
+        Die Gesetze <xref ref="aschkinass-1905-eq-13" text="custom">(13)</xref> und <xref ref="aschkinass-1905-eq-14" text="custom">(14)</xref> für die Maximalenergie und die Gesamtstrahlung, wie auch das Verschiebungsgesetz <xref ref="aschkinass-1905-eq-8" text="custom">(8)</xref>, sind notwendige Konsequenzen der oben abgeleiteten Spektralformel <xref ref="aschkinass-1905-eq-12" text="custom">(12)</xref>.<!-- A speck above the line after "(12)." on the page, read as dirt. --> Die spektrale Verteilung der Energie in der Emission des blanken Platins ist von Lummer und Pringsheim für die absoluten Temperaturen 802, 1152, 1278, 1388, 1489, 1689 und 1845<degree/> auf experimentellem Wege festgestellt worden.<!-- Original: footnote 2, page 973 --><fn xml:id="aschkinass-1905-fn-lp-1899-c">O. Lummer u. E. Pringsheim, <pubtitle>Verhandl. d. Deutsch. Physik. Gesellsch. zu Berlin</pubtitle> 1. p. 215. 1899.</fn> Trotz des Mangels einer für diese Temperaturgrade gültigen theoretischen Grundlage der Gleichung <xref ref="aschkinass-1905-eq-12" text="custom">(12)</xref> habe ich, ermutigt durch die weitgehende Übereinstimmung der übrigen Rechnungsergebnisse mit den Beobachtungen, auch die Energieverteilung für die Platinstrahlung bei den genannten Temperaturen nach der Formel <xref ref="aschkinass-1905-eq-12" text="custom">(12)</xref> zahlenmäßig berechnet. Der höchste Energiewert, also das Strahlungsmaximum bei 1845<degree/> wurde gleich 1000 gesetzt. Lummer und Pringsheim geben ihre Messungsresultate in einem Kurvenblatte wieder. Diesem entnahm ich die von ihnen beobachteten Zahlen und setzte auch hier die Größe des Strahlungsmaximums bei 1845<degree/> gleich 1000. Die Resultate der Rechnung und der Lummer-Pringsheimschen Beob<!-- page 974 (PDF 198) -->achtungen sind in der <xref ref="aschkinass-1905-fig-platinum" text="custom">Figur</xref> graphisch dargestellt. Die ausgezogenen Kurven geben die Messungen der genannten Autoren wieder, und die aus Gleichung <xref ref="aschkinass-1905-eq-12" text="custom">(12)</xref> berechnete Energieverteilung ist, soweit sie nicht mit den Beobachtungen zusammenfällt, durch gestrichelte Kurven bezeichnet. Der größeren Deutlichkeit halber sind die berechneten Werte noch durch<!-- The page shows a speck over the u of "durch", not an umlaut. --> Kreuze markiert.
+    </p>
+    <!-- The figure is set on page 973 (PDF 197), in the right half of the type area, beside the lines "1489, 1689 und 1845<degree/> auf" to "Diesem entnahm ich die". -->
+    <figure xml:id="aschkinass-1905-fig-platinum">
+        <!-- The original prints no number and no caption. -->
+        <caption/>
+        <image source="aschkinass-1905-figure-1" width="45%">
+            <description><p>A graph of the energy distribution in the spectrum of bright platinum. The horizontal axis is the wavelength λ, marked 1 to 5 μ; the vertical axis is the radiation S, marked 0 to 1000 in steps of 100, on a square grid. Seven curves, labelled 1845, 1689, 1489, 1388, 1278, 1152 and 802 degrees, each rise to a maximum and fall away towards longer wavelengths; the 1845-degree curve peaks at 1000 near 1.4 μ, and the maxima lie lower and further to the right as the temperature falls. Solid curves are the measurements of Lummer and Pringsheim; dashed curves, with crosses at the computed points, are the distribution computed from equation (12) where it departs from the measurements.</p></description>
+        </image>
+    </figure>
+    <p>
+        Die Übereinstimmung zwischen Rechnung und Beobachtung ist, wie man sieht, auch noch bei diesen kleinen Wellenlängen und hohen Temperaturen eine wohlbefriedigende. Es ergibt sich demnach, daß die Energieverteilung des blanken Platins in ziemlich weitgehender Annäherung durch die Formel <xref ref="aschkinass-1905-eq-12" text="custom">(12)</xref> dargestellt wird, und wahrscheinlich wird sich diese Gleichung auch auf die übrigen reinen Metalle mit ähnlichem Erfolge anwenden lassen.
+    </p>
+    <p>
+        Im sichtbaren Teile des Spektrums können unsere Formeln natürlich nicht zu Recht bestehen. Denn abgesehen von den übrigen Einschränkungen enthalten sie eine Abhängigkeit des Absorptionsvermögens <m>100 - R / 100</m> von der Temperatur. Die Beobachtungen von Zeeman<!-- Original: footnote 1, page 974 --><fn xml:id="aschkinass-1905-fn-zeeman">P. Zeeman, <pubtitle>Commun. from the labor. of Leiden</pubtitle> 1895; <pubtitle>Arch. Néerl.</pubtitle> 4. p. 314. 1900.</fn>, Königsberger<!-- Original: footnote 2, page 974 --><fn xml:id="aschkinass-1905-fn-koenigsberger">J. Königsberger, <pubtitle>Verhandl. d. Deutsch. Physik. Gesellsch. zu Berlin</pubtitle> 1. p. 247. 1899.</fn>, Holborn und Henning<!-- Original: footnote 3, page 974 --><fn xml:id="aschkinass-1905-fn-holborn-henning">L. Holborn u. F. Henning, <pubtitle>Sitzungsber. d. k. Akad. d. Wissensch. zu Berlin</pubtitle> 1905. p. 311.<!-- The first digit of 311 is an old-style figure that could also be read as 8; it matches the 3 of "p. 314" in note 1. --></fn> u. a. haben aber gezeigt, daß die optischen Konstanten der Metalle im sichtbaren Spektrum von der Temperatur unabhängig sind. Daß sich dessenungeachtet ein so weiter Geltungsbereich unserer Gleichungen ergibt, hat seinen Grund darin, daß einerseits bei tiefen Temperaturen die sichtbare Strahlung überhaupt nicht ins Gewicht fällt, und daß andererseits bei hohen Temperaturen der Fehler, den wir begehen, indem wir für <m>T = \text{konst.}</m> <em>ausnahmslos</em> von der Beziehung
+        <md>
+            100 - R = \frac{\text{konst.}}{\sqrt{\lambda}}
+        </md>
+        Gebrauch machen, durch den zweiten Fehler, der darin liegt, daß wir die Absorption in allen Fällen der Größe <m>\sqrt{T}</m> pro<!-- page 975 (PDF 199) -->portional setzen, zum großen Teile kompensiert wird.<!-- Original: footnote 1, page 975 --><fn xml:id="aschkinass-1905-fn-absorption">So ist beispielsweise das prozentische Absorptionsvermögen des Platins, <m>100 - R</m>, im sichtbaren Rot bei der Wellenlänge <m>\lambda = 0{,}65\, \mu</m> nach Hagen u. Rubens bei Zimmertemperatur gleich 34, und dieser Wert erweist sich nach den Beobachtungen von Holborn u. Henning auch noch bei einer Temperatur von 1800<degree/> abs. als gültig. (Bei 2000<degree/> abs. liegt bereits der Schmelzpunkt des Metalles.) Nach der Formel <m>100 - R = \frac{36{,}5 \sqrt{w_0}}{\sqrt{\lambda}} \sqrt{\frac{T}{273}}</m><!-- The page sets this formula on its own line; a footnote holds no display. --> erhält man nun für <m>T = 273^\circ</m> (0<degree/> C.) den Wert <m>100 - R = 15</m>, also eine ganz falsche Zahl, dagegen ergibt sich in derselben Weise für <m>T = 1800^\circ</m> <m>100 - R = 38</m>. Dabei ist es offenbar günstig, daß in jener Formel die Absorption nur als der <em>Wurzel</em> aus der Temperatur proportional erscheint.</fn> Ähnlich würden sich die Dinge im kurzwelligen Bezirke des ultraroten Spektrums gestalten, falls dort die Absorption mit steigender Temperatur langsam zunimmt. Beobachtungen liegen hierüber noch nicht vor. Wir sind erst wieder im Gebiete der langen Wellen über die Abhängigkeit des Absorptionsvermögens von der Temperatur unterrichtet: denn hier ist <m>100 - R</m> streng proportional <m>\sqrt{w}</m>.
+    </p>
+    <p>
+        Daß die Energieverteilung im Spektrum des blanken Platins ihrem Charakter nach unserer Formel <xref ref="aschkinass-1905-eq-12" text="custom">(12)</xref> entspricht, läßt sich noch aus einem anderen Umstande erkennen. Solange der Wert des Produktes <m>\lambda T</m> nicht größer ist als ungefähr 3000 (d. h. bei relativ kurzen Wellen) kann man bekanntlich zur Darstellung der schwarzen Strahlung <m>E</m> statt der Planckschen Formel <xref ref="aschkinass-1905-eq-1" text="custom">(1)</xref> mit gleichem Erfolge die Wiensche Spektralgleichung
+        <md>
+            E = c_1\, \lambda^{-5}\, e^{-\frac{c_2}{\lambda T}}
+        </md>
+        benutzen. Bei konstanter Wellenlänge läßt sich in diesen Fällen die Abhängigkeit der Strahlung von der Temperatur am besten aus der Funktion <m>\log E</m> erkennen. Für diese letztere ergibt sich aber aus der Wienschen Gleichung
+        <md>
+            \log E = \gamma_1 - \frac{\gamma_2}{T},
+        </md>
+        wenn mit <m>\gamma_1</m> und <m>\gamma_2</m> konstante Größen bezeichnet werden. In Übereinstimmung mit dieser Relation haben auch die Beobachtungen gezeigt, daß wenn man zur Veranschaulichung der isochromatischen Kurven den Logarithmus der Energie als
+        <!-- page 976 (PDF 200) -->
+        Funktion der reziproken absoluten Temperatur graphisch darstellt, im Falle des schwarzen Körpers bei kurzen Wellenlängen gerade Linien erhalten werden. Lummer und Pringsheim weisen aber darauf hin, daß die analogen Isochromaten des blanken Platins <mdash/> <m>\log S = f(1/T)</m> <mdash/> nicht geradlinig verlaufen, sondern <q>eine deutliche Krümmung (konvex zur <m>1/T</m>-Achse) zeigen, die nach den höheren Temperaturen hin relativ schnell zunimmt</q>.<!-- Original: footnote 1, page 976 --><fn xml:id="aschkinass-1905-fn-lp-1899-d">O. Lummer u. E. Pringsheim, <pubtitle>Verhandl. d. Deutsch. Physik. Gesellsch. zu Berlin</pubtitle> 1. p. 229. 1899.</fn>
+    </p>
+    <p>
+        Ersetzen wir nun auch in unserer Strahlungsgleichung der Metalle den Planckschen durch den Wienschen Ausdruck, so ändert sich Gleichung <xref ref="aschkinass-1905-eq-12" text="custom">(12)</xref> in
+        <!-- Original: (20) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-20" number="yes">S = c_1 \cdot 0{,}0221 \sqrt{w_0} \sqrt{T}\, \lambda^{-5{,}5}\, e^{-\frac{c_2}{\lambda T}}.</mrow>
+        </md>
+        In dem Falle <m>\lambda = \text{konst.}</m> ergibt sich hieraus
+        <!-- Original: (21) -->
+        <md>
+            <mrow xml:id="aschkinass-1905-eq-21" number="yes">\log S = \delta_1 - \frac{\delta_2}{T} + \tfrac{1}{2} \log T,</mrow>
+        </md>
+        worin <m>\delta_1</m> und <m>\delta_2</m> Konstanten darstellen. Diese Gleichung sagt aus, daß die Funktion <m>\log S</m> gegen die <m>1/T</m>-Achse konvex gekrümmt ist, und daß die Krümmung mit steigender Temperatur zunimmt; sie führt also gerade zu demselben Resultate, das sich aus den Beobachtungen am Platin ergeben hatte.
+    </p>
+    <p>
+        Aus dem zuletzt erwähnten Ergebnisse der Lummer-Pringsheimschen Versuche kann man auch umgekehrt ohne weiteres die Schlußfolgerung ziehen, daß das Reflexionsvermögen des Platins im ersten Teile des ultraroten Spektralgebietes mit steigender Temperatur abnehmen muß.
+    </p>
+    <p>
+        Den vorstehenden Betrachtungen ist zu entnehmen, daß die Strahlung der Metalle im Sinne der elektromagnetischen Lichttheorie zu einem erheblichen Betrage durch ihr elektrisches Leitvermögen bestimmt wird, und daß die bereits früher für die Emission des Platins auf experimentellem Wege gefundenen Gesetze innerhalb gewisser Grenzen auch für die übrigen reinen Metalle Gültigkeit besitzen müssen.
+    </p>
+    <p>
+        Charlottenburg, Physik. Inst. d. Techn. Hochschule, Juli 1905.
+    </p>
+    <p>
+        (Eingegangen 20. Juli 1905.)
     </p>
 </chapter>
