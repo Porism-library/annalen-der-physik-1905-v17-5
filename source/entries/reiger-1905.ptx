@@ -210,7 +210,7 @@
             1. <em>Die lichtelektrische Zerstreuung war für verschiedene Glasplatten verschieden, jedoch für alle untersuchten Glasplatten von derselben Größenordnung</em>.
         </p>
         <!-- Original: Tabelle 3. (no caption) -->
-        <!-- 3 and 8 read at 1200 dpi: the 3 is open on the left, the 8 closed. The value of row 12 has a closed digit (18,1), that of row 4 an open one (13,1). Exponent -13 as in Tabelle 2. -->
+        <!-- 3 and 8 checked on the archive's 400-dpi photograph: the 3 is open on the left, the 8 closed. Rows 4 and 12 both read 13,1. Exponent -13 as in Tabelle 2. -->
         <table xml:id="reiger-1905-tab-3">
             <title/>
             <tabular halign="center" top="major">
@@ -281,7 +281,7 @@
                 <row>
                     <cell>12. „ „ rötlich-violett . . . .</cell>
                     <cell>0,30</cell>
-                    <cell>18,1 „</cell>
+                    <cell>13,1 „</cell>
                 </row>
             </tabular>
         </table>
