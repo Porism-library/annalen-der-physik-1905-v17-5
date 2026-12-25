@@ -1,9 +1,495 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 6. Über das Verhältnis ε/μ bei Kathodenstrahlen verschiedenen Ursprunges -->
 <chapter xml:id="reiger-1905-2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 947 (PDF 171) -->
+    <!-- The heading prints a semicolon after the title, before the byline. -->
+    <!-- The ratio in the title is set as the characters ε/μ, not as mathematics: a chapter title with mathematics needs a short title (validation warns). -->
     <title>Über das Verhältnis ε/μ bei Kathodenstrahlen verschiedenen Ursprunges</title>
+    <!-- Byline as printed: "von R. Reiger." -->
     <author>R. Reiger</author>
-    <p>
-        Not yet transcribed (printed pages 947-959).
-    </p>
+
+    <introduction>
+        <!-- The next line is centred under the byline, in small type; a chapter allows no subtitle, so it is a paragraph. Its footnote mark stands after the closing full stop, inside the parenthesis. -->
+        <p>
+            (Auszug aus einem Kapitel meiner Erlanger Habilitationsschrift.<!-- Original: footnote 1, page 947 --><fn xml:id="reiger-1905-2-fn-947-1">R. Reiger, <pubtitle>Sitzungsber. d. Phys.-med. Soz. in Erlangen</pubtitle> 37. p. 118. 1905; vgl. auch <pubtitle>Verhandl. d. Deutsch. Physik. Gesellsch.</pubtitle> 7. p. 123. 1905.</fn>)
+        </p>
+        <!-- Names of persons are letter-spaced throughout the article (Lenard, Goldstein, Wiedemann, Schmidt, Skinner, Kaufmann, ...); set as plain text. Volume numbers in the footnotes are bold; set as plain text. -->
+        <p>
+            Das Verhältnis der elektrischen Ladung <m>\varepsilon</m> zur Masse <m>\mu</m> wurde entsprechend seiner großen Bedeutung für Kathodenstrahlen ermittelt, die unter den verschiedensten Bedingungen entstehen. Es wurde <m>\varepsilon/\mu</m> bestimmt:
+            <ol marker="1.">
+                <li>für Kathodenstrahlen, die von Kathoden aus verschiedenen Metallen in einer vom elektrischen Strom durchflossenen Entladungsröhre bei tiefen Drucken ausgehen<!-- Original: footnote 2, page 947 --><fn xml:id="reiger-1905-2-fn-947-2">A. Schuster, <pubtitle>Proc. Roy. Soc.</pubtitle> 47. p. 526. 1890; <pubtitle>Wied. Ann.</pubtitle> 65. p. 877. 1898; J. J. Thomson, <pubtitle>Phil. Mag.</pubtitle> (5) 44. p. 293. 1897; W. Kaufmann, <pubtitle>Wied. Ann.</pubtitle> 62. p. 596. 1897; 65. p. 431. 1898; W. Wien, <pubtitle>Wied. Ann.</pubtitle> 65. p. 440. 1898; E. Wiechert, <pubtitle>Wied. Ann.</pubtitle> 69. p. 739. 1899; W. Seitz, <pubtitle>Ann. d. Phys.</pubtitle> 6. p. 1. 1901; P. Lenard, <pubtitle>Ann. d. Phys.</pubtitle> 2. p. 359. 1900; S. Simon, <pubtitle>Wied. Ann.</pubtitle> 69. p. 589. 1899.</fn>;</li>
+                <li>für Kathodenstrahlen, die von glühenden Drähten ausgehen<!-- Original: footnote 3, page 947 --><fn xml:id="reiger-1905-2-fn-947-3">J. J. Thomson, <pubtitle>Phil. Mag.</pubtitle> 48. p. 547. 1899.</fn>;</li>
+                <li>für Kathodenstrahlen, die von erhitzten Oxyden ausgehen<!-- Original: footnote 4, page 947 --><fn xml:id="reiger-1905-2-fn-947-4">A. Wehnelt, <pubtitle>Ann. d. Phys.</pubtitle> 14. p. 425. 1904.</fn>;</li>
+                <li>für Kathodenstrahlen, die unter dem Einfluß von ultraviolettem Licht an einer negativ geladenen Metallplatte ausgelöst werden<!-- Original: footnote 5, page 947 --><fn xml:id="reiger-1905-2-fn-947-5">J. J. Thomson, <pubtitle>Phil. Mag.</pubtitle> 48. p. 547. 1899; P. Lenard, <pubtitle>Ann. d. Phys.</pubtitle> 2. p. 359. 1900.</fn>;</li>
+                <li>für reflektierte Kathodenstrahlen<!-- Original: footnote 6, page 947 --><fn xml:id="reiger-1905-2-fn-947-6">H. Starke, <pubtitle>Verhandl. d. Deutsch. Physik. Gesellsch.</pubtitle> 5. p. 14. 1903.</fn>;</li>
+                <li>für Kathodenstrahlen, die durch ein dünnes Metallplättchen hindurchgelassen werden<!-- Original: footnote 7, page 947 --><fn xml:id="reiger-1905-2-fn-947-7">P. Lenard, <pubtitle>Wied. Ann.</pubtitle> 64. p. 279. 1898; H. Starke, l. c.</fn>;</li>
+                <!-- page 948 (PDF 172) -->
+                <li>für Kathodenstrahlen, die von radioaktiven Substanzen ausgehen.<!-- Original: footnote 1, page 948 --><fn xml:id="reiger-1905-2-fn-948-1">W. Kaufmann, <pubtitle>Phys. Zeitschr.</pubtitle> 4. p. 54. 1902.</fn></li>
+            </ol>
+        </p>
+        <p>
+            Sehen wir ab von den radioaktiven Substanzen, so beziehen sich alle diese Versuche auf Kathodenstrahlen, die ihren Ursprung an einem Leiter der Elektrizität nehmen. Dagegen wurde bisher niemals für Kathodenstrahlen, die von einem <em>Isolator</em> ausgehen, und für Kathodenstrahlen, die im <em>Gase</em> entstehen, das Verhältnis <m>\varepsilon/\mu</m> bestimmt. Bei dem großen Unterschied in dem elektrischen Verhalten zwischen Leitern einerseits und Isolatoren und Gasen andererseits, erschien es wünschenswert, auch für diese Fälle <m>\varepsilon/\mu</m> zu bestimmen und zu prüfen, ob auch in diesen Fällen <m>\varepsilon/\mu</m> denselben Wert hat. Haben die bisherigen Versuche <em>die Unabhängigkeit von <m>\varepsilon/\mu</m> von der Art der Entstehung der Kathodenstrahlen</em> ergeben, so sollen die im folgenden mitgeteilten <em>die Unabhängigkeit von dem elektrischen Verhalten des emittierenden Körpers</em> geben.
+        </p>
+        <p>
+            Als Kathodenstrahlen, die an der Grenzfläche von Isolator und Gas ihren Ursprung nehmen, wurden die <em>Kathodenstrahlen</em> gewählt, die <em>unter dem Einfluß des ultravioletten Lichtes von einer negativ geladenen Isolatorplatte ausgehen,</em> und zwar dienten zu den Beobachtungen speziell die Strahlen, die von Glasplatten ausgehen.
+        </p>
+        <p>
+            Die Gase stehen insofern zwischen Leitern und Isolatoren, als sie an und für sich Nichtleiter sind, unter dem Einfluß von Kathodenstrahlen aber zu Leitern der Elektrizität werden. Zur Untersuchung von Kathodenstrahlen, die im Gase selbst entstehen, boten sich zunächst die Kathodenstrahlen, die bei der Verengerung des Querschnittes in der positiven Säule auftreten, und die zuerst von E. Goldstein<!-- Original: footnote 2, page 948 --><fn xml:id="reiger-1905-2-fn-948-2">E. Goldstein, <pubtitle>Wied. Ann.</pubtitle> 11. p. 832. 1880.</fn> beschrieben wurden. Außer diesen, den Striktionskathodenstrahlen nach der Bezeichnung von E. Wiedemann und G. C. Schmidt<!-- Original: footnote 3, page 948 --><fn xml:id="reiger-1905-2-fn-948-3">E. Wiedemann u. G. C. Schmidt, <pubtitle>Wied. Ann.</pubtitle> 66. p. 314. 1898.</fn> konnten noch die Kathodenstrahlen an der Anode (Anodenkanalstrahlen) verwandt werden, die in der <xref ref="reiger-1905-2-sec-3" text="custom">im dritten Abschnitt</xref> angegebenen Weise entstehen.
+        </p>
+    </introduction>
+
+    <!-- page 949 (PDF 173) -->
+    <!-- Original: 1. -->
+    <section xml:id="reiger-1905-2-sec-1">
+        <title>Bestimmung von <m>\varepsilon/\mu</m> für Kathodenstrahlen, die unter dem Einfluß des ultravioletten Lichtes von einer negativ geladenen Glasplatte ausgehen</title>
+        <p>
+            Versuche<!-- Original: footnote 1, page 949 --><fn xml:id="reiger-1905-2-fn-949-1">l. c. p. 4; <pubtitle>Ann. d. Phys.</pubtitle> 17. <xref ref="reiger-1905" text="custom">p. 935</xref>. 1905.</fn> haben gezeigt, daß bei Atmosphärendruck an Isolatoren eine lichtelektrische Zerstreuung ebenso wie an Metallen stattfindet. Geht man zu tieferen Drucken über, so ändert sich bei Isolatoren die Zerstreuung in derselben Weise wie bei Metallen. Die Wirkung nimmt erst zu und dann wieder ab. Bei sehr tiefen Drucken kann <m>\varepsilon/\mu</m> für die Kathodenstrahlen nach einer von P. Lenard angegebenen Methode<!-- Original: footnote 2, page 949 --><fn xml:id="reiger-1905-2-fn-949-2">P. Lenard, <pubtitle>Ann. d. Phys.</pubtitle> 2. p. 359. 1900.</fn> aus Potentialabfall und magnetischer Ablenkung bestimmt werden. In eine Röhre mit seitlichem Ansatzrohr mit Quarzfenster, wie sie Lenard zu seinen Versuchen verwendet hat, waren die Elektroden <m>U</m>, <m>E</m>, <m>\alpha</m> und <m>\beta</m> eingekittet. Die Lage der Elektroden gibt <xref ref="reiger-1905-2-fig-1" text="custom">Fig. 1</xref>.
+        </p>
+        <p>
+            Die zu bestrahlende Elektrode <m>U</m> war eine Glasplatte von 2 cm Radius. Die Ladung der Platte erfolgte durch einen Stanniolbeleg<!-- Original: footnote 3, page 949 --><fn xml:id="reiger-1905-2-fn-949-3">l. c. p. 7.</fn>, der auf der Rückseite mit einer Schicht von Siegellack umgeben war. Die Zuleitung zu der Elektrode befand sich in einer Glasröhre. Diese war an der Einkittstelle mit einem zur Erde abgeleiteten Messingrohr umhüllt, um einen Strom von <m>U</m> nach der Glaswand des Rohres zu verhindern. Wurde diese Vorsicht nicht gebraucht, so traten Wandladungen auf, die teils durch direkte Ladung, teils durch Influenzwirkung den Elektrometergang störten. Die zur Erde abgeleitete Elektrode <m>E</m> bestand aus einer Messingplatte von 2 cm Radius mit einer 5 mm weiten Öffnung. Die kleinen Messingelektroden <m>\alpha</m> und <m>\beta</m> konnten abwechselnd mit dem Elektro<!-- page 950 (PDF 174) -->meter verbunden werden. Der Teil der Röhre, in dem sich die Elektroden <m>E</m>, <m>\alpha</m> und <m>\beta</m> befanden, war mit Stanniol umgeben, das zur Erde abgeleitet war. Das Elektrometer befand sich in einem Kasten aus Weißblech, der ebenso wie die Messingröhren, die die Zuleitungsdrähte umgaben, zur Erde abgeleitet war.
+        </p>
+        <!-- The figure is set on page 949 (PDF 173) at the right of the text, beside the lines from "Die Zuleitung zu der Elektrode" to "Vorsicht nicht gebraucht,". -->
+        <!-- Original: Fig. 1. (no caption) -->
+        <figure xml:id="reiger-1905-2-fig-1">
+            <caption/>
+            <image source="reiger-1905-2-figure-1" width="40%">
+                <description><p>A schematic of the electrodes. At the left a vertical double line, labelled with a script capital U (the glass plate). A little to the right a single vertical line labelled E, with a gap in its middle (the diaphragm). The space between U and E is marked I., the space to the right of E is marked II. A dashed horizontal line with arrowheads at both ends runs from U to E and is labelled s below. From E the dashed axis continues to the right, labelled a, to a short vertical stroke labelled α. From the opening in E a dashed line labelled c rises obliquely to the right, making an angle γ with the axis, to a short horizontal stroke at the top of a vertical line labelled β; a dashed vertical line labelled b drops from β to the axis.</p></description>
+            </image>
+        </figure>
+        <p>
+            Das Magnetfeld wurde durch zwei Magnetisierungsspulen erzeugt.
+        </p>
+        <p>
+            Der Elektrometerausschlag in <m>\beta</m> wurde bei verschiedenen Magnetisierungsstromstärken <m>J</m> bestimmt und das Maximum desselben graphisch ermittelt.
+        </p>
+        <!-- Run-in heading in italic, followed by a dash. -->
+        <paragraphs xml:id="reiger-1905-2-para-gleichung">
+            <title>Aufstellung der Gleichung für <m>\varepsilon/\mu</m></title>
+            <p>
+                Zur Berechnung des Krümmungsradius mußte der Winkel berücksichtigt werden, unter dem die Strahlen durch die Blende bei <m>E</m> gehen. Bei den Versuchen von P. Lenard war dieser Winkel klein, es konnte daher bei der graphischen Ermittelung des Winkels ein angenähert berechneter Wert von <m>\varepsilon/\mu</m> verwandt werden, wie er sich unter der Annahme ergab, daß der Strahl in dem Magnetfeld vor der Blende keine Ablenkung erfährt. Bei meinen Versuchen war jedoch infolge des stärkeren Magnetfeldes zwischen <m>UE</m> dieser Winkel groß, es wurde daher <m>\varepsilon/\mu</m> aus der im folgenden abgeleiteten Gleichung bestimmt.
+            </p>
+            <p>
+                Zu der Bestimmung des Verhältnisses der Ladung <m>\varepsilon</m> zu der Masse <m>\mu</m> eines Teilchens eines Kathodenstrahles aus der Elektrodenspannung und der magnetischen Ablenkung dienen die beiden Gleichungen:
+                <!-- Original: (1), (2) -->
+                <md>
+                    <mrow xml:id="reiger-1905-2-eq-1" number="yes">\mathfrak{g}^2 = \frac{\varepsilon}{\mu} \cdot 2\, X,</mrow>
+                    <mrow xml:id="reiger-1905-2-eq-2" number="yes">r = \frac{\mathfrak{g}}{\mathfrak{H}} \cdot \frac{\mu}{\varepsilon}.</mrow>
+                </md>
+            </p>
+            <p>
+                Die Gleichung <xref ref="reiger-1905-2-eq-1"/> gibt unter der Annahme einer kleinen Anfangsgeschwindigkeit die Endgeschwindigkeit <m>\mathfrak{g}</m>, die ein Teilchen unter dem Einfluß der beschleunigenden Kraft der Potentialdifferenz <m>X</m> erlangt hat. Die Gleichung <xref ref="reiger-1905-2-eq-2"/> gibt den Krümmungsradius <m>r</m> der Bahn der Teilchen im magnetischen Feld von der Stärke <m>\mathfrak{H}</m>.
+            </p>
+            <p>
+                Eine Beschleunigung erfahren die Teilchen des Kathodenstrahles in unserem Fall nur längs der Strecke <m>UE</m>. Es wird
+                <!-- page 951 (PDF 175) -->
+                daher für den Raum II die Geschwindigkeit <m>\mathfrak{g}_0</m> konstant sein und wir bekommen die Gleichungen:
+                <!-- Original: (1a), (2a) -->
+                <md>
+                    <mrow xml:id="reiger-1905-2-eq-1a">\mathfrak{g}_0^2 = \frac{\varepsilon}{\mu} \cdot 2\, V, \tag{1a}</mrow>
+                    <mrow xml:id="reiger-1905-2-eq-2a">r_0 = \frac{\mathfrak{g}_0}{\mathfrak{H}_0} \cdot \frac{\mu}{\varepsilon}, \tag{2a}</mrow>
+                </md>
+                wenn <m>V</m> die Potentialdifferenz zwischen <m>UE</m> und <m>\mathfrak{H}_0</m> die Stärke des mittleren Magnetfeldes im Raume II ist. Ist <m>J</m> der Strom der Magnetisierungsspule, so ist <m>\mathfrak{H}_0 = J\,.\,H_0</m>, wo <m>H_0</m> die Intensität des Feldes für 1 Amp. ist.
+            </p>
+            <p>
+                Ist <m>\alpha_0</m> der Winkel, unter dem die Strahlen durch die Blende bei <m>E</m> gehen, so ergibt sich aus einfachen geometrischen Betrachtungen für den Krümmungsradius:
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="reiger-1905-2-eq-3" number="yes">r_0 = \frac{c}{2 \sin (\gamma - \alpha_0)}.</mrow>
+                </md>
+            </p>
+            <p>
+                Der Winkel <m>\alpha_0</m> ergibt sich aus Gleichung <xref ref="reiger-1905-2-eq-1"/> und <xref ref="reiger-1905-2-eq-2"/> unter Berücksichtigung der Werte von <m>X</m> und <m>\mathfrak{H}</m> für Raum I. Durch Kombination von <xref ref="reiger-1905-2-eq-1a" text="custom">(1a)</xref>, <xref ref="reiger-1905-2-eq-2a" text="custom">(2a)</xref> und <xref ref="reiger-1905-2-eq-3"/> ergibt sich für <m>\varepsilon/\mu</m> die Gleichung:
+                <!-- Original: (4). The upper limit of the integral is a small s; the radical before the integral is printed short over s alone. -->
+                <md>
+                    <mrow xml:id="reiger-1905-2-eq-4" number="yes">\sin \left( \gamma - \sqrt{\frac{\varepsilon}{\mu}}\, \frac{J}{\sqrt{2\, V}}\, \sqrt{s} \int\limits_0^s \frac{H\, dx}{\sqrt{x}} \right) = \sqrt{\frac{\varepsilon}{\mu}}\, \frac{J}{\sqrt{2\, V}}\, \frac{H_0\, c}{2}.</mrow>
+                </md>
+            </p>
+            <p>
+                Bestimmt man die Magnetisierungsstromstärke <m>J</m> in der Spule, für die ein maximaler Elektrometergang bei einem Potential <m>V</m> der belichteten Elektrode <m>U</m> erzielt wird, so braucht man nur noch das magnetische Feld in I und II für die Magnetisierungsstromstärke 1 Amp. zu kennen, dann läßt sich aus <xref ref="reiger-1905-2-eq-4"/> <m>\varepsilon/\mu</m> bestimmen, da alle übrigen Größen in der Gleichung durch die Lage der Elektroden <m>UE</m> und <m>\beta</m> bestimmt sind.
+            </p>
+            <p>
+                Da die beiden Magnetisierungsspulen sich nicht unmittelbar berührten, so war das Magnetfeld in der Mitte kleiner, als es sich aus der Berechnung aus der Windungszahl ergeben würde. Aus demselben Grunde war auch außerhalb der Spule ein ziemlich starkes Magnetfeld vorhanden. Die Ausmessung des Magnetfeldes wurde mit einer Probespule durchgeführt.
+            </p>
+            <!-- page 952 (PDF 176) -->
+            <p>
+                Ist <m>x</m> der Abstand von der Elektrode <m>U</m>, so ergaben sich für <m>H</m> (Magnetisierungsstromstärke 1 Amp.) die in der <xref ref="reiger-1905-2-tab-1" text="custom">Tab. 1</xref> angegebenen Werte.
+            </p>
+            <!-- Original: Tabelle 1. (no caption) -->
+            <table xml:id="reiger-1905-2-tab-1">
+                <title/>
+                <tabular halign="center" top="major">
+                    <col right="minor"/>
+                    <col/>
+                    <col/>
+                    <col/>
+                    <col/>
+                    <col/>
+                    <col/>
+                    <col/>
+                    <col/>
+                    <row bottom="minor">
+                        <cell><m>x</m></cell>
+                        <cell>0</cell>
+                        <cell>0,5</cell>
+                        <cell>1,0</cell>
+                        <cell>4,0</cell>
+                        <cell>5,5</cell>
+                        <cell>6,5</cell>
+                        <cell>7,5</cell>
+                        <cell>8,5</cell>
+                    </row>
+                    <row>
+                        <cell><m>H</m></cell>
+                        <cell>2,60</cell>
+                        <cell>3,72</cell>
+                        <cell>4,46</cell>
+                        <cell>9,67</cell>
+                        <cell>11,90</cell>
+                        <cell>13,36</cell>
+                        <cell>13,36</cell>
+                        <cell>13,36</cell>
+                    </row>
+                </tabular>
+            </table>
+            <p>
+                Der Abstand der Blende von der Elektrode <m>U</m> war 4,1 cm, der Abstand des Mittelpunktes der Magnetisierungsspule von der Elektrode <m>U</m> war 7,5 cm. In dem in <xref ref="reiger-1905-2-fig-1" text="custom">Fig. 1</xref> mit II bezeichneten Raume ändert sich das Magnetfeld, wie aus <xref ref="reiger-1905-2-tab-1" text="custom">Tab. 1</xref> zu ersehen ist, nur wenig, es kann für <m>H_0</m> daher ein mittlerer Wert <m>H_0 = 12{,}5</m> Gauss gesetzt werden.
+            </p>
+            <p>
+                <em>Das Magnetfeld zwischen <m>U</m> und <m>E</m> steigt fast linear an.</em> Wir können daher <m>H = A x + B</m> setzen. Setzt man <m>A = 1{,}79</m> und <m>B = 2{,}65</m>, so weichen die beobachteten und berechneten Werte für <m>H</m> nur wenig voneinander ab. Dies zeigt <xref ref="reiger-1905-2-tab-2" text="custom">Tab. 2</xref>.
+            </p>
+            <!-- Original: Tabelle 2. (no caption) -->
+            <table xml:id="reiger-1905-2-tab-2">
+                <title/>
+                <tabular halign="center" top="major">
+                    <col right="minor"/>
+                    <col right="minor"/>
+                    <col right="minor"/>
+                    <col/>
+                    <row bottom="minor">
+                        <cell><m>x</m></cell>
+                        <cell><m>H</m> beob.</cell>
+                        <cell><m>H</m> ber.</cell>
+                        <cell>Differenz</cell>
+                    </row>
+                    <row>
+                        <cell>0</cell>
+                        <cell>2,60</cell>
+                        <cell>2,65</cell>
+                        <cell><m>-0{,}05</m></cell>
+                    </row>
+                    <row>
+                        <cell>0,5</cell>
+                        <cell>3,72</cell>
+                        <cell>3,55</cell>
+                        <cell><m>+0{,}17</m></cell>
+                    </row>
+                    <row>
+                        <cell>1,0</cell>
+                        <cell>4,46</cell>
+                        <cell>4,44</cell>
+                        <cell><m>+0{,}02</m></cell>
+                    </row>
+                    <row>
+                        <cell>4,0</cell>
+                        <cell>9,67</cell>
+                        <cell>9,81</cell>
+                        <cell><m>-0{,}14</m></cell>
+                    </row>
+                </tabular>
+            </table>
+            <p>
+                Die Differenzen zwischen beobachteten und berechneten Werten in Kolumne 4 der Tabelle sind so klein, daß wir für die Auswertung des bestimmten Integrals in Formel (5)<!-- As printed: "(5)"; the article prints no display (5). The definite integral stands in display (4). -->
+                <md>
+                    <mrow>H = 1{,}79\, x + 2{,}65</mrow>
+                </md>
+                setzen können.
+            </p>
+            <p>
+                Führt man nun in Gleichung <xref ref="reiger-1905-2-eq-4"/>
+                <md>
+                    <mrow>y = \sqrt{\frac{\varepsilon}{\mu}}\, \frac{J}{\sqrt{2\, V}} \cdot 41{,}78</mrow>
+                </md>
+                als Variable ein, so läßt sich <m>y</m> leicht graphisch ermitteln und man erhält für <m>\varepsilon/\mu</m> die einfache Beziehung:
+                <!-- Original: (4a). The small exponent of J is cut like a 3 (see the conventions on small superscripts); read as 2. -->
+                <md>
+                    <mrow xml:id="reiger-1905-2-eq-4a">\frac{\varepsilon}{\mu} = \frac{V}{J^2}\, 88\,.\,10^{-6}. \tag{4a}</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- page 953 (PDF 177) -->
+        <!-- Run-in heading in italic, followed by a dash. -->
+        <paragraphs xml:id="reiger-1905-2-para-bestimmung">
+            <title>Bestimmung von <m>\varepsilon/\mu</m></title>
+            <p>
+                Die Elektrode <m>U</m> bez. der Stanniolbeleg auf der Rückseite von <m>U</m> war mit dem negativen Pol einer Influenzmaschine verbunden, deren positiver Pol zur Erde abgeleitet war. Um ein konstantes Potential der Elektrode <m>U</m> zu erzielen, war <m>U</m> mit den Innenbelegen einer Reihe parallel geschalteter Leidener Flaschen und einem Spitzenkamm verbunden. Dem Spitzenkamm gegenüber stand eine Metallplatte, die ebenso wie die Außenbelege der Leidner Flaschen zur Erde abgeleitet war.
+            </p>
+            <p>
+                Da die Intensität der Bogenlampe häufig nicht vollkommen konstant war und bei der Bestimmung der Magnetisierungsstromstärke <m>J</m> für den maximalen Elektrometergang eine Zweiteilung des Maximums in den meisten Fällen auftrat, wie sie schon von Lenard bei Metallen beobachtet wurde, so war die Bestimmung des Maximums in vielen Fällen etwas unsicher.
+            </p>
+            <p>
+                Die <xref ref="reiger-1905-2-tab-3" text="custom">Tab. 3</xref> gibt für einige Potentiale <m>V</m> die zugehörige Magnetisierungsstromstärke <m>J</m> für den maximalen Elektrometergang und die nach <xref ref="reiger-1905-2-eq-4a" text="custom">(4a)</xref> berechneten Werte von <m>\varepsilon/\mu</m>.
+            </p>
+            <!-- Original: Tabelle 3. (no caption) -->
+            <table xml:id="reiger-1905-2-tab-3">
+                <title/>
+                <tabular halign="center" top="major">
+                    <col right="minor"/>
+                    <col right="minor"/>
+                    <col/>
+                    <row bottom="minor">
+                        <cell><m>V</m> (Volt)</cell>
+                        <cell><m>J</m></cell>
+                        <cell><m>\varepsilon/\mu</m></cell>
+                    </row>
+                    <row>
+                        <cell>8100</cell>
+                        <cell>2,59</cell>
+                        <cell><m>1{,}08\,.\,10^7</m></cell>
+                    </row>
+                    <row>
+                        <cell>8900</cell>
+                        <cell>2,65</cell>
+                        <cell><m>1{,}12\,.\,10^7</m></cell>
+                    </row>
+                    <row>
+                        <cell>9500</cell>
+                        <cell>2,75</cell>
+                        <cell><m>1{,}11\,.\,10^7</m></cell>
+                    </row>
+                    <row>
+                        <cell>10000</cell>
+                        <cell>2,97</cell>
+                        <cell><m>1{,}00\,.\,10^7</m></cell>
+                    </row>
+                </tabular>
+            </table>
+            <p>
+                Einige weitere Versuchsreihen zwischen 8000 und 11000 Volt ergaben Werte von derselben Größenordnung. Es traten jedoch mitunter noch größere Abweichungen zwischen den einzelnen Werten von <m>\varepsilon/\mu</m> auf. Die extremsten Werte bei ca. 30 Beobachtungen lagen zwischen <m>0{,}96\,.\,10^7</m> und <m>1{,}20\,.\,10^7</m>.
+            </p>
+            <p>
+                Die Übereinstimmung ist unter den obwaltenden Versuchsbedingungen eine überraschend gute, und wir ersehen aus den Werten, daß sie innerhalb des Bereiches der bis jetzt gefundenen Werte liegen.<!-- Original: footnote 1, page 953 --><fn xml:id="reiger-1905-2-fn-953-1">Der Mittelwert aus sämtlichen Beobachtungen ist <m>\varepsilon/\mu = 1{,}06\,.\,10^7</m>, weicht also wenig von dem Wert von Lenard ab, der für die Kathodenstrahlen, die unter dem Einfluß des ultravioletten Lichtes von Metallen ausgehen, den Wert <m>1{,}16\,.\,10^7</m> gefunden hat.</fn>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 954 (PDF 178) -->
+    <!-- Original: 2. -->
+    <section xml:id="reiger-1905-2-sec-2">
+        <title>Bestimmung von <m>\varepsilon/\mu</m> für Striktionskathodenstrahlen</title>
+        <p>
+            Potentialmessungen<!-- Original: footnote 1, page 954 --><fn xml:id="reiger-1905-2-fn-954-1">l. c. p. 39 ff.</fn> haben gezeigt, daß die Striktionskathodenstrahlen ihre Starrheit nicht einem Potentialabfall an einer bestimmten Stelle verdanken, sondern daß die Kathodenerscheinungen durch den starken Potentialabfall in der engen Röhre bedingt sind. Es kann somit zur Bestimmung des Verhältnisses <m>\varepsilon/\mu</m> eine Potentialmessung nicht verwandt werden.
+        </p>
+        <p>
+            Es könnte zunächst scheinen, daß auch die magnetische Ablenkung zu keinem Ziele führen werde. Versuche über die magnetische Ablenkung von Striktionskathodenstrahlen<!-- Original: footnote 2, page 954 --><fn xml:id="reiger-1905-2-fn-954-2">l. c. p. 81.</fn> haben jedoch gezeigt, daß gewisse Strahlen mittlerer Geschwindigkeit ein Maximum der Intensität in dem abgelenkten Strahlenbündel besitzen. Es kann daher die magnetische Ablenkung zur Bestimmung der Größenordnung des Verhältnisses <m>\varepsilon/\mu</m> verwendet werden. Nun ändert sich aber der Gradient unter dem Einfluß eines transversalen Magnetfeldes ziemlich stark, daher dürfen nur schwache Magnetfelder benutzt werden, da sonst leicht eine Störung in dem Potentialabfall und in der Geschwindigkeit der Strahlen auftritt. Die magnetische Ablenkung gibt
+            <md>
+                <mrow>r = \frac{\mathfrak{g}}{\mathfrak{H}} \cdot \frac{\mu}{\varepsilon}.</mrow>
+            </md>
+            Zur Elimination von <m>\mathfrak{g}</m> brauchen wir eine zweite Beziehung und diese kann aus der elektrostatischen Ablenkung gefunden werden. Werden die Kathodenstrahlen durch ein zur Fortpflanzungsrichtung senkrecht stehendes elektrisches Feld <m>\mathfrak{F}</m>, das sie längs der Strecke <m>x</m> durchlaufen, abgelenkt, so ist die Ablenkung:
+            <md>
+                <mrow>y = \frac{\varepsilon}{\mu} \cdot \frac{\mathfrak{F}}{2} \cdot \frac{x^2}{\mathfrak{g}^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Wegen der Inhomogenität der Strahlen muß die Ablenkung wieder für die Strahlen mittlerer Geschwindigkeit bestimmt werden, und es empfiehlt sich daher, die Stärke des elektrostatischen Feldes nicht zu groß zu wählen.
+        </p>
+        <p>
+            Zur Bestimmung des Verhältnisses <m>\varepsilon/\mu</m> aus elektrostatischer und magnetischer Ablenkung diente eine Röhre von der in
+            <!-- page 955 (PDF 179) -->
+            <xref ref="reiger-1905-2-fig-2" text="custom">Fig. 2</xref> gegebenen Form. Als Kathode wurde ein Aluminiumdraht <m>K</m> verwandt. Die Verengerung bestand aus zwei Röhren von je 15 cm Länge und einem Durchmesser von 1,0 bez. 0,1 cm. Als Anode <m>A</m> diente eine Zinkplatte mit kreisförmiger Öffnung, durch die die aus der Kapillare<!-- A speck between "Kapillare" and "austretenden" on the page; not a mark of the text. --> austretenden Strahlen hindurchgingen. Die Kapillare war in die Erweiterung des Anodenteiles eingekittet.
+        </p>
+        <!-- The figure is set on page 955 (PDF 179) across the type area, between "austretenden Strahlen" and "hindurchgingen." The crop includes the printed label "Fig. 2." -->
+        <!-- Original: Fig. 2. (no caption) -->
+        <figure xml:id="reiger-1905-2-fig-2">
+            <caption/>
+            <image source="reiger-1905-2-figure-2" width="90%">
+                <description><p>A horizontal discharge tube in outline. At the left a rounded bulb, into which a wire labelled K (the cathode) enters from the left. The bulb narrows into a wide tube, which in turn narrows into a thin capillary. The capillary opens into a wider part of the tube, which is crossed by a vertical line labelled A at its top and bottom (the anode plate). Just beyond the anode two short horizontal plates, the upper labelled a and a′ at its ends, the lower b and b′, are held on vertical stems (the condenser plates). The tube then widens once more and ends at a vertical line labelled C (the screen).</p></description>
+            </image>
+        </figure>
+        <p>
+            Zur magnetischen Ablenkung diente das Feld von zwei Magnetisierungsspulen. Zur elektrostatischen Ablenkung waren hinter der Anode zwei Kondensatorplatten <m>a a'</m> und <m>b b'</m> eingeführt. Es war <m>a a' = 4{,}9</m> cm und <m>a b = 1{,}6</m> cm.
+        </p>
+        <p>
+            Wollte man Kathodenstrahlen erhalten, deren Verlauf in dem Teil hinter der Anode verfolgt werden konnte, so mußte man die empfindliche Entladungsform<!-- Original: footnote 1, page 955 --><fn xml:id="reiger-1905-2-fn-955-1">l. c. p. 21.</fn> wählen und zu sehr tiefen Drucken übergehen. Als Stromquelle diente eine 20 plattige Influenzmaschine.<!-- Original: footnote 2, page 955 --><fn xml:id="reiger-1905-2-fn-955-2">Die Influenzmaschine, mit der die Versuche ausgeführt wurden, verdankt Hr. Prof. E. Wiedemann der Liberalität des Elisabeth Thompson-Fund in Boston. Dieselbe wurde mir zu meinen Versuchen in liebenswürdigster Weise überlassen.</fn> Die Strahlen dehnten sich mit abnehmendem Druck immer weiter aus und waren schließlich bis zum Ende der Gefäßwand zu verfolgen. Sie riefen jedoch auf dem Schirm <m>C</m> mit Balmainscher Leuchtfarbe kein Leuchten hervor, da sie gegen das Ende der Röhre ziemlich diffus wurden. Nur wenn mitunter eine stark leuchtende Einzelentladung auftrat, dann war ein hell leuchtender Fleck auf dem Schirm zu beobachten. Im rotierenden Spiegel erschien die Entladung vollkommen kontinuierlich, bis auf die zeitweise auftretenden Einzelentladungen. Der Druck, bei dem die Versuche ausgeführt wurden, betrug ungefähr 0,003 mm Hg.
+        </p>
+        <!-- page 956 (PDF 180) -->
+        <p>
+            Die elektrostatische Ablenkung der Kathodenstrahlen wurde in der Weise ausgeführt, daß die Potentialdifferenz zwischen den Kondensatorplatten so lange gesteigert wurde, bis die Strahlen zum Rand <m>b'</m> der unteren Platte abgelenkt wurden. Wurden die Strahlen dann in entgegengesetzter Richtung bis zum Rand <m>a'</m> abgelenkt, so unterschieden sich die angelegten Potentialdifferenzen nur um sehr wenig. Daher war anzunehmen, daß die unabgelenkten Strahlen das Feld zentral durchsetzten, und es konnte aus beiden Beobachtungen das Mittel genommen werden. Für das elektrische Feld ergab sich <m>\mathfrak{F} = 27{,}5</m> Volt/cm und mithin
+            <!-- Original: (I) -->
+            <md>
+                <mrow xml:id="reiger-1905-2-eq-I">\frac{\mu}{\varepsilon}\, \mathfrak{g}^2 = 41{,}3\,.\,10^9, \tag{I}</mrow>
+            </md>
+            wenn wir das absolute elektromagnetische Maßsystem der Berechnung zugrunde legen.
+        </p>
+        <p>
+            Da aus den oben erwähnten Gründen für die magnetische Ablenkung nur kleine Feldstärken benutzt werden sollten, so wurde die Ablenkung des Kathodenstrahles bei kleinen Magnetisierungsstromstärken an einer Skala bei <m>a b</m> beobachtet und aus den Ablenkungen der Krümmungsradius berechnet. Nun wird allerdings bei den kleinen Ablenkungen ein kleiner Ablesungsfehler einen großen Fehler hervorrufen und die Bestimmung daher ungenau werden, andererseits wird aber der Mittelwert der untereinander abweichenden Beobachtungen immer noch ein richtigeres Resultat geben, als wenn die Potentialverteilung und damit die Starrheit der Strahlen durch das magnetische Feld stark geändert wird.
+        </p>
+        <p>
+            Die folgende <xref ref="reiger-1905-2-tab-4" text="custom">Tab. 4</xref> enthält für drei Magnetisierungsstromstärken den zugehörigen Krümmungsradius, wie er sich als Mittelwert aus mehreren Einzelbeobachtungen ergibt.
+        </p>
+        <!-- Original: Tabelle 4. (no caption) -->
+        <table xml:id="reiger-1905-2-tab-4">
+            <title/>
+            <tabular halign="center" top="major">
+                <col right="minor"/>
+                <col right="minor"/>
+                <col/>
+                <row bottom="minor">
+                    <cell><m>J</m></cell>
+                    <cell><m>r</m></cell>
+                    <cell><m>J r</m></cell>
+                </row>
+                <row>
+                    <cell>0,1</cell>
+                    <cell>37,1</cell>
+                    <cell>3,71</cell>
+                </row>
+                <row>
+                    <cell>0,15</cell>
+                    <cell>23,3</cell>
+                    <cell>3,50</cell>
+                </row>
+                <row>
+                    <cell>0,25</cell>
+                    <cell>14,5</cell>
+                    <cell>3,63</cell>
+                </row>
+            </tabular>
+        </table>
+        <p>
+            Wurden die Kathodenstrahlen bis zum unteren Rand von <m>A A</m> abgelenkt, so ergab sich für <m>J r</m> ein Wert von ca. 3,0.
+        </p>
+        <!-- page 957 (PDF 181) -->
+        <p>
+            Da die Kathodenstrahlen durch den Anodenfall bei <m>A A</m> eine Beschleunigung erfahren, die bei der letzten Messung in Wegfall kommt, so erklärt sich, daß der Wert für <m>J r</m> in diesem Falle kleiner gefunden wurde.
+        </p>
+        <p>
+            Nehmen wir aus den obigen Messungen für die kleinen Magnetisierungsstromstärken den Mittelwert für <m>J r</m>, so ergibt sich <m>J r = 3{,}61</m>, und da das mittlere Magnetfeld bei dem betreffenden Abstand der Magnetisierungsspulen sich zu 15,5 Gauss ergab, so ist:
+            <!-- Original: (II) -->
+            <md>
+                <mrow xml:id="reiger-1905-2-eq-II">\frac{\mu}{\varepsilon}\, \mathfrak{g} = 55{,}9. \tag{II}</mrow>
+            </md>
+            Aus <xref ref="reiger-1905-2-eq-I" text="custom">(I)</xref> und <xref ref="reiger-1905-2-eq-II" text="custom">(II)</xref> folgt:
+            <md>
+                <mrow>\frac{\varepsilon}{\mu} = 1{,}32\,.\,10^7.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="reiger-1905-2-sec-3">
+        <title>Bestimmung von <m>\varepsilon/\mu</m> für Kathodenstrahlen an der Anode</title>
+        <p>
+            A. Skinner<!-- Original: footnote 1, page 957 --><fn xml:id="reiger-1905-2-fn-957-1">C. A. Skinner, Inaug.-Dissert. Berlin 1899; <pubtitle>Wied. Ann.</pubtitle> 68. p. 752. 1899.</fn><!-- As printed: "A. Skinner" in the text, "C. A. Skinner" in the footnote. --> hat gezeigt, daß der Anodenfall wächst, wenn ein Metall längere Zeit im Entladungsrohr als Anode gedient hat. Versuche haben mir gezeigt<!-- Original: footnote 2, page 957 --><fn xml:id="reiger-1905-2-fn-957-2">l. c. p. 75 ff.</fn>, daß bei tiefen Drucken der Anodenfall noch weit höhere Werte annehmen kann, als sie von Skinner beobachtet wurden. Dieser hohe Anodenfall muß den negativen Elektrizitätsträgern eine Geschwindigkeit erteilen, die zur Entstehung von Kathodenstrahlen<!-- Original: footnote 3, page 957 --><fn xml:id="reiger-1905-2-fn-957-3">Die Ansicht, daß an der Anode Kathodenstrahlen entstehen können, wurde auch von E. Gehrcke ausgesprochen (<pubtitle>Verhandl. d. Deutsch. Physik. Gesellsch.</pubtitle> 7. p. 63. 1905).</fn> Veranlassung gibt. In der Tat treten Kathodenstrahlen auf, wenn wir bei dem hohen Anodenfall den Strahlen Gelegenheit zur freien Entwickelung geben, indem wir die Anode mit einer <em>Öffnung</em> versehen, aus der die Strahlen ebenso wie die <em>Kanalstrahlen</em> an der Kathode austreten. Wir können diese Strahlen als <em>Kathodenstrahlen an der Anode oder Anodenkanalstrahlen</em> bezeichnen.
+        </p>
+        <p>
+            Zu den folgenden Versuchen diente als Anode eine Aluminiumplatte, an der nach langem Stromdurchgang der anormale Anodenfall auftrat. Das Verhältnis <m>\varepsilon/\mu</m> konnte aus einer
+            <!-- page 958 (PDF 182) -->
+            <em>Potentialmessung</em> und aus der <em>Krümmung der Strahlen im Magnetfeld</em> bestimmt werden (Gleichung <xref ref="reiger-1905-2-eq-1"/> und <xref ref="reiger-1905-2-eq-2"/>, <xref ref="reiger-1905-2-eq-1" text="custom">p. 950</xref>).<!-- The last digit of "950" is damaged on the page, a 0 crossed by a bar (like a θ); the equations (1) and (2) stand on page 950. -->
+        </p>
+        <p>
+            Das Magnetfeld wurde wieder durch zwei Magnetisierungsspulen erzeugt und mit einer Probespule die Stärke desselben bestimmt. Der Krümmungsradius im Magnetfeld wurde in der Weise ermittelt, daß die Kathodenstrahlen zu einem Halbkreis gebogen wurden und der Durchmesser desselben bestimmt wurde. <xref ref="reiger-1905-2-tab-5" text="custom">Tab. 5</xref> enthält einige Werte von <m>J</m> und <m>r</m> für einen Versuch, bei dem <m>X = 105</m> Volt war. Der Versuch wurde angestellt bei einem Druck von 0,05 mm Hg und einer Stromstärke <m>i = 4{,}75\,.\,10^{-3}</m> Amp.<!-- The small exponent is cut like a 3; this type cuts a small 2 the same way (see the conventions), so the reading 3 is not certain. -->
+        </p>
+        <!-- Original: Tabelle 5. (no caption) -->
+        <table xml:id="reiger-1905-2-tab-5">
+            <title/>
+            <tabular halign="center" top="major">
+                <col right="minor"/>
+                <col right="minor"/>
+                <col/>
+                <row bottom="minor">
+                    <cell><m>J</m></cell>
+                    <cell><m>2 r</m></cell>
+                    <cell><m>J r</m></cell>
+                </row>
+                <row>
+                    <cell>3,9</cell>
+                    <cell>1,0</cell>
+                    <cell>1,95</cell>
+                </row>
+                <row>
+                    <cell>3,0</cell>
+                    <cell>1,3</cell>
+                    <cell>1,95</cell>
+                </row>
+                <row>
+                    <cell>2,5</cell>
+                    <cell>1,5</cell>
+                    <cell>1,88</cell>
+                </row>
+            </tabular>
+        </table>
+        <p>
+            Der Mittelwert ist somit <m>J r = 1{,}93</m>, und da sich
+            <md>
+                <mrow>H_0 = 18{,}3 \text{ Gauss}</mrow>
+            </md>
+            ergab, so ist
+            <md>
+                <mrow>\frac{\varepsilon}{\mu} = 1{,}68\,.\,10^7.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="reiger-1905-2-sec-4">
+        <title>Zusammenfassung</title>
+        <p>
+            <xref ref="reiger-1905-2-tab-6" text="custom">Tab. 6</xref> enthält die Werte von <m>\varepsilon/\mu</m>, die in den vorhergehenden Abschnitten erhalten wurden.
+        </p>
+        <!-- Original: Tabelle 6. (no caption) The first column's entries run into dot leaders; braces close the two-line and three-line entries of the second column, before and after them. -->
+        <table xml:id="reiger-1905-2-tab-6">
+            <title/>
+            <tabular halign="center" top="major">
+                <col halign="left" right="minor"/>
+                <col right="minor"/>
+                <col/>
+                <row bottom="minor">
+                    <cell>Emittierender Körper</cell>
+                    <cell>Erzeugung der Strahlen</cell>
+                    <cell><m>\dfrac{\varepsilon}{\mu}</m></cell>
+                </row>
+                <row>
+                    <cell>Isolator (Glas)</cell>
+                    <cell>Potentialabfall und ultraviolettes Licht</cell>
+                    <cell><m>0{,}96\,.\,10^7</m><mdash/><m>1{,}20\,.\,10^7</m></cell>
+                </row>
+                <row>
+                    <cell>Gas</cell>
+                    <cell>Verengerung des Querschnittes in der positiven Säule</cell>
+                    <cell><m>1{,}32\,.\,10^7</m></cell>
+                </row>
+                <row>
+                    <cell>Gas</cell>
+                    <cell>Anormaler Anodenfall</cell>
+                    <cell><m>1{,}68\,.\,10^7</m></cell>
+                </row>
+            </tabular>
+        </table>
+        <!-- page 959 (PDF 183) -->
+        <p>
+            Die gefundenen Werte stimmen der Größenordnung nach unter sich und mit den bisher gefundenen Werten überein, und mehr ließ sich unter den obwaltenden Versuchsbedingungen nicht erzielen.
+        </p>
+        <p>
+            Es dürfte somit ganz allgemein der Satz gelten:
+        </p>
+        <!-- Set in italic as a paragraph of its own, without a heading. -->
+        <principle xml:id="reiger-1905-2-satz">
+            <statement>
+                <p>
+                    Überall, wo in der Natur Kathodenstrahlen auftreten, ist die Größenordnung von <m>\varepsilon/\mu</m> dieselbe. Die Bedeutung dieses Satzes liegt darin, daß er den Schluß auf die Einheit des elektrischen Atoms gestattet gegenüber der Vielheit der Atome der Materie.
+                </p>
+            </statement>
+        </principle>
+        <p>
+            Ich spreche hier nur von der Größenordnung, da nach den Versuchen von W. Kaufmann<!-- Original: footnote 1, page 959 --><fn xml:id="reiger-1905-2-fn-959-1">W. Kaufmann, <pubtitle>Physik. Zeitschr.</pubtitle> 4. p. 54. 1902.</fn> für Strahlen großer Geschwindigkeit das Verhältnis <m>\varepsilon/\mu</m> von ihrer Geschwindigkeit abhängig gefunden wurde. Diese Abhängigkeit beeinträchtigt jedoch keineswegs die Allgemeingültigkeit des obigen Satzes.
+        </p>
+        <!-- "Erlangen" is letter-spaced on the page. -->
+        <p>
+            Erlangen, Physikalisches Institut, Juni 1905.
+        </p>
+        <p>
+            (Eingegangen 3. Juli 1905.)
+        </p>
+    </section>
 </chapter>
