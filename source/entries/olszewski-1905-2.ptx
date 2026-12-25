@@ -1,9 +1,114 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 10. Weitere Versuche, das Helium zu verflüssigen -->
 <chapter xml:id="olszewski-1905-2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 994 (PDF 218) -->
+    <!-- The heading prints a semicolon after the title, before the byline. -->
     <title>Weitere Versuche, das Helium zu verflüssigen</title>
+    <!-- Byline as printed: "von K. Olszewski." -->
     <author>K. Olszewski</author>
+
+    <!-- Centred under the byline, in small type; a chapter allows no subtitle, so it is a paragraph. "l'Academie" is printed without an accent. -->
     <p>
-        Not yet transcribed (printed pages 994-998).
+        (Aus dem <q><pubtitle>Bulletin International de l'Academie des Sciences de Cracovie</pubtitle></q>. Juli 1905.)
+    </p>
+    <!-- Names letter-spaced on the page (Laplace, Poisson, Dewar, Travers, Jaquerod, Cailletet, Ramsay, Coomaraswamy, Plücker, Olszewski, Krakau) are set as plain text. -->
+    <p>
+        Im Jahre 1895 habe ich eine Reihe von Versuchen ausgeführt, welche die Verflüssigung von Helium<!-- Original: footnote 1, page 994 --><fn xml:id="olszewski-1905-2-fn-olszewski-1896">K. Olszewski, <pubtitle>Rozpr. Akad.</pubtitle>, W. M.-P., Kraków, 37. p. 262. 1896; <pubtitle>Wied. Ann.</pubtitle> 59. p. 184. 1896; <pubtitle>Bull. Intern. Acad. Cracovie</pubtitle> 1896.</fn> bezweckten und ich wies nach, daß bei Anwendung der damals bekannten Kältemittel und der adiabatischen Entspannung dieses Gas keine Spuren der Verflüssigung zeigt. Nach der Formel von Laplace und Poisson wurde die Temperatur berechnet, bis zu welcher sich Helium bei Entspannung bis zu 1 Atm. abkühlen sollte, und auf Grund dieser Berechnung habe ich bereits damals vermutet, daß seine Siedetemperatur unterhalb <m>-264^{\circ}</m> liegt.
+    </p>
+    <p>
+        Weitere Versuche zum Zwecke der Verflüssigung von Helium wurden von Dewar 1898 unternommen und unter anderen auch in der Abhandlung: <articletitle><foreign xml:lang="fr">Sur la liquéfaction de l'hydrogène et de l'hélium</foreign></articletitle><!-- Original: footnote 2, page 994 --><fn xml:id="olszewski-1905-2-fn-dewar-1898">J. Dewar, <pubtitle>Ann. chim. et phys.</pubtitle> 14. p. 145<ndash/>154. 1898.</fn> beschrieben. p. 153 beschreibt Dewar seine Versuche folgendermaßen:
+    </p>
+    <!-- The French quotations are set in italic on the page. -->
+    <p>
+        <q><foreign xml:lang="fr">Ayant un échantillon de cet hélium purifié extrait du gaz de Bath et scellé dans un petit ballon terminé par une tube étroit, ce dernier fut placé dans l'hydrogène liquide; on vit alors un liquide distinct se condenser. D'après ce résultat il semble qu'il n'y a pas une grande différence entre les points d'ébullition de l'hélium et de l'hydrogène.</foreign></q>
+    </p>
+    <p>
+        p. 154 schreibt er weiter:
+    </p>
+    <p>
+        <q><foreign xml:lang="fr">Tous les gaz connus ont donc été maintenant condensés en liquides susceptibles d'être manipulés à leur point d'ébullition sous la pression atmosphérique.</foreign></q>
+    </p>
+    <p>
+        Wir ersehen aus den obigen Zitaten, daß Dewar in seiner Arbeit zu anderen Resultaten gelangte, und die Schlüsse, welche ich aus meinen Versuchen abgeleitet habe, entschieden ver<!-- page 995 (PDF 219) -->neinte. Obwohl ich bereits damals große Zweifel, was die Exaktheit der Dewarschen Versuche anlangt, hegte, trat ich doch mit einer Berichtigung nicht vor, da ich mangels der nötigen Einrichtungen in unserem Laboratorium seine Experimente nicht kontrollieren konnte. Und auf solche Weise ist es möglich geworden, daß während der darauffolgenden drei Jahre Helium für ein vollständig verflüssigtes Gas galt, und diese Zeit war ausreichend, um diese Nachricht in die entlegensten Winkel der Welt, sowie in unzählige Zeitschriften und Lehrbücher gelangen zu lassen, in welchen sich diese falsche Behauptung voraussichtlich noch lange Jahre hindurch fortpflanzen wird, wie es bereits mit mehreren irrigen Versuchen, die Gasverflüssigung betreffend, geschehen ist. Diese Behauptung wurde zuerst von Dewar selbst berichtigt, welcher in seiner Arbeit<!-- Original: footnote 1, page 995 --><fn xml:id="olszewski-1905-2-fn-dewar-1901a">J. Dewar, <pubtitle>Ann. de chim. et phys.</pubtitle> 23. p. 423. 1901.</fn> sich folgendermaßen ausdrückt:
+    </p>
+    <!-- "que hydrogène" (no article) and "refraction" (no accent) are as printed. -->
+    <p>
+        <q><foreign xml:lang="fr">Les expériences d'Olszewski et les miennes ont montré que l'hélium se condense plus difficilement que hydrogène et que la production de corps solides ou liquides en refroidissant l'hélium de Bath à la température de l'hydrogène bouillant ou solide, n'est que partielle</foreign></q>; und etwas weiter: <q><foreign xml:lang="fr">Il résulte de cela que mon hélium contenait environ 7, p. 100 de néon, d'après les mesures de refraction.</foreign></q>
+    </p>
+    <p>
+        In seinen späteren Versuchen<!-- Original: footnote 2, page 995 --><fn xml:id="olszewski-1905-2-fn-dewar-1901b">J. Dewar, <pubtitle>Chem. News</pubtitle> 84. p. 49<ndash/>51. 1901.</fn> gebrauchte Dewar das Helium aus derselben Quelle in Bath, welches durch Ausfrieren mittels flüssigen Wasserstoffs gereinigt war: das Gas, unter einem Drucke von 80<ndash/>100 Atm. in einer Glasröhre eingeschlossen, wurde mittels flüssigen oder erstarrenden Wasserstoffs abgekühlt und darauf einer plötzlichen Entspannung unterworfen. Im ersten Momente entstand ein Nebel infolge der Abscheidung eines festen Körpers, welchen Dewar für Neon hält; nachdem sich dieser feste Körper am Boden des Röhrchens abgesetzt hatte, bewirkten spätere Entspannungen keine Spuren einer Verflüssigung. Dewar gibt keine Ausmaße seines Apparates an.
+    </p>
+    <p>
+        Im Jahre 1902 führten Travers und Jaquerod<!-- Original: footnote 3, page 995 --><fn xml:id="olszewski-1905-2-fn-travers-jaquerod">M. W. Travers u. Jaquerod, <pubtitle>Phil. Trans.</pubtitle> 200 A. p. 177 bis 179. 1902.</fn> eine
+        <!-- page 996 (PDF 220) -->
+        Reihe von Versuchen aus, zum Zwecke der Verflüssigung von Helium. Der von ihnen angewandte Apparat war dem Cailletetschen ähnlich; der untere, weitere Teil des Glasrohres hatte 6 mm lichter Weite, während der obere, nach unten gebogene, nur 0,5 mm im Lichten besaß. Das aus Cleveit gewonnene und mittels Ausfrierens im flüssigen Wasserstoff gereinigte Helium enthielt kein Neon. Das Gas wurde bis 60 Atm. zusammengedrückt und mittels flüssigen oder festen Wasserstoffs bis auf 20,5<degree/>, 14<degree/> und 13<degree/> abs. abgekühlt. Unter diesen Umständen haben die beiden Forscher keine Spuren einer Verflüssigung bemerkt.
+    </p>
+    <p>
+        Bei meinen neuesten Versuchen habe ich mich der Methode bedient, die in meiner eingangs zitierten Arbeit aus 1896 beschrieben ist, und die im Prinzip von den von Dewar sowie von Travers und Jaquerod angewandten Methoden nicht abweicht. Der Unterschied meiner jetzigen Versuche von den oben auszugsweise skizzierten bestand einerseits in der Anwendung flüssigen und festen Wasserstoffs als Kühlungsmittel, andererseits in den größeren Ausmaßen des Apparates und in höherem Drucke, bis zu welchem das Helium zusammengedrückt, und von welchem es darauf entspannt wurde. Die zur Aufnahme von Helium dienende Röhre hatte in seinem<!-- As printed: "seinem" (for the Röhre). --> unteren Teile 26 mm lichter Weite und 360 mm Länge; sie konnte also etwa 180 <m>\mathrm{cm}^3</m> Helium fassen, demgemäß etwa das Dreifache von der bei meinen früheren Experimenten angewendeten Menge. Der obere, kapillare Teil der Röhre besaß 1,5 mm lichter Weite, war nach unten gebogen und endete in ein etwas weiteres Röhrchen von 12 mm Länge und 3 mm innerer Weite. Das Helium gewann ich aus Thorianit, einem neuen Mineral, welches unlängst auf Ceylon entdeckt wurde, und nach Ramsay das ergiebigste Ausgangsmaterial zur Heliumdarstellung bildet. Eine Probe von Thorianit, in einer Menge, die zu meinen Versuchen ausreichend war, verdanke ich der Liebenswürdigkeit des Hrn. A. K. Coomaraswamy, Direktors des Mineralogical Survey der Regierung von Ceylon. Das Gas wurde durch Erhitzen von Thorianit mit primärem Kaliumsulfat gewonnen, nach dem von Ramsay und Travers beschriebenen Verfahren, und es wurde zweimal durch Ausfrieren mittels flüssigen Wasserstoffs gereinigt. Die Reinheit
+        <!-- page 997 (PDF 221) -->
+        des auf solche Weise gereinigten Heliums wurde durch eine Dichtebestimmung, sowie durch die Untersuchung des Spektrums in einer Plückerschen Röhre bestätigt. Die Dichte des Heliums vor dem zweiten Ausfrieren betrug 3,99 (<m>\mathrm{O}_2 = 32</m>)<!-- The first character is cut narrow, like the digit 0 of this type; read as the letter O (oxygen). -->; nach dem zweiten Ausfrieren wurde direkt zu den Versuchen geschritten, welche die Verflüssigung bezweckten. Die spektroskopische Untersuchung ergab ein reines Heliumspektrum; keine Verunreinigung, insbesondere keine Wasserstofflinien wurden dabei bemerkt. Die beim ersten Ausfrieren erstarrende Fraktion des Gases wurde gesondert aufgefangen und spektroskopisch untersucht, wobei außer des charakteristischen Stickstoffspektrums keine anderen Linien zu bemerken waren.
+    </p>
+    <p>
+        Behufs Verflüssigung wurde das Helium in dem oben beschriebenen Apparate mittels flüssigen Wasserstoffs unter Atmosphärendruck siedend (<m>-252{,}5^{\circ}</m>), sowie mittels des unter 50 mm Druck erstarrenden Wasserstoffs (<m>-259^{\circ}</m>), abgekühlt. Die Temperatur bez. den Druck habe ich nicht weiter erniedrigt, da Wasserstoff unter diesen Umständen ganz zu einer undurchsichtigen Masse erstarrt, und eine Beobachtung unmöglich macht. Ein unversilbertes Vakuumgefäß, welches etwa 100 <m>\mathrm{cm}^3</m> flüssigen Wasserstoff enthielt, wurde auf die Heliumröhre gasdicht angepaßt, mittels eines Kautschukstopfens, welcher mit Vaselin angestrichen war; im Falle einer sogar geringsten Undichtigkeit dringt beim Pumpen Luft in das Vakuumgefäß ein, erstarrt sogleich, und bewirkt Trübung und Undurchsichtigkeit des flüssigen Wasserstoffs. Das auf diese Weise gekühlte Helium wurde dann einem 180 Atm. erreichenden Drucke ausgesetzt; eine weitere Steigerung des Druckes war unzulässig einerseits wegen der Widerstandsfähigkeit des Glasrohres, andererseits wegen des Volumens des zum Versuche angewendeten Heliums; bei höheren Drucken könnte nämlich das das Helium abschließende Quecksilber in die mittels Wasserstoff gekühlte Kapillare hineingelangen, und diesen Teil der Röhre durch Erstarren abschließen. Diese Möglichkeit ist aber bei ähnlichen Experimenten stets zu vermeiden.
+    </p>
+    <p>
+        Nachdem das auf 180 Atm. zusammengedrückte Helium bereits die Temperatur des umgebenden Wasserstoffs angenommen hatte, wurde das Gas einer langsamen oder einer
+        <!-- page 998 (PDF 222) -->
+        plötzlichen Entspannung bis zum Atmosphärendrucke unterworfen. Der Versuch wurde mehrere Male wiederholt, wobei in der gekühlten Röhre weder eine Flüssigkeit noch eine Spur von Nebel bemerkt werden konnte, welche von einer Verflüssigung des Heliums zeugen würde; es war auch keine Abscheidung irgend eines festen Körpers zu bemerken.
+    </p>
+    <p>
+        Angesichts der negativen Resultate obiger Versuche können wir wieder die bekannte Formel von Laplace und Poisson in Anwendung bringen, um die wahrscheinliche Temperatur des Heliums während des Entspannens zu berechnen, unter Zugrundenahme von <m>-259^{\circ} = 14^{\circ}</m> abs. als Anfangstemperatur und 180 Atm. als Anfangsdruck:
+    </p>
+    <!-- The table has no number and no caption. Double rules above and below the header row, vertical rules between the columns; ditto marks („) in the last column, as printed. -->
+    <tabular top="major" halign="left">
+        <col right="minor"/>
+        <col right="minor"/>
+        <col right="minor"/>
+        <col/>
+        <row bottom="major" halign="center">
+            <cell>Anfangsdruck</cell>
+            <cell>Anfangstemperatur</cell>
+            <cell><line>Entspannung</line><line>bis</line></cell>
+            <cell><line>Temperatur sinkt</line><line>bis</line></cell>
+        </row>
+        <row>
+            <cell>180 Atm.</cell>
+            <cell><m>-259^{\circ} = 14^{\circ}</m> abs.</cell>
+            <cell>40 Atm.</cell>
+            <cell><m>-265{,}4^{\circ} = 7{,}6^{\circ}</m> abs.</cell>
+        </row>
+        <row>
+            <cell>180</cell>
+            <cell><m>-259</m></cell>
+            <cell>20</cell>
+            <cell><m>-267{,}2 = 5{,}8</m> „</cell>
+        </row>
+        <row>
+            <cell>180</cell>
+            <cell><m>-259</m></cell>
+            <cell>10</cell>
+            <cell><m>-268{,}6 = 4{,}4</m> „</cell>
+        </row>
+        <row>
+            <cell>180</cell>
+            <cell><m>-259</m></cell>
+            <cell>5</cell>
+            <cell><m>-269{,}7 = 3{,}3</m> „</cell>
+        </row>
+        <row>
+            <cell>180</cell>
+            <cell><m>-259</m></cell>
+            <cell>1</cell>
+            <cell><m>-271{,}3 = 1{,}7</m> „</cell>
+        </row>
+    </tabular>
+    <p>
+        Aus dieser Berechnung geht hervor, daß der Siedepunkt des Heliums,<!-- The comma is set low, with a speck beneath it; read as a comma, as printed. --> wahrscheinlich unterhalb <m>-271^{\circ}</m> liegt, daß er also vom absoluten Nullpunkt um weniger als 2<degree/> entfernt liegt. Angesichts dieser Resultate können wir heute keine Sicherheit haben, ob es jemals gelingen wird, das Helium im statischen Zustande zu verflüssigen, da die Wahrscheinlichkeit dieser Verflüssigung in dem Maße sich vermindert als sich seine Siedetemperatur dem absoluten Nullpunkte nähert. Sollte es auch in der Zukunft nicht gelingen, das Helium in den flüssigen Zustand zu überführen, dann wird es wahrscheinlich möglich sein, auf einem anderen Wege den Beweis zu liefern, daß das Helium ein permanentes Gas ist, oder aber, daß es ein solches nicht ist. Der Beweis, daß das Helium ein permanentes Gas ist, würde für die Wissenschaft ebenso wichtig sein, als seine eventuelle Verflüssigung.
+    </p>
+    <p>
+        Krakau, I. chem. Institut der Universität.
+    </p>
+    <p>
+        (Eingegangen 2. August 1905.)
     </p>
 </chapter>

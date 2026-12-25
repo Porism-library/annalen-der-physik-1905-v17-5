@@ -1,0 +1,17 @@
+entry: olszewski-1905-2
+decisions:
+  - pdf_page: 219
+    where: "French quotation from Dewar, 'solides ou liquides' and 'bouillant ou solide'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Both places are French text, where 'ou' (or) is right, and the page prints 'ou'. It is not OCR damage of the German 'on'."
+  - pdf_page: 221
+    where: "page 997, line 4: '3,99 (O₂ = 32)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The narrow glyph is the oxygen sign either way, and the sense does not change. The file keeps the sensible reading O₂, and its comment already records that the glyph is cut like the digit 0. That is what the rule for sense-neutral marks asks for, so this is not a question and needs no change."
+summary: "Both findings are rejected after checking the page: 'ou' on PDF 219 is correct French, and the O₂ on PDF 221 is already kept as the sensible reading with a comment on the 0-like glyph. The transcription is unchanged."
