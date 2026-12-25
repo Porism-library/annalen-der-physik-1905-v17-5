@@ -1,9 +1,192 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 9. Ein Beitrag zur Bestimmung des kritischen Punktes des Wasserstoffs -->
 <chapter xml:id="olszewski-1905" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 986 (PDF 210) -->
+    <!-- The heading prints a semicolon after the title, before the byline. -->
     <title>Ein Beitrag zur Bestimmung des kritischen Punktes des Wasserstoffs</title>
+    <!-- Byline as printed: "von K. Olszewski." -->
     <author>K. Olszewski</author>
-    <p>
-        Not yet transcribed (printed pages 986-993).
-    </p>
+
+    <introduction>
+        <!-- The next line is centred under the byline, in small type; a chapter allows no subtitle, so it is a paragraph. -->
+        <p>
+            (Aus dem <q><pubtitle>Bulletin International de l'Academie des Sciences de Cracovie</pubtitle></q>. Juli 1905.)
+        </p>
+        <!-- Names of persons are letter-spaced throughout the article (Dewar, Mathias, Wróblewski, Cailletet, Travers, Jaquerod, ...); set as plain text. -->
+        <p>
+            Im Jahre 1891 habe ich eine Methode beschrieben<!-- Original: footnote 1, page 986 --><fn xml:id="olszewski-1905-fn-rozpr-1891">K. Olszewski, <pubtitle>Rozpr. Akad.</pubtitle> 23. p. 385. 1891; <pubtitle>Phil. Mag.</pubtitle> (5) 39. p. 199. 1895.</fn>, mittels welcher es möglich war, den kritischen Druck des Wasserstoffs zu bestimmen; im Jahre 1895, also drei Jahre vor der Verflüssigung des Wasserstoffs durch Dewar, habe ich dieselbe Methode, die ich die Expansionsmethode nannte, auch für die Bestimmung der kritischen und der Siedetemperatur des Wasserstoffs<!-- Original: footnote 2, page 986 --><fn xml:id="olszewski-1905-fn-rozpr-1895">K. Olszewski, <pubtitle>Rozpr. Akad.</pubtitle> 29. p. 404. 1895; <pubtitle>Wied. Ann.</pubtitle> 56. p. 133. 1895; <pubtitle>Phil. Mag.</pubtitle> (5) 40. p. 202. 1895.<!-- The period after the second "p" (before 202) is faint on the page. --></fn> angewendet. Diese Methode der Bestimmung des kritischen Punktes von Gasen wurde von E. Mathias im Jahre 1904 in seinem Werke <q><pubtitle>Le point critique des corps purs</pubtitle></q> beschrieben; da in den geschichtlichen Teil ein gewisser Fehler eingeschlichen ist, erlaube ich mir, denselben an dieser Stelle richtigzustellen. p. 107 befindet sich unter Hinweis auf eine Litteraturangabe bei Dewar der folgende Passus:
+            <!-- The French quotation is set in italic, its names (Wróblewski, Dewar, Olszewski) letter-spaced italic. The page uses the same double marks „ “ for the outer and the inner quotation. "detente" (no accent) and "pressien" are as printed. -->
+            <q><em>Cette méthode qu'on peut appeller <q>méthode de la detente</q> a été employée par Wróblewski dès 1883 (Cité par J. Dewar, Weekly evening meeting, Friday, January 20, 1899, Royal Institution) et a été reprise par K. Olszewski en 1895 dans le but de déterminer la température et la pressien critiques de l'hydrogène.</em></q> Der obige Absatz benötigt insofern eine Richtigstellung, als Cailletet der erste war, der die Entspannung als Hilfsmittel zwecks Verflüssigung der Gase noch 1877 angewendet hat. Im Jahre 1883 wurde dieses Verfahren von mir und von Wróblewski gleichzeitig und unabhängig voneinander aufgenommen, um Wasserstoff unter Zuhilfenahme von flüssigem Sauerstoff als Kältemittel zu verflüssigen. Die
+            <!-- page 987 (PDF 211) -->
+            Resultate dieser Versuche wurden in den Sitzungsberichten der Akademie der Wissenschaften in Krakau sowie in den Comptes Rendus der Pariser Akademie im Jahre 1884 veröffentlicht. Von der Anwendung der Expansionsmethode behufs Bestimmung des kritischen Punktes irgend welchen Gases befindet sich in der Literatur keine Erwähnung vor 1891 bez. 1895, wo ich die eingangs angeführten Arbeiten veröffentlichte und zum erstenmal an der Hand der Versuche mit Wasserstoff, Sauerstoff und Äthylen zeigte, daß bei der Entspannung eines Gases vom hohen Drucke die Spuren der Verflüssigung in Gestalt eines Nebels in dem Momente auftreten, in welchem der Druck bis auf seinen kritischen Wert sinkt.
+        </p>
+        <p>
+            Wróblewski hat öfters bei seinen Versuchen behufs Messung niedriger Temperaturen sich eines Thermoelements Kupfer<ndash/>Neusilber bedient und er behauptete, daß ein solches bessere Resultate ergibt, als ein Wasserstoffthermometer, dessen ich mich stets bediente; er nahm an, daß der Ausdehnungskoeffizient des Wasserstoffs in der Nähe von <m>-\,200^{\circ}</m> beträchtlich zunimmt, und daß ein Wasserstoffthermometer bei solchen Messungen unbrauchbar wird. Doch haben die Versuche von mir<!-- Original: footnote 1, page 987 --><fn xml:id="olszewski-1905-fn-wied-1887">K. Olszewski, <pubtitle>Wied. Ann.</pubtitle> 31. p. 70. 1887; 59. p. 191. 1896.</fn>, von Dewar<!-- Original: footnote 2, page 987 --><fn xml:id="olszewski-1905-fn-dewar-1901">J. Dewar, <pubtitle>Ann. Chim. Phys.</pubtitle> 23. p. 423. 1901.</fn>, Travers<!-- Original: footnote 3, page 987 --><fn xml:id="olszewski-1905-fn-travers-1902">M. W. Trawers, <pubtitle>Phil. Trans.</pubtitle> 200A. p. 152. 1902.<!-- "Trawers" as printed; the text spells the name Travers. --></fn> und anderen ergeben, daß eine solche Annahme gänzlich einer Begründung entbehrt, da sich im Gegenteil ein Wasserstoffthermometer zur Messung der niedrigsten Temperaturen sehr gut eignet und in dieser Hinsicht nur vom Heliumthermometer übertroffen wird, welches zuerst von mir angewendet und empfohlen wurde.<!-- Original: footnote 4, page 987 --><fn xml:id="olszewski-1905-fn-bull-1896">K. Olszewski, <pubtitle>Bull. Intern. Acad. Crac.</pubtitle> 1896; <pubtitle>Wied. Ann.</pubtitle> 59. p. 191. 1896.</fn> Wróblewski versuchte mittels eines Thermoelements auch die Temperatur des Wasserstoffs im Augenblicke der Entspannung bis auf 1 Atm. zu messen, wobei er als Siedetemperatur des Wasserstoffs <m>-\,223^{\circ}</m> erhielt<!-- Original: footnote 5, page 987 --><fn xml:id="olszewski-1905-fn-wroblewski-1379">S. Wróblewski, <pubtitle>Sitzungsber. d. k. Akad. d. Wissensch. zu Wien</pubtitle> 97. IIa. p. 1379. 1888.</fn>, was um 29,5<degree/> höher ist, als die von Dewar sowie von Travers und Jaquerod gefundene Temperatur. Dieser bedeutende Unterschied beweist, daß sich ent<!-- page 988 (PDF 212) -->weder bei Wróblewskis Versuchen der Wasserstoff gar nicht verflüssigte, oder aber, daß sich das von ihm angewendete Thermoelement zu solchen Messungen nicht eignet.
+        </p>
+    </introduction>
+
+    <!-- Original: unnumbered heading, page 988 (PDF 212), centred in bold small type -->
+    <section xml:id="olszewski-1905-sec-temperatur">
+        <title>Die kritische Temperatur des Wasserstoffs</title>
+        <p>
+            Die von mir 1895 in Anwendung gebrachte Methode zur Bestimmung der kritischen Temperatur des Wasserstoffs beruhte auf der Messung des elektrischen Widerstandes eines Platindrahtes im Augenblicke der adiabatischen Entspannung des Wasserstoffs vom hohen Drucke bis auf den kritischen (20 Atm.) bez. bis auf den atmosphärischen Druck. Als Versuchsergebnis wurden folgende Zahlen gefunden:<!-- A speck before "gefunden" on the page; not a mark of the text. -->
+        </p>
+        <!-- Set in small type; the labels of the second and third rows run into dot leaders. -->
+        <tabular halign="left">
+            <col/>
+            <col halign="right"/>
+            <row>
+                <cell>Kritischer Druck (bei welchem der Nebel erschien)</cell>
+                <cell>20 Atm.</cell>
+            </row>
+            <row>
+                <cell>Kritische Temperatur . . . . . . . . . . . .</cell>
+                <cell><m>-\,234{,}5^{\circ}</m></cell>
+            </row>
+            <row>
+                <cell>Siedetemperatur . . . . . . . . . . . . . .</cell>
+                <cell><m>-\,243{,}5^{\circ}</m></cell>
+            </row>
+        </tabular>
+        <p>
+            Das bei diesen Versuchen angewendete Widerstandsthermometer wurde mit dem Wasserstoffthermometer bei den Temperaturen 0<degree/>, <m>-\,78{,}2^{\circ}</m>, <m>-\,182{,}5^{\circ}</m> und <m>-\,208{,}5^{\circ}</m> verglichen, wobei es sich herausstellte, daß die Widerstandsänderungen den Temperaturänderungen nicht proportional sind, sondern daß der Widerstand etwas schneller abnimmt. Da jedoch die Krümmung der Kurve, welche die Abhängigkeit des Widerstandes von der Temperatur darstellt, nur unbedeutend war, habe ich angenommen, daß der Fehler, durch die Extrapolation der Temperaturen unterhalb <m>-\,208{,}5^{\circ}</m> verursacht, nicht allzu groß sein wird. Versuche, welche einige Jahre darauf zuerst von Dewar, dann von Travers und Jaquerod sowie auch von mir ausgeführt wurden, haben diese Annahme nicht gerechtfertigt, und dieses kann als weiterer Beweis dienen, daß alle durch eine Extrapolation erhaltenen Messungen als eine mehr oder weniger kühne Hypothese anzusehen sind. Nach den Bestimmungen von Dewar, sowie nach den äußerst genauen Messungen von Travers und Jaquerod, kann als abgerundeter Wert für die Siedetemperatur des Wasserstoffs <m>-\,252{,}5^{\circ}</m> angenommen werden. Die von mir 1902 mittels eines Heliumthermometers mit konstantem Volum (Thermometergefäß von kleinem Fassungsraum) ausgeführten Temperaturbestimmungen, wenn sie auch, was die Präzision anbelangt,
+            <!-- page 989 (PDF 213) -->
+            den Messungen von Travers und Jaquerod nicht gleich kamen, ergaben jedoch für die Siedetemperatur des Wasserstoffs einen dem obigen angenäherten Wert, und unterscheiden sich von ihm bloß um wenige zehntel Grade (sie sind höher).
+        </p>
+        <p>
+            Der Unterschied zwischen meinen früher angestellten Siedetemperaturbestimmungen und den neueren ist bedeutend, da er 9<degree/> beträgt. Zur Rechtfertigung möge der Umstand dienen, daß es auch Dewar nicht besser gegangen ist, als er drei Jahre darauf dieselbe Temperatur mittels eines Platinwiderstandsthermometers maß, obwohl ihm eine genügende Menge (50 <m>\mathrm{cm}^3</m>) des flüssigen Wasserstoffs zu Gebote stand. Bei seinen ersten Versuchen<!-- Original: footnote 1, page 989 --><fn xml:id="olszewski-1905-fn-dewar-1898">J. Dewar, <pubtitle>Proc. Chem. Soc.</pubtitle> p. 146. 1898.</fn> erhielt er <m>-\,238^{\circ}</m>, bei den folgenden <m>-\,243{,}6^{\circ}</m><!-- Original: footnote 2, page 989 --><fn xml:id="olszewski-1905-fn-dewar-chem-news">J. Dewar, <pubtitle>Chem. News</pubtitle> 84. p. 50. 1901.</fn> als Siedetemperatur.<!-- The u of "Siedetemperatur" is broken on the page and looks like v. -->
+        </p>
+        <p>
+            Die erste Zahl ist um 14,5<degree/> höher als <m>-\,252{,}5^{\circ}</m>, die zweite um beinahe 9<degree/>; die letzte ist also beinahe identisch mit der von mir 1895 bestimmten.
+        </p>
+        <p>
+            Es ist noch zu bemerken, daß diese Differenz von 9<degree/> in meinen Versuchen ausschließlich der Extrapolation zuzuschreiben ist, denn die Widerstandsmessungen des Platinthermometers haben sich als ganz richtig erwiesen, obwohl sie unter schwierigen Umständen ausgeführt wurden, d. i. im Momente der Entspannung des Wasserstoffs. In Prozenten ausgedrückt änderte sich der Widerstand des Thermometers von 100 Ohm bei 0<degree/> auf 35,9 Ohm in der Siedetemperatur des Wasserstoffs.
+        </p>
+        <p>
+            Nachdem ich 1902 Apparate verfertigt habe<!-- Original: footnote 3, page 989 --><fn xml:id="olszewski-1905-fn-bull-1903">K. Olszewski, <pubtitle>Bull. Acad. Cracovie</pubtitle>, Mai 1903, <pubtitle>Ann. d. Phys.</pubtitle> 12. p. 196. 1903.</fn>, die mir erlaubten, einige hundert Kubikzentimeter flüssigen Wasserstoffs ohne Schwierigkeit darzustellen, wiederholte ich die obige Widerstandsmessung in der Temperatur des siedenden Wasserstoffs, wobei ich Zahlen erhielt, welche mit den früheren ganz übereinstimmend waren, d. i. es ergab sich eine Widerstandsabnahme um 64,1 Proz. Diese Übereinstimmung beweist unzweideutig, daß sich bei meinen Versuchen von 1895 der Wasserstoff in einer Menge verflüssigte, welche ausreichend war, um das Platinwiderstandsthermometer bis auf die Siede<!-- page 990 (PDF 214) -->temperatur jenes Gases abzukühlen, die, wie wir es jetzt wissen, <m>-\,252{,}5^{\circ}</m> beträgt.
+        </p>
+        <p>
+            Diese Übereinstimmung erlaubt auch, meine früheren Bestimmungen der kritischen Temperatur des Wasserstoffs zu korrigieren, indem dieselbe statt durch Extrapolation durch Interpolation ermittelt werden kann. Die ergänzte Kalibrierung des Platinthermometers läßt sich nunmehr auf diese Weise darstellen:
+        </p>
+        <!-- Small type; the unit Ohm is repeated by ditto marks. The footnote mark 1) stands after the last ditto mark. -->
+        <tabular halign="center">
+            <col/>
+            <col halign="left"/>
+            <row>
+                <cell>Temperatur (Wasserstoffskala)</cell>
+                <cell>Widerstand</cell>
+            </row>
+            <row>
+                <cell>0<degree/></cell>
+                <cell>100 Ohm</cell>
+            </row>
+            <row>
+                <cell><m>-\,78{,}2</m></cell>
+                <cell>80 „</cell>
+            </row>
+            <row>
+                <cell><m>-\,182{,}5</m></cell>
+                <cell>52,3 „</cell>
+            </row>
+            <row>
+                <cell><m>-\,208{,}5</m></cell>
+                <cell>45,3 „</cell>
+            </row>
+            <row>
+                <cell><m>-\,252{,}5</m></cell>
+                <!-- Original: footnote 1, page 990, its mark after the last ditto mark of the table. PreTeXt allows no footnote in a tabular, so it is a table note (lettered, set below the table). -->
+                <cell>35,9 „<tn>Der bei diesen Bestimmungen benutzte Platindraht wurde als aus chemisch reinem Platin erzeugt angeschafft; doch sein Verhalten, was den elektrischen Widerstand anlangt, deutet darauf hin, daß dieses nicht der Fall war. Zwei von der Firma Heraeus im Jahre 1903 bezogene Drahtproben aus chemisch reinem Platin weisen ein ganz anderes Verhalten auf; in Prozenten ausgedrückt sinkt nämlich der Widerstand von 100 Ohm bei 0<degree/> auf 2 bez. 2,55 Ohm bei <m>-\,252{,}5^{\circ}</m>.</tn></cell>
+            </row>
+        </tabular>
+        <p>
+            Einem Grade der Wasserstoffskala entspricht also im Intervall <m>-\,208{,}5</m> bis <m>-\,252{,}5^{\circ}</m> . . . 0,2136 Ohm.
+        </p>
+        <p>
+            Im Augenblicke der Entspannung des Wasserstoffs bis zum kritischen Drucke betrug der Widerstand des Thermometers 38,3 Ohm. Berechnet man mittels Interpolation die diesem Widertande entsprechende Temperatur, dann erhält man <m>-\,240{,}8^{\circ}</m>, was als die korrigierte kritische Temperatur des Wasserstoffs anzusehen ist. Soviel mir bekannt ist, ist dieses der bisher einzige experimentell gefundene Wert für diese Konstante.
+        </p>
+        <p>
+            Auf Grund des Gesetzes von der thermodynamischen Übereinstimmung hat Witkowski die Temperatur der Inversion der Joule-Kelvinschen Erscheinung für Wasserstoff, mit Hife der Daten für Luft und für die kritische Temperatur von Wasserstoff gleich <m>-\,234^{\circ}</m>, zu <m>-\,46^{\circ}</m> berechnet.<!-- Original: footnote 2, page 990 --><fn xml:id="olszewski-1905-fn-witkowski-1898">A. Witkowski, <pubtitle>Rozpr. Akad.</pubtitle> 35. p. 261. 1898.</fn> Nimmt man nun als Basis der Berechnung die korrigierte kritische Temperatur <m>-\,241^{\circ}</m>, dann erhält man die Inversionstemperatur
+            <!-- page 991 (PDF 215) -->
+            <m>-\,87^{\circ}</m>, was nicht viel von <m>-\,80{,}5^{\circ}</m> entfernt ist, d. i. von der von mir experimentell gefundenen Zahl.<!-- Original: footnote 1, page 991 --><fn xml:id="olszewski-1905-fn-rozpr-1901">K. Olszewski, <pubtitle>Rozpr. Akad.</pubtitle> 41. p. 474. 1901; <pubtitle>Bull. Intern. Acad. Cracovie</pubtitle> 1901; <pubtitle>Ann. d. Phys.</pubtitle> 7. p. 818. 1902.</fn>
+        </p>
+    </section>
+
+    <!-- Original: unnumbered heading, page 991 (PDF 215), centred in bold small type -->
+    <section xml:id="olszewski-1905-sec-druck">
+        <title>Neubestimmung des kritischen Druckes des Wasserstoffs</title>
+        <p>
+            In der eingangs angeführten Arbeit von 1891 habe ich mittels der Expansionsmethode den kritischen Druck des Wasserstoffs zu 20 Atm. gefunden. 1902 habe ich eine Reihe von Versuchen ausgeführt, um diesen Druck mittels einer Methode zu bestimmen, welche auf dem Erscheinen und Verschwinden des Meniskus des flüssigen Wasserstoffs beruht. Da diese Versuche bisher nicht veröffentlicht wurden, mit Ausnahme einer kurzen Mitteilung in der deutschen Ausgabe des bekannten Werkes von Travers<!-- Original: footnote 2, page 991 --><fn xml:id="olszewski-1905-fn-travers-1905">M. W. Travers, <pubtitle>Experimentelle Untersuchung von Gasen</pubtitle>. Braunschweig 1905. p. 263.</fn>, führe ich hier die damals erhaltenen Resultate in der Kürze an.
+        </p>
+        <p>
+            Wasserstoff wurde im Glasrohre eines Cailletetschen Apparates einem Drucke von 12 Atm. unterworfen, unter gleichzeitiger Abkühlung mittels flüssigen Wasserstoffs, welcher sich in einem unversilberten Vakuumgefäß befand. Nach Verflüssigung des Wasserstoffs in der Glasröhre bis zu einer Höhe von 2<ndash/>3 cm wurde das Vakuumgefäß mit flüssigem Wasserstoff gesenkt, so daß die untere Spitze des Röhrchens die Oberfläche des flüssigen Wasserstoffs kaum noch berührte, und der Druck durch Zudrehen der Schraube des Kompressionsapparates so lange erhöht, bis der Meniskus im Inneren des Röhrchens ganz verschwand. Darauf wurde durch allmähliches Zurückdrehen der Schraube der Druck bis zum Wiedererscheinen des Meniskus<!-- A small mark like a hyphen stands after "Meniskus" on the page; a speck. --> des flüssigen Wasserstoffs erniedrigt. Diese<!-- A speck over the e of "Diese". --> Versuche wurden etwa 20 mal wiederholt, und es wurde jedesmal an einem Metallmanometer der Druck abgelesen, bei welchem der Meniskus verschwand, sowie der Druck, bei welchem er wieder erschien; die abgelesenen Drucke wurden darauf durch Vergleichen des Metallmanometers mit einem Luftmanometer korrigiert. Folgende Zahlen sind als Mittelwerte aus mehreren Ablesungen zu betrachten:
+        </p>
+        <!-- Small type. A brace joins the two labels to the shared words "des Meniskus", which stand once between the rows; here they are written in the first row. The second value has a ditto mark for Atm. -->
+        <tabular halign="left">
+            <col/>
+            <col/>
+            <col/>
+            <row>
+                <cell>Druck des Verschwindens</cell>
+                <cell>des Meniskus</cell>
+                <cell>15 Atm.</cell>
+            </row>
+            <row>
+                <cell>Druck des Erscheinens</cell>
+                <cell/>
+                <cell>13,4 „</cell>
+            </row>
+        </tabular>
+        <p>
+            <!-- page 992 (PDF 216) -->
+            Nach den obigen Versuchen liegt der kritische Druck des Wasserstoffs in den Grenzen von 13,4 bis 15 Atm., je nachdem man bei dessen Bestimmung das Erscheinen oder das Verschwinden des Meniskus berücksichtigt.
+        </p>
+        <p>
+            Bei der Ausführung dieser Versuche trachtete ich den Grund des Unterschiedes von 5 Atm. aufzusuchen, welcher zwischen meinen früheren und den neueren Bestimmungen besteht, und ich überzeugte mich, daß ein Unterschied von 3 Atm. durch die Ungenauigkeit des früher benutzten Metallmanometers verursacht worden ist; die übrigbleibenden 2 Atm. sind wahrscheinlich der Ungenauigkeit der Messungen während der plötzlichen Entspannung zuzuschreiben, verursacht durch die elastische Nachwirkung der Federröhre des Metallmanometers. Es ist dabei zu bemerken, daß diese Korrektion des kritischen <em>Druckes</em> keinen Einfluß auf die Bestimmung der oben angegebenen kritischen <em>Temperatur</em> des Wasserstoffs (<m>-\,240{,}8^{\circ}</m>) hat, da diese Messungen bei einem Drucke ausgeführt wurden, bei welchem der für den kritischen Druck charakteristische Nebel auftrat.
+        </p>
+        <p>
+            Im Jahre 1895 berechnete Natanson<!-- Original: footnote 1, page 992 --><fn xml:id="olszewski-1905-fn-natanson-1895">W. Natanson, <pubtitle>Bull. Intern. Acad. Crac.</pubtitle> p. 93. 1895.</fn> auf Grund des Gesetzes der übereinstimmenden Zustände die kritische Temperatur des Wasserstoffs zu <m>-\,232^{\circ}</m>, indem er zur Berechnung als den kritischen Druck den zuerst gefundenen Wert 20 Atm. nahm. Nimmt man aber bei der Berechnung als den kritischen Druck 15 Atm., dann erhält man als die kritische Temperatur <m>-\,242^{\circ}</m>, was von der von mir mittels Extrapolation meiner früheren Versuche gefundenen<!-- A speck over the first e of "gefundenen". --> (<m>-\,240{,}8^{\circ}</m>) nur wenig abweicht.
+        </p>
+        <p>
+            Wróblewski berechnete mittels der Formel von van der Waals auf Grund seiner Versuche über die Zusammendrückbarkeit des Wasserstoffs<!-- Original: footnote 2, page 992 --><fn xml:id="olszewski-1905-fn-wroblewski-1362">S. Wróblewski, <pubtitle>Sitzungsber. d. k. Akad. d. Wissensch. zu Wien</pubtitle> 97. p. 1362. 1888.<!-- A speck after "d." before "Wissensch." on the page. --></fn> kritische Konstanten für dieses Gas, welche mehrmals von Dewar mit denen von mir auf experimentellem Wege bestimmten verglichen wurden. In der nachfolgenden Tabelle befinden sich die Daten von Wróblewski zusammengestellt mit den meinigen, welche gemäß den neuesten Versuchen korrigiert wurden:
+        </p>
+        <!-- page 993 (PDF 217) -->
+        <!-- Small type. "Kritische Konstanten" stands level with the two lines of the column heads; the names Wróblewski and Olszewski are letter-spaced. -->
+        <tabular halign="center">
+            <col/>
+            <col/>
+            <col/>
+            <row>
+                <cell>Kritische Konstanten</cell>
+                <cell><line>Wróblewski</line><line>ber. 1888</line></cell>
+                <cell><line>Olszewski</line><line>gef. 1895 u. 1902</line></cell>
+            </row>
+            <row>
+                <cell>Druck</cell>
+                <cell>13,3 Atm.</cell>
+                <cell>13,4<ndash/>15 Atm.</cell>
+            </row>
+            <row>
+                <cell>Temperatur</cell>
+                <cell><m>-\,240{,}4^{\circ}</m></cell>
+                <cell><m>-\,240{,}8^{\circ}</m></cell>
+            </row>
+        </tabular>
+        <p>
+            Angesichts der merkwürdigen Übereinstimmung der obigen Zahlen und der Wichtigkeit des Gegenstandes würde die Untersuchung seitens eines Theoretikers sehr wünschenswert erscheinen, inwiefern die Berechnung dieser Zahlen von den Rechnungsfehlern beeinflußt wurde, welche sich in die Arbeit von Wróblewski eingeschlichen haben, und in der zitierten Abhandlung p. 1356 von Hrn. Prof. Zakrzewski, welcher dieselbe nach dem Tode des Verfassers zum Druck vorbereitet und mit Anmerkungen versehen hat, aufgewiesen wurden.
+        </p>
+        <!-- Original: italic run-in head "Anmerkung." -->
+        <paragraphs xml:id="olszewski-1905-anmerkung">
+            <title>Anmerkung</title>
+            <p>
+                In der Sitzung der hiesigen Akademie der Wissenschaften vom 5. Juni d. J. hat Prof. A. Witkowski die Resultate seiner langjährigen Arbeit über die Zusammendrückbarkeit des Wasserstoffs vorgelegt. Auf meine diesbezügliche Anfrage hat er sich dabei geäußert, daß in der zitierten Arbeit Wróblewskis außer der erwähnten Rechnungsfehler auch zahlreiche experimentelle Ungenauigkeiten vorhanden sind, aus welchem Grunde die obige Übereinstimmung der kritischen Daten als eine zufällige zu betrachten ist.
+            </p>
+        </paragraphs>
+        <!-- "Krakau" is letter-spaced on the page. -->
+        <p>
+            Krakau, I. chem. Institut der Universität.
+        </p>
+        <p>
+            (Eingegangen 2. August 1905.)
+        </p>
+    </section>
 </chapter>
