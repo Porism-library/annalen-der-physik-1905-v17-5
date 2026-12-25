@@ -1,9 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 11. Über die Deutlichkeit akustischer Reproduktionen unter dem Einfluß der Eigentöne, sowie über Membranen zur möglichst deutlichen Wiedergabe der Sprache -->
 <chapter xml:id="wiersch-1905" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 999 (PDF 223) -->
+    <!-- The heading prints a semicolon after the title, before the byline. -->
     <title>Über die Deutlichkeit akustischer Reproduktionen unter dem Einfluß der Eigentöne, sowie über Membranen zur möglichst deutlichen Wiedergabe der Sprache</title>
+    <!-- Byline as printed: "von Edmund Wiersch." -->
     <author>Edmund Wiersch</author>
+
     <p>
-        Not yet transcribed (printed pages 999-1004).
+        Die Stärke und die Deutlichkeit der Schallreproduktionen sind ganz verschiedene, voneinander unabhängige akustische Begriffe; erstere wird bedingt durch die Schallenergie, die Größe der Schwingungsamplitude, letztere durch die Übereinstimmung der Schwingungsformen zwischen aufgenommenen und reproduzierten Wellen.
+    </p>
+    <!-- "elektro-akustischen" is broken at a line end here and on page 1003, never printed mid-line; joined. -->
+    <p>
+        In der Wiedergabe durch die akustischen und elektroakustischen Apparate ist diese Übereinstimmung noch recht mangelhaft, denn wenn auch die Lautheit der Reproduktion nichts zu wünschen übrig läßt, so sind doch die Konsonanten, namentlich die Zischlaute der menschlichen Sprache, nicht scharf voneinander unterschieden; sie klingen mehr oder weniger dem <q><em>f</em></q> ähnlich. Hieran tragen bekanntlich die Eigentöne die Schuld, und deshalb hat man diese zu dämpfen, zu amortisieren gesucht, aber ihre schädliche Wirkung ist zur Zeit durchaus noch nicht beseitigt.
+    </p>
+    <p>
+        Zur Erzielung möglichst vollkommener Deutlichkeit muß ein anderer Weg eingeschlagen werden und zwar derjenige, der im Folgenden demonstriert wird: Zunächst habe ich festzustellen versucht, aus welchen Ursachen die Konsonanten bez. die Zischlaute viel undeutlicher reproduziert werden als die Vokale. Aus der Erkenntnis dieser Ursachen suchte ich das Mittel zur Beseitigung obiger Undeutlichkeit zu finden.
+    </p>
+    <p>
+        Ohne Zweifel ist der erwähnte Unterschied der Deutlichkeit in der physikalischen Verschiedenheit der in der Sprache enthaltenen Vokale einerseits und der Zischlaute andererseits begründet, sowie in der hierdurch bedingten verschiedenen Auffassung der beiden Lautarten von Seiten der Apparate. Der auffallendste Unterschied zwischen Vokalen und Zischlauten ist offenbar ihre sehr verschiedene Intensität. Zischlaute
+        <!-- page 1000 (PDF 224) -->
+        sind bekanntlich gegenüber Vokalen stets leisere Schwingungen. Werden nun diese beiden Lautarten reproduziert, so werden die Vokale im Vergleich zu den Zischlauten viel deutlicher wiedergegeben, so daß man schließen könnte, eine zu geringe Empfindlichkeit der jeweiligen Apparate sei die Ursache der Undeutlichkeit bei der Reproduktion der Zischlaute. Meine Versuche mit den verschiedensten Apparaten haben aber ergeben, daß Vorrichtungen, welche die leisesten Konsonanten- bez. Zischlautschwingungen recht laut reproduzieren, diese aber durchaus nicht deutlicher wiedergeben als wenig empfindliche Apparate, sondern nur mit größerer Stärke als letztere. Die Ursache der Unschärfe der Zischlaute muß also nicht in einer geringeren Intensität, sondern in einer anderen Abweichung ihrer physikalischen Beschaffenheit von der der Vokale gesucht werden. Zu diesem Zweck wurden die folgenden Betrachtungen und Versuche angestellt.
+    </p>
+    <!-- "König" in "Königschen" is letter-spaced on the page; set as plain text. -->
+    <p>
+        Ein anderer charakteristischer Unterschied der beiden Lautarten, welcher die Deutlichkeit ihrer Wiedergabe beeinflussen könnte, läßt sich sehr gut in einem Königschen Flammenapparat erkennen. Diese Vorrichtung ist aber in der allgemein gebräuchlichen Form zu diesen Versuchen wenig geeignet, weil der Schallschlauch in Verbindung mit der manometrischen Kapsel sehr starke Eigentöne der Luftsäule besitzt, welche das Flammenbild verundeutlichen. Deshalb habe ich an dem Apparat eine kleine Abänderung vorgenommen, nach welcher die Versuche ausgezeichnet gelingen. Zur Vermeidung störender Eigentöne habe ich den Brenner unmittelbar an der Spitze eines kurzen Schalltrichters angebracht. Der Gasabschluß nach der weiten Trichteröffnung hin wird bewirkt durch eine sehr feine, und vor allem ganz schlaffe Kollodiumhaut. Dann wird an einer beliebigen Stelle der Trichterwandung Acetylen eingeleitet, welches an der Trichterspitze entzündet wird und mit intensiver, sehr kleiner Flamme brennt. Dicht über dieser zu untersuchenden Flamme befand sich noch eine zweite, singende Flamme von bekannter, konstanter Schwingungszahl, welche zum Vergleich diente. Es wurden darauf mit Hilfe eines schnell rotierenden Spiegels in bekannter Weise zahlreiche Versuche angestellt. Die Versuche gestatteten, da sich wegen der größeren Deutlichkeit der Flammenbilder
+        <!-- page 1001 (PDF 225) -->
+        die Schwingungszahl im Allgemeinen viel bestimmter als früher feststellen ließ, auch eine genauere Bestimmung der Schwingungszahl der Zischlaute im besonderen. Die beobachteten Flammenbilder ergaben die Tatsache, daß, während die Vokale durch das Zusammenwirken von Tönen relativ geringer Schwingungszahl entstehen, die Zischlaute erst aus einer außerordentlich viel höheren Schwingungszahl resultieren. Sieht man von ihren tiefsten Partialtönen ab, welche lediglich infolge Resonanz der Mundhöhle beigemischt sind, so <em>entstehen die eigentlichen Reibelaute durch eine Schwingungszahl, welche minimal derjenigen des Grundtones der Luftsäule einer einseitig gedeckten Pfeife von ca. 14 mm Länge entspricht, maximal aber im Bereiche der Unhörbarkeit liegt.</em>
+    </p>
+    <p>
+        Nach dieser Erkenntnis untersuchte ich eine große Anzahl moderner akustischer Apparate und fand, daß der Grundton ihrer schwingenden Teile, speziell der Membrangrundton, im Vergleich zu der außerordentlich hohen Tonlage, welche die Zischlaute bedingen, stets um mehrere Oktaven tiefer liegt als jene. Hieraus erklärt sich die Ursache der Undeutlichkeit bei der Wiedergabe der Zischlaute folgendermaßen:
+    </p>
+    <p>
+        Die Membranen werden zwar in erzwungene Schwingungen versetzt, infolge ihrer Eigentöne reagieren sie aber nicht auf alle Tonhöhen mit gleicher Intensität; sie wirken gleichzeitig als Resonatoren, so daß jeder Klang, jeder Laut bei der Wiedergabe eine Deformation seiner Schwingungskurven erfährt, dadurch daß letztere das Gepräge der Eigentöne tragen. Da nun jeder Körper am leichtesten und stärksten in seinen tiefsten Eigentönen resoniert, so ist die Deformation einer beliebigen Schwingungsform um so größer, je tiefer sein Grundton unter dem erregenden Laut liegt. Die Differenz zwischen Grundton und erregendem Laut ist aber in den modernen Apparaten nach Obigem für Zischlaute sehr groß, so daß die Schwingungskurven der Letzteren durch die relativ sehr tiefen Eigentöne starke Deformationen erfahren müssen. Dies beweist, daß die modernen Apparate zur Reproduktion speziell von Zischlauten ganz ungeeignet sind.
+    </p>
+    <p>
+        Es folgt aus diesen Betrachtungen weiter, daß die Eigentöne nicht, wie bisher meist angenommen wurde, nur schädlich auf die Wiedergabe der Zischlaute wirken; <em>sie können vielmehr
+        <!-- page 1002 (PDF 226) -->
+        auch nützlich sein, d. h. zur besseren Deutlichkeit beitragen, und dies wird dann zutreffen, wenn der Grundton im Bereiche der Konsonantenschwingungen liegt, also die Schwingungszahl der Luftsäule der einseitig gedeckten Pfeife von 14 mm Länge erreicht oder übersteigt. Die schwingenden Teile werden dann offenbar infolge der Resonanz die Zischlaute hervorheben und so eine deutlichere Wiedergabe derselben bewirken.</em>
+    </p>
+    <p>
+        Auf Grund dieser Erwägungen stellte ich mit zwei Bellschen Telephonen zahlreiche Sprechversuche an. Anfangs kamen Membranen sehr tiefen Eigentones zur Verwendung, bei jedem folgenden Versuch wurden Membranen höheren Eigentones benutzt, und dies wurde viele Oktaven hindurch fortgesetzt, bis endlich ihr Grundton die oben erwähnte Eigentonhöhe überstieg. <mdash/> Hierbei möchte ich bemerken, daß zur Anwendung so hoher Eigentöne große technische Schwierigkeiten zu überwinden waren, da die Versuche nur durch Anwendung besonderer Spannmethoden und abgeänderter Magnetkonstruktionen gelangen.<!-- Original: footnote 1), page 1002 --><fn xml:id="wiersch-1905-fn-patent">Praktische Ausführungsformen hierzu habe ich zum Patent angemeldet.</fn>
+    </p>
+    <!-- The ten results are set in small type. Three braces in the left margin group them, each with a label printed sideways: 1-5, 6-7 (page 1002), 8-10 (page 1003). They are a dl whose item titles are the brace labels; the result numbers are typed as printed. -->
+    <p>
+        Nachstehend sind die wahrgenommenen Resultate von zehn aufeinanderfolgenden Sprechversuchen verzeichnet:
+        <dl>
+            <li>
+                <title>Eigenton tiefer als gebräuchlich</title>
+                <p>
+                    1. dumpfes Tönen;
+                </p>
+                <p>
+                    2. dumpfes Tönen mit Andeutungen von Vokalen;
+                </p>
+                <p>
+                    3. schlecht unterscheidbare Vokale, keine Konsonanten, kein Verständnis;
+                </p>
+                <p>
+                    4. gut unterscheidbare Vokale, keine Konsonanten, kein Verständnis;
+                </p>
+                <p>
+                    5. Vokale laut, sehr schwache, nicht unterscheidbare Konsonanten, Anfänge des Verständnisses bekannter Zitate, Klangfarbe entstellt;
+                </p>
+            </li>
+            <li>
+                <!-- Label printed "Eigenton gebräuch-" / "licher Höhe". -->
+                <title>Eigenton gebräuchlicher Höhe</title>
+                <p>
+                    6. Vokale laut, Konsonanten sehr schwach, schlecht unterscheidbar, Verständnis alltäglicher Gespräche, Verständnis einzelner Worte ohne Zischlaute, Zischlaute allein sind nicht verständlich, Klangfarbe schlecht;
+                </p>
+                <p>
+                    7. Konsonanten stark hinter den Vokalen zurücktretend, nicht scharf unterschieden, Geschäftssprache verständlich, Mißverständnisse gut möglich, einzelne Worte mit Zischlauten nicht immer verständlich, einzelne Zischlaute sind schlecht verständlich, Klangfarbe gut;
+                </p>
+            </li>
+            <!-- page 1003 (PDF 227) -->
+            <li>
+                <title>Eigenton höher als gebräuchlich</title>
+                <p>
+                    8. Vokale etwas abgeschwächt, Konsonanten mehr hervortretend, besser unterschieden, Mißverständnisse im Gespräch nicht leicht möglich, einzelne Worte mit Zischlauten fast immer verständlich, einzelne Zischlaute ziemlich verständlich, Klangfarbe gut;
+                </p>
+                <p>
+                    9. Konsonanten noch stärker hervortretend, sehr scharf unterschieden, Mißverständnisse kaum möglich, einzelne Worte mit Zischlauten immer verständlich, auch einzelne Zischlaute, Klangfarbe sehr gut;
+                </p>
+                <p>
+                    10. Konsonanten sehr stark hervortretend, vollkommen scharf unterschieden, Mißverständnisse ausgeschlossen, alle einzelnen Laute immer tadellos deutlich, Klangfarbe sehr gut; die Deutlichkeit ist in jeder Beziehung durchaus vollkommen.
+                </p>
+            </li>
+        </dl>
+    </p>
+    <p>
+        Aus den angeführten Versuchsresultaten ist klar zu ersehen, wie mit zunehmender Höhe des Grundtones die Deformation der Schwingungsform schwindet und mit einem Hervortreten der Zischlaute auch eine immer schärfere Unterscheidung derselben erzielt wird. Um also eine möglichst vollkommene Deutlichkeit zu erreichen, verfahre man folgendermaßen: Zu allen schwingenden Teilen der akustischen und elektroakustischen Apparate wähle man Körper, deren Grundton die Schwingungszahl der Luftsäule der einseitig gedeckten Pfeife von 14 mm Länge mindestens erreicht. Man wird dann finden, daß keine schädliche Wirkung der Eigentöne mehr vorhanden ist, daß dieselben vielmehr sehr vorteilhaft wirken, indem sie dazu dienen, eine bestimmte Gruppe von Tönen, nämlich die Zischlaute, durch Resonanz hervorzuheben.
+    </p>
+    <p>
+        Um hier gleich eine vielfach ausgesprochene Ansicht zu widerlegen, welche im Gegensatz zu obigen Ausführungen steht, daß das Mikrophon gerade durch Bevorzugung der hohen Töne die Deutlichkeit und die Klangfarbe der Reproduktion schädige, möchte ich dazu Folgendes bemerken:
+    </p>
+    <!-- "welch erstere" (for "welche") is as printed. The mark after "zu tun hat" (page 1004) is faint at the line end; read as a full stop, since "Näheres" follows with a capital. -->
+    <p>
+        Die Klanganalyse der Wiedergabe jedes Mikrophons zeigt deutlich, daß alle reproduzierten Töne mehr oder weniger das Gepräge der nächst höheren Oktave tragen; <em>diese Erscheinung ist keine Wirkung der Eigentöne, sondern rein elektrischen Ursprunges.</em> Die Stromschwankungen des Apparates kommen nämlich nur bei Reibung der Kontaktstellen zustande, welch erstere beim Vor- und Rückschwingen der Membran, also bei
+        <!-- page 1004 (PDF 228) -->
+        jeder Doppelschwingung der Mikrophonmembran <em>zweimal</em> stattfindet. Während dieser Reibung ist der Kontakt loser, folglich der Strom etwas schwächer als am Ende jeder einfachen Membranschwingung, so daß bei jeder Doppelschwingung der Mikrophonmembran außer der Hauptstromschwankung noch <em>zwei</em> schwächere Doppelschwingungen der Stromstärke und der Hörermembran entstehen. Diese beiden schwachen Doppelschwingungen sind in jeder Haupt-Doppelschwingung bald mehr, bald weniger bemerkbar und erwecken den Anschein, als ob die tiefen Töne bei der Wiedergabe benachteiligt würden. In der Tat ist es aber keine Bevorzugung der aufgenommenen hohen Töne, sondern eine Verdoppelung der Schwingungszahl aller aufgenommenen Töne bei der Wiedergabe, eine Erscheinung, welche mit den Eigentönen gar nichts zu tun hat. Näheres hierüber gedenke ich in einer weiteren Abhandlung auszuführen.
+    </p>
+    <p>
+        Der Gedanke, den Grundton der schwingenden Teile in die Tonlage der Zischlaute zu verlegen, um eine vollkommen deutliche Wiedergabe derselben durch Resonanz zu erzielen, ist bis jetzt noch nicht ausgesprochen worden, und doch weist die Natur vielfach darauf hin: Das Zirpen vieler Orthoptera, welches im wesentlichen aus intermittierenden Zischlauten besteht, wird hervorgebracht durch die Schwingungen einer überaus kleinen, an der einen Flügelbasis befindlichen Membran äußerst hohen Eigentones. Ferner erzeugt eine schäumende Flüssigkeit sehr deutlich die Laute <em>sch</em>, <em>ch</em>, <em>s</em>, wenn die Bläschen so klein sind, daß bei ihrem Zerplatzen Schwingungen von der erwähnten Schnelligkeit entstehen. Dementsprechend ist auch das menschliche Ohr zur Aufnahme von Tönen sehr hoher Schwingungszahl gebaut, denn die verschiedenartigen Krümmungen des äußeren Ohres, welche wesentlich zum deutlichen Verständnis der Aussprache beitragen, sind als Träger von Luftsäulen geringer Länge Resonatoren sehr hoher Eigentöne, welche in der Tonlage der Konsonantenschwingungen liegen.
+    </p>
+    <!-- Centred, in small type. -->
+    <p>
+        (Eingegangen 2. August 1905.)
     </p>
 </chapter>
