@@ -1,9 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 13. Notiz über die verzerrten Bilder, welche durch Radiumbromid auf der photographischen Platte hervorgerufen werden -->
 <chapter xml:id="kahlbaum-1905" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 1009 (PDF 233) -->
+    <!-- The heading prints a semicolon after the title, before the byline. -->
     <title>Notiz über die verzerrten Bilder, welche durch Radiumbromid auf der photographischen Platte hervorgerufen werden</title>
+    <!-- Byline as printed: "von Georg W. A. Kahlbaum." -->
     <author>Georg W. A. Kahlbaum</author>
+
+    <!-- Centred under the byline, in small bold type; a chapter allows no subtitle, so it is a paragraph. The plate is bound at the end of the Heft (PDF 245); it is placed at the end of this chapter. -->
     <p>
-        Not yet transcribed (printed pages 1009-1011).
+        (Hierzu <xref ref="kahlbaum-1905-taf-5" text="custom">Taf. V</xref>.)
     </p>
+    <p>
+        Unter ganz ähnlichem Titel: <articletitle>Einige neue Erscheinungen, welche durch Radiumbromid auf der photographischen Platte veranlaßt werden</articletitle>, veröffentlichte Hr. Josef Petri<!-- "Josef Petri" is letter-spaced on the page, as "Petri" is throughout; set as plain text. --> in Heft 5 dieser <pubtitle>Annalen</pubtitle>, p. 951. 1905<!-- XREF: Annalen der Physik, Band 16, Heft 5, p. 951 (J. Petri), not in this book -->, das am 16. Mai ausgegeben wurde, eine Reihe sehr interessanter Beobachtungen, die er bei der Herstellung radiographischer Aufnahmen von Münzen hat beobachten können. Er hebt dabei hervor, daß seine Bilder besondere Erscheinungen zeigen: <q>welche bei Bestrahlungen von Münzen u. a. durch Radiumbromid noch nicht beobachtet worden sind.</q>
+    </p>
+    <p>
+        Statt <q>beobachtet</q> würde es besser heißen <q>veröffentlicht</q>; denn wie unten gezeigt werden wird, sind mir diese besonderen Erscheinungen bereits seit dem Sommer 1902 bekannt und auch einer Reihe von Fachgenossen privatim vorgewiesen worden. Da sie aber bisher noch nicht veröffentlicht worden sind, konnte Hr. Petri nichts davon wissen. Er war also durchaus im Rechte, wenn er sich selbst auch für den ersten Beobachter hielt, wie denn auch die Priorität der öffentlichen Bekanntgabe und das unabhängige Auffinden dieser interessanten Erscheinung ihm fraglos zusteht.
+    </p>
+    <p>
+        Ich würde auch das Wort in dieser Angelegenheit kaum ergriffen haben, wenn nicht die von Hrn. Petri angewandte Versuchanordnung denselben zu einem, wie mir scheint, unrichtigen Schlusse verführt und ich nicht selbst seit einiger Zeit, d. h. also vor der Bekanntschaft mit der zu besprechenden Arbeit, ebenfalls die Einwirkung des Magneten, jedoch auf die aktinautographischen Erscheinungen, studiert hätte.
+    </p>
+    <p>
+        Hr. Petri hat Münzen aus Silber, Nickel und Kupfer, <mdash/> die sogenannten Nickelmünzen bestehen allerdings auch
+        <!-- page 1010 (PDF 234) -->
+        aus 75 Proz. Cu und nur 25 Proz. Ni, <mdash/> auf einer photographischen Platte so angeordnet, daß sie zwar sehr nahe aneinander lagen, sich jedoch nicht direkt berührten. Vier Magnete, die umgekehrt treppenförmig, bei einer Stufenbreite von 2 mm übereinander lagen, waren, der unterste 2,5 cm, von den Münzen entfernt. Auf dem obersten Magneten dienten zwei Holzbrettchen einer Kapsel mit 10 mg Radium als Träger, so daß die Strahlenquelle 3,5 cm über der empfindlichen Schicht sich befand.
+    </p>
+    <p>
+        Die Expositionszeit dauerte 1 Stunde.
+    </p>
+    <p>
+        Der Erfolg war, daß: <q>an dem Magnetende, an Stelle, welche dem Silberstück am nächsten lag, eine dunkle Spitze sichtbar wird</q>. <mdash/> Diese Spitze möchte ich, da sie sich sonst nie wieder findet, wohl einer Zufälligkeit, vielleicht einem Plattenfehler zuschreiben. Dann aber heißt es weiter: <q>von der Nickel- zur Kupfermünze hat sich eine Brücke gebildet, und an den am nächsten befindlichen Stellen der Silber- und Kupferstücke einerseits und der Silber- und Nickelstücke andererseits zeigen sich deutlich wahrnehmbare Ausbuchtungen.</q>
+    </p>
+    <p>
+        Die Versuche werden alsdann wiederholt und variiert, so daß der Hr. Verf. auf p. 956<!-- XREF: Annalen der Physik, Band 16, p. 956 (J. Petri), not in this book --> zu folgendem Schlusse kommt:
+    </p>
+    <!-- The quotation begins an indented line; "Der kursiv gesetzte Teil" follows it without indent, in the same paragraph. -->
+    <p>
+        <q>Diese negativen Beweise wie die früheren positiven Gründe mußten zu dem Schluß führen, <em>daß nur bei gleichzeitigem Vorhandensein der magnetischen Einwirkungen und der thermoelektrischen Ströme die beobachteten Erscheinungen auftreten können.</em></q> Der kursiv gesetzte Teil ist auch in der Originalarbeit in gleicher Weise hervorgehoben.
+    </p>
+    <p>
+        Nun zeigt meine beifolgende Aufnahme (vgl. <xref ref="kahlbaum-1905-taf-5" text="custom">Taf. V</xref>) in überzeugender Weise das gleiche Phänomen. Sie wurde damals gemacht, um eine von der Société générale des produits chimiques in Paris in den Handel gebrachten Radiographie, die mir wenig gelungen schien, zu ersetzen. Nach diesem Vorbild sind auch die Gegenstände angeordnet. Bestimmt war sie für den in Genf 1902 auf der Versammlung der schweizerischen Naturforschenden Gesellschaft zu haltenden Vortrag, der jedoch wegen der Frühstücksbedürfnisse meiner Genfer Gastfreunde größtenteils ungehalten bleiben mußte. Später hat mich dann mein Gesundheitszustand verhindert, das gesammelte Material und damit auch diese Versuche bekannt zu machen.
+    </p>
+    <!-- page 1011 (PDF 235) -->
+    <p>
+        Dieselben wurden in der Weise angestellt, daß die Radiumpille, bestes Gieselsches<!-- letter-spaced name, set as plain text --> Bromid, 15 cm über der empfindlichen Schicht, auf der die Gegenstände auflagen, befestigt war. Die Expositionszeit betrug etwa 24 Stunden.
+    </p>
+    <p>
+        Der Schlüsselring und der Nagel berühren einander und bilden an dieser Berührungsstelle eine Brücke, ganz wie bei den Aufnahmen des Hrn. Petri, die Ausbuchtung, die zu dieser Brücke wird, hat bei dem Nagel eine Ausdehnung von mehr als 1 cm. An dem berührenden Schlüsselring ist dieselbe nur ganz wenig zu bemerken. Der Nagel berührt aber mit seinem Kopf, wie das am Negativ mit der Lupe deutlich wahrnehmbar, auch den größeren Schlüssel. Hier aber findet merkwürdigerweise keine Brückenbildung und keine Verzerrung statt. Beide, Nagel wie Schlüssel, haben so gut wie vollkommen Figur gehalten, nur die rechte Seite des Nagelkopfes ist vielleicht ein wenig verzogen.
+    </p>
+    <p>
+        Die Differenz der chemischen Zusammensetzung des Schlüsselringes und des Nagels einerseits dürfte wohl kaum so groß sein, um die Annahme des Auftretens thermoelektrischer Ströme, durch die geringe Wärmeabgabe des 15 cm entfernten Radiums hervorgerufen, zu rechtfertigen; und wenn solche wirklich angenommen werden sollten, dürfte andererseits die Zusammensetzung von Nagel und Schlüssel nicht als so vollkommen übereinstimmend vorausgesetzt werden, um hier eine solche wieder gänzlich auszuschließen.
+    </p>
+    <p>
+        Da außer der erdmagnetischen andere magnetische Kräfte nicht in Betracht kommen, müßte etwaige Wirkung derselben auch an beiden Stellen gleich gesetzt werden.
+    </p>
+    <p>
+        Ich glaube also, daß die Erklärung des Hrn. Petri: nur bei gleichzeitigem Vorhandensein der magnetischen und der thermoelektrischen Einwirkungen können solche Erscheinungen auftreten, <em>nicht</em> zutrifft, bin allerdings <em>auch nicht</em> in der Lage, eine anderweite Deutung dieser Erscheinung zu geben.
+    </p>
+    <!-- "Basel" is letter-spaced on the page. The full stop after "Laborat" is faint. -->
+    <p>
+        Basel, Physik.-chem. Laborat. d. Univ., 6. Juni 1905.
+    </p>
+    <p>
+        (Eingegangen 7. Juni 1905.)
+    </p>
+
+    <!-- Tafel V, bound at the end of the Heft (PDF 245, blank verso PDF 246). The plate prints at its head "Annalen der Physik, IV. Folge, Band 17." (left) and "Tafel V." (right), and under the picture "G. W. A. Kahlbaum."; it has no caption of its own. Only the photograph is cropped. -->
+    <!-- Original: Tafel V -->
+    <figure xml:id="kahlbaum-1905-taf-5">
+        <caption><pubtitle>Annalen der Physik</pubtitle>, IV. Folge, Band 17. Tafel V. <mdash/> G. W. A. Kahlbaum.</caption>
+        <image source="kahlbaum-1905-figure-1" width="60%">
+            <description>
+                <p>A radiograph on a photographic plate: the objects show dark on a light ground. At the top left is a solid dark disc; at the top right an oval pendant with a ring for hanging, a dark oval centre in a twisted frame. Across the middle lies a large key, its bit at the left and its shank dark, with a faint, blurred oval bow at the right. Below it, a nail stands nearly upright, its head touching the key's shank; at its lower left a split key ring touches the nail, and where they touch the nail's outline swells into a dark bulge. To the right of the nail lies a small key with a quatrefoil bow, slanting down to the right.</p>
+            </description>
+        </image>
+    </figure>
 </chapter>
