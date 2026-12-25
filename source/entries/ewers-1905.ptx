@@ -815,7 +815,7 @@
                         <md>
                             \begin{array}{rcrrrrrrr}
                             \amp p = \amp 721 \amp 485 \amp 381 \amp 280 \amp 167 \amp 100 \amp 49\ \text{mm}\\
-                            c\left\{\begin{array}{r} -65^{\circ}\\ -189^{\circ} \end{array}\right. \amp \begin{array}{c} = \\ = \end{array} \amp \begin{array}{r} 2{,}34\\ 2{,}13 \end{array} \amp \begin{array}{r} 3{,}0\\ 2{,}8 \end{array} \amp \begin{array}{r} -\\ 3{,}09 \end{array} \amp \begin{array}{r} 3{,}47\\ 3{,}5 \end{array} \amp \begin{array}{r} 4{,}9\\ 5{,}19 \end{array} \amp \begin{array}{r} -\\ 7{,}9 \end{array} \amp \begin{array}{l} 12{,}1 \cdot 10^{-7}\\ 12{,}9\ \text{„} \end{array}
+                            c\left\{\begin{array}{r} -65^{\circ}\\ -189^{\circ} \end{array}\right. \amp \begin{array}{c} = \\ = \end{array} \amp \begin{array}{r} 2{,}34\\ 2{,}13 \end{array} \amp \begin{array}{r} 3{,}0\\ 2{,}8 \end{array} \amp \begin{array}{r} \text{—}\\ 3{,}09 \end{array} \amp \begin{array}{r} 3{,}47\\ 3{,}5 \end{array} \amp \begin{array}{r} 4{,}9\\ 5{,}19 \end{array} \amp \begin{array}{r} \text{—}\\ 7{,}9 \end{array} \amp \begin{array}{l} 12{,}1 \cdot 10^{-7}\\ 12{,}9\ \text{„}\ , \end{array}
                             \end{array}
                         </md>
                         die Geraden selbst haben aber eine Verschiebung um etwa 400 Volt nach der Seite höherer Spannungen erlitten (vgl. <xref ref="ewers-1905-fig-9" text="custom">Fig. 9</xref>), gerade um so viel, wie der Wert des Minimumpotentiales niedriger liegt als die übrigen normalen Werte. Für die kleinen disponiblen Spannungen bis etwa 400 Volt nimmt die Stromstärke mit der Spannung verhältnismäßig viel langsamer zu.
@@ -1483,8 +1483,8 @@
                     </table>
                     <p>
                         <!-- page 846 (PDF 70) -->
-                        <!-- As printed: "(vgl. Fig. 18." with no closing parenthesis, and "Formell (II)" (PDF 70). -->
-                        Bei der negativen Entladung gilt für <m>+18^{\circ}</m> durchweg die Formel <xref ref="ewers-1905-eq-III" text="custom">(III)</xref> (vgl. <xref ref="ewers-1905-fig-18" text="custom">Fig. 18</xref>. Bei <m>-65^{\circ}</m> und <m>-189^{\circ}</m> tritt bei den tiefsten Drucken an ihre Stelle wieder die Formell <xref ref="ewers-1905-eq-II" text="custom">(II)</xref>.
+                        <!-- As printed: "Formell (II)" (PDF 70). -->
+                        Bei der negativen Entladung gilt für <m>+18^{\circ}</m> durchweg die Formel <xref ref="ewers-1905-eq-III" text="custom">(III)</xref> (vgl. <xref ref="ewers-1905-fig-18" text="custom">Fig. 18</xref>). Bei <m>-65^{\circ}</m> und <m>-189^{\circ}</m> tritt bei den tiefsten Drucken an ihre Stelle wieder die Formell <xref ref="ewers-1905-eq-II" text="custom">(II)</xref>.
                     </p>
                     <!-- Original: Fig. 18, page 846 -->
                     <figure xml:id="ewers-1905-fig-18">
