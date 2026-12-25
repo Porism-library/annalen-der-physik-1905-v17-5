@@ -1,0 +1,10 @@
+entry: kahlbaum-1905
+decisions:
+  - pdf_page: 235
+    where: "last paragraph, \"bin allerdings auch nicht in der Lage\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page clearly prints \"bin\" (first person of sein, continuing \"Ich glaube also, ... bin allerdings auch nicht in der Lage\"); not OCR damage for \"hin\"."
+summary: "The one finding (the automatic check's \"bin\" vs \"hin\" on p. 1011) is rejected: the page prints \"bin\" and the sentence needs it. The Claude reviewer found nothing, and the transcription is unchanged."
