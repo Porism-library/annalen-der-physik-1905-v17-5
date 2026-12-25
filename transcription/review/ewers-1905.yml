@@ -1,0 +1,25 @@
+entry: ewers-1905
+decisions:
+  - pdf_page: 48
+    where: "Helium, a) Positive Entladung, c table for −65° and −189° after \"wie die folgende Zusammenstellung zeigt:\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["-", "\\text{—}"]
+    note: "The empty entries under 381 and 100 mm at −65° are long dashes (no value) on the page, not minus signs; now \\text{—}. The trailing comma after \"12,9 „\", printed on the page, is also restored."
+  - pdf_page: 70
+    where: "Wasserstoff, Reihe III, b) Negative Entladung, first paragraph (printed p. 846)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "The page clearly prints \"(vgl. Fig. 18).\"; the closing parenthesis is restored and the wrong \"as printed\" comment trimmed to cover only \"Formell\"."
+  - pdf_page: 82
+    where: "Zusammenfassung, display (IIIa'), last differential"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Zoomed tight: above the last V there is a faint short mark where the bar should be. It looks like a worn bar, not a missing one, and the sense needs V̄ (as in the rest of the line and in (IIa')). The existing comment already records what the page shows."
+summary: "Two small errors fixed: a dropped closing parenthesis on PDF 70, and on PDF 48 'no value' dashes that had been set as minus signs, plus a dropped trailing comma. The bar on the last dV̄ of (IIIa') stays: the print shows a worn bar, which the existing comment already records."
