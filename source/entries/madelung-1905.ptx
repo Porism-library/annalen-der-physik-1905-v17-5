@@ -2,8 +2,713 @@
 <!-- Original: 2. Über Magnetisierung durch schnellverlaufende Ströme und die Wirkungsweise des Rutherford-Marconischen Magnetdetektors -->
 <chapter xml:id="madelung-1905" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über Magnetisierung durch schnellverlaufende Ströme und die Wirkungsweise des Rutherford-Marconischen Magnetdetektors</title>
+    <!-- Byline as printed: "von E. Madelung." The title carries footnote 1) ("Auszug aus der Göttinger Dissertation."); PreTeXt allows no footnote in a title, so it hangs on the first word of § 1. -->
     <author>E. Madelung</author>
-    <p>
-        Not yet transcribed (printed pages 861-890).
-    </p>
+
+    <!-- page 861 (PDF 85) -->
+    <!-- Original: 1. -->
+    <section xml:id="madelung-1905-sec-1">
+        <title/>
+        <p>
+            Der<!-- Original: footnote 1, page 861, printed on the title --><fn xml:id="madelung-1905-fn-861-1">Auszug aus der Göttinger Dissertation.</fn> von Marconi in die drahtlose Telegraphie eingeführte Magnetdetektor beruht auf folgenden Beobachtungen Rutherfords<!-- Original: footnote 2, page 861 --><fn xml:id="madelung-1905-fn-861-2">E. Rutherford, <pubtitle>Phil. Trans.</pubtitle> 89. p. 1. 1897.</fn>: Leitet man durch einen magnetisierten Stahldraht oder in einigen Drahtwindungen um ihn eine elektrische Schwingung, so ändert diese in der Regel seinen Magnetismus. Eine zweite Schwingung vermehrt den Effekt der ersten. Unter dem Einfluß weiterer Schwingungen erreicht er einen Endwert, der bestimmt ist durch Stärke, Form und Richtung der Schwingung, sowie durch den ursprünglichen magnetischen Zustand des Drahtes.
+        </p>
+        <p>
+            Marconi<!-- Original: footnote 3, page 861 --><fn xml:id="madelung-1905-fn-861-3">G. Marconi, <pubtitle>Proc. Roy. Soc. London</pubtitle>. 70. p. 341. 1902.</fn> verwertet diese Erscheinung in seinem Magnetdetektor, indem er Rutherfords magnetometrische Beobachtungsweise ersetzt durch telephonischen Nachweis des bei der Änderung der Magnetisierung in einer geeigneten Spule induzierten Stromes.
+        </p>
+        <p>
+            Nach dem Gesagten ist der Detektor in dieser Form nur imstande eine beschränkte Anzahl elektrischer Wellenzüge nacheinander nachzuweisen. Er bleibt aber dauernd dazu fähig, wenn durch einen Magnetisierungsstrom nach jeder Welle der ursprüngliche magnetische Zustand wieder hergestellt wird, wie es Flemming<!-- Original: footnote 4, page 861 --><fn xml:id="madelung-1905-fn-861-4">J. A. Flemming, <pubtitle>Proc. Roy. Soc.</pubtitle> 71. p. 347.</fn> durch einen geeigneten Kommutator erreicht. Es genügt aber auch, wenn man mit Marconi durch ein stetig variierendes Feld den Detektorstahldraht einer fortwährend veränderlichen Magnetisierung unterwirft.
+        </p>
+        <p>
+            Mit dieser Anordnung fand Marconi rein empirisch, daß er die besten Wirkungen dann erhielt, wenn er ein Bündel möglichst feinen Stahldrahtes verwendete. Es wechselte dann die Empfindlichkeit des Detektors im Verlauf eines Magneti<!-- page 862 (PDF 86) -->sierungszykels; sie war am größten, solange das magnetisierende äußere Feld im Zunehmen begriffen war.
+        </p>
+        <p xml:id="madelung-1905-p-rutherford">
+            Versucht man sich von der Wirkungsweise des Magnetdetektors auf Grund der gewöhnlichen Magnetisierungskurven Rechenschaft zu geben, so gerät man auf unüberwindliche Schwierigkeiten. Das geht schon aus Rutherfords<!-- Original: footnote 1, page 862 --><fn xml:id="madelung-1905-fn-862-1">E. Rutherford, l. c.</fn> Arbeit über diesen Gegenstand hervor. Dieser bemühte sich, seine Versuche in dieser Weise zu deuten und gründete auf seine aus derartigen Überlegungen gezogenen Schlüsse eine Methode, die Dämpfung elektrischer Schwingungen zu bestimmen. Die mit dieser Methode erhaltenen Resultate<!-- Original: footnote 2, page 862 --><fn xml:id="madelung-1905-fn-862-2">H. Brooks, <pubtitle>Phil. Mag.</pubtitle> (6) 2. p. 92. 1901.</fn> weichen aber stark von den nach der Bjerknesschen Methode erhaltenen ab<!-- Original: footnote 3, page 862 --><fn xml:id="madelung-1905-fn-862-3">V. Bjerknes, <pubtitle>Wied. Ann.</pubtitle> 55. p. 121. 1895.</fn><!-- Original: footnote 4, page 862 --><fn xml:id="madelung-1905-fn-862-4">G. Rempp, Preisaufgabe der Straßburger math.-naturw. Fakultät.</fn>, so daß sich begründete Zweifel an den ihr zugrunde liegenden Überlegungen erheben. Ferner bleibt bei dieser Art der Betrachtung unverständlich, warum eine zweite Welle noch den Effekt der ersten verstärken kann.
+        </p>
+        <p>
+            Man wird somit zu der Annahme gedrängt, daß die gewöhnlich geltenden Gesetze der Magnetisierung bez. Entmagnetisierung (<em>statische</em> Magnetisierungskurven) eine wesentliche Modifikation erfahren müssen, sobald die Geschwindigkeit des Magnetisierungsvorganges sich den Werten nähert, mit denen wir bei Hochfrequenzströmen zu rechnen haben (<em>dynamische</em> Magnetisierungskurven).
+        </p>
+        <p>
+            Die folgende Untersuchung ist darauf gerichtet, von diesem Gesichtspunkte aus das Rutherfordsche Phänomen neu zu bearbeiten, durch das gewonnene Beobachtungsmaterial Aufschluß über die dynamischen Magnetisierungskurven von Stahldrähten zu erhalten, und für die Wirkungsweise des Marconischen Magnetdetektors eine einwandfreie Erklärung zu geben.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="madelung-1905-sec-2">
+        <title/>
+        <p>
+            Untersuchungen über die Magnetisierung in schnell veränderlichen Feldern liegen bereits in großer Zahl vor. Sie sind nach sehr verschiedenartigen Untersuchungsmethoden unternommen worden. Meist wurde ungedämpfter Wechselstrom zur Erzeugung des Feldes verwendet. Die Frage spitzt sich dann darauf zu, ob die Hysteresisfläche, d. h. die von den <!-- page 863 (PDF 87) -->Magnetisierungskurven einer Periode umschlossene Fläche, bei Erhöhung der Frequenz zu- oder abnimmt. Diese Fläche mißt bekanntlich die pro Kubikzentimeter und Magnetisierungszykel verbrauchte Arbeit, die entweder direkt durch Wattmetermessung im Magnetisierungsstromkreis ermittelt<!-- Original: footnote 1, page 863 --><fn xml:id="madelung-1905-fn-863-1">C. F. Steinmetz, <pubtitle>Trans. of the amer. Inst. of electr. eng.</pubtitle> 3. p. 8. 1892; A. Gray, <pubtitle>Proc. Roy. Soc. London</pubtitle> 56. p. 49. 1894.</fn> oder durch ihr Äquivalent, die im Material auftretende Erwärmung, kalorimetrisch<!-- Original: footnote 2, page 863 --><fn xml:id="madelung-1905-fn-863-2">E. Warburg u. L. Hönig, <pubtitle>Wied. Ann.</pubtitle> 20. p. 814. 1883; A. Tanakadate, <pubtitle>Phil. Mag.</pubtitle> (5) 28. p. 207. 1889; F. A. Weihe, <pubtitle>Wied. Ann.</pubtitle> 61. p. 578. 1897; J. Borgmann, <pubtitle>Journ. de phys.</pubtitle> (2) 2. p. 574. 1883; Evershed u. Vignoles, <pubtitle>The Elektr.</pubtitle> 29. p. 582. 1892.</fn> bez. bolometrisch<!-- Original: footnote 3, page 863 --><fn xml:id="madelung-1905-fn-863-3">Ch. Eug. Guy u. B. Herzfeld, <pubtitle>Compt. rend.</pubtitle> 136. p. 957. 1903; B. Herzfeld, Diss. Darmstadt 1903; Ch. Eug. Guy u. Schidlof, <pubtitle>Arch. des Sciences phys.</pubtitle> p. 576. 1904.</fn> bestimmt wurde.
+        </p>
+        <p>
+            Andere Forscher ermittelten diese Arbeit aus der Dämpfung elektrischer Schwingungen in einer Spule mit magnetisierbarem Material<!-- Original: footnote 4, page 863 --><fn xml:id="madelung-1905-fn-863-4">J. Klemenčič, <pubtitle>Sitzungsber. d. k. Akad. d. Wissensch. zu Wien</pubtitle> 107. p. 330. 1898; <pubtitle>Wied. Ann.</pubtitle> 58. p. 267. 1896.</fn>, noch andere durch Messung des Selbstinduktionskoeffizienten solcher Spulen.<!-- Original: footnote 5, page 863 --><fn xml:id="madelung-1905-fn-863-5">M. Wien, <pubtitle>Wied. Ann.</pubtitle> 66. p. 859. 1898.</fn>
+        </p>
+        <p>
+            Mehr Aufschluß als diese <q>Integralmethoden</q> verspricht die direkte Aufnahme von dynamischen Magnetisierungskurven, wie sie entweder mit der Joubertschen Scheibe<!-- Original: footnote 6, page 863 --><fn xml:id="madelung-1905-fn-863-6">J. u. B. Hopkinson, <pubtitle>Elektrotechn. Zeitschr.</pubtitle> 13. p. 642. 1892; J. Hopkinson, Wilsou<!-- As printed ("Wilsou", zoomed at 600 dpi); the text above prints "Wilson". --> u. F. Lydall, <pubtitle>Proc. Roy. Soc.</pubtitle> 53. p. 352. 1893; F. Niethammer, <pubtitle>Wied. Ann.</pubtitle> 66. p. 29. 1898; W. Kaufmann, <pubtitle>Verhandl. d. Deutsch. Phys. Gesellsch.</pubtitle> 1. p. 42. 1899.</fn> oder mit der Braunschen Röhre<!-- Original: footnote 7, page 863 --><fn xml:id="madelung-1905-fn-863-7">O. M. Corbino, <pubtitle>Atti. Assoc. electr. ital.</pubtitle> 1903; W. M. Varley, Dissert. Straßburg 1903.</fn> zu erhalten sind. Der letztgenannte Weg ist bisher erst andeutungsweise beschritten worden. Ich habe ihn bei meiner Untersuchung in wesentlich vollkommenerer Form verwendet.
+        </p>
+        <p>
+            Wie sehr trotz der großen Zahl vorhandener Untersuchungen die bisherigen Resultate untereinander abweichen, mag folgende Zusammenstellung zeigen. Für eine <alert>Vergrößerung</alert><!-- Bold on the page, as are "Konstanz" and "Verkleinerung" below; the "Für" before it is heavily inked too. --> der Hysteresisfläche sprechen die Arbeiten von Wilson und Lydall, Niethammer, Steinmetz, Corbino. Eine <alert>Konstanz</alert> dieser Fläche folgern Borgmann, Evershed und Vignoles, J. und B. Hop<!-- page 864 (PDF 88) -->kinson, Maurain, Gray, Guye und Herzfeld aus ihren Arbeiten. Hingegen finden Warburg und König, Tanakadate und Weihe eine <alert>Verkleinerung</alert>.
+        </p>
+        <p>
+            Auf die Besprechung von Einzelergebnissen dieser Arbeiten komme ich später im Anschluß an meine eigenen Resultate zurück.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="madelung-1905-sec-3">
+        <title/>
+        <p>
+            Im Verlaufe der statischen Magnetisierungskurven lassen sich einige Gesetzmäßigkeiten erkennen, die ich vorausschicke, um die später zu erörternden Eigenschaften der dynamischen Magnetisierungskurven ihnen gegenüberstellen zu können; um so mehr, da ich diese Gesetzmäßigkeiten nirgends in dieser Weise ausgesprochen gefunden habe.
+        </p>
+        <p>
+            Die zu ihrer Ableitung nötigen Untersuchungen wurden an hart gezogenem Stahldraht (Klaviersaitendraht) mit Hilfe des Köpselschen Untersuchungsapparates<!-- Original: footnote 1, page 864 --><fn xml:id="madelung-1905-fn-864-1">H. Kath, <pubtitle>Elektrotechn. Zeitschr.</pubtitle> p. 411. 1898; Köpsel u. H. Kath, <pubtitle>Zeitschr. f. Instrumentenk.</pubtitle> p. 391. 1894; p. 33. 1898.</fn> ausgeführt.
+        </p>
+        <p>
+            Setzt man ein magnetisches Material einer zwischen <m>+\infty</m> und <m>-\infty</m> allmählich variierenden Feldstärke <m>\mathfrak{H}</m> aus, so durchläuft seine Magnetisierung <m>\mathfrak{J}</m>, bez. seine Induktion <m>\mathfrak{B}</m> Werte, deren graphische Darstellung in bekannter Weise die sogenannte Hysteresisschleife ergibt (<xref ref="madelung-1905-fig-1" text="custom">Fig. 1</xref>).
+        </p>
+        <p>
+            Den von dieser Schleife begrenzten Flächenraum nennen wir die maximale Hysteresisfläche.
+        </p>
+        <p>
+            Durch beliebiges Variieren der Feldstärke ist es, wie Ewing<!-- Original: footnote 2, page 864 --><fn xml:id="madelung-1905-fn-864-2">J. A. Ewing, <pubtitle>Magnet. Induktion</pubtitle>, Berlin 1892.</fn> gezeigt hat, möglich, die zu jedem Punkt im Innern der maximalen Hysteresisfläche gehörige Magnetisierung wirklich herzustellen und zwar auf unendlich vielen verschiedenen Wegen. Niemals aber ist eine Magnetisierung möglich, die zu einem außerhalb gelegenen Punkte gehört.
+        </p>
+        <p>
+            Es ist klar, daß allgemein Magnetisierungs- und Feldvektor sich in gleichem Sinne gleichzeitig ändern. Wir wollen zur Vereinfachung der Bezeichnung einen <q>Umkehrpunkt</q> einen solchen nennen, in dem wir den Sinn der Änderung von Feld- und Magnetisierungsvektor umkehren.
+        </p>
+        <p>
+            Um den Verlauf der Magnetisierung im allgemeinsten Falle einer beliebigen Variation der Feldstärke zu übersehen, betrachten wir zunächst einen speziellen Fall (<xref ref="madelung-1905-fig-1" text="custom">Fig. 1</xref>).
+        </p>
+        <!-- The curve named after a reversal point carries a short bar over its letter (Ā, B̄, C̄, D̄), set as \bar. In the italic E and F of this type the bar cannot be told from the letter's own top stroke (compare the plain E of "E = Spannung", PDF 112); there it is set as the sense requires: a bar where a curve is meant, none for a point. -->
+        <p>
+            Nehmen wir an, wir seien von <m>\mathfrak{H} = \infty</m> über <m>\mathfrak{H} = 0</m> bis <!-- page 865 (PDF 89) -->zum Punkte <m>A (\mathfrak{H} = \mathfrak{H}_A)</m> gelangt. Hier lassen wir <m>\mathfrak{H}</m> wieder abnehmen und kehren so den Bewegungssinn des Magnetisierungspunktes um (<m>A =</m> Umkehrpunkt). Wir gelangen dann auf einer Kurve <m>\bar{A}</m> zum Punkte <m>B</m>. Kehren wir jetzt wieder um, so gelangen wir jetzt auf der Kurve <m>\bar{B}</m> zu <m>A</m> zurück. Der Charakter der beiden Kurven eines solchen Zyklus <m>A</m><mdash/><m>B</m><mdash/><m>A</m> ist dann so, daß beide Kurven zunächst mit geringer Neigung gegen die <m>x</m>-Achse beginnen, dann stärker anwachsen. Beide Kurven können sich außer in <m>A</m> und <m>B</m> niemals schneiden.
+        </p>
+        <figure xml:id="madelung-1905-fig-1">
+            <caption/>
+            <image source="madelung-1905-figure-1" width="52%">
+                <description><p>A tall hysteresis diagram. A horizontal axis, marked with an arrow and Fraktur H, crosses a vertical axis, marked with an arrow and Fraktur B, at a small circle at the origin. The maximal hysteresis loop runs as two steep S-shaped branches, the left one ending at the bottom left in an arrow pointing down and the right one ending at the top right in an arrow pointing up; arrows at the other ends show the sense of travel. Inside the loop, above the horizontal axis, a point A on the left branch and a point B near the upper right are joined by two arcs, the lower labelled A with a bar and the upper labelled B with a bar; a point C on the upper arc starts a third arc, labelled C with a bar, which runs back to B. A dashed arc with an arrowhead runs from B down towards C. Beside B stand the label D with a bar and, on the right branch, the point D. Below the horizontal axis a second small cycle joins the points E and F on the left to G on the right branch.</p></description>
+            </image>
+        </figure>
+        <p>
+            Durch die Lage von <m>A</m> ist der Verlauf von <m>A</m><mdash/><m>B</m> (einfacher geschrieben <m>\bar{A}</m>) vollständig definiert. Dies gilt für alle Kurven, die mit einem Umkehrpunkt beginnen. <m>B</m> ist nun z. B. ein Umkehrpunkt, wenn wir von <m>A</m> aus nach <m>B</m> gekommen sind und jetzt <m>\mathfrak{H}</m> wieder kleiner werden lassen. In diesem Falle ist die Kurve <m>B</m><mdash/><m>C = \bar{B}</m> durch die Lage <m>B</m> vollständig und eindeutig<!-- The u is worn and looks like an n on the scan. --> bestimmt.
+        </p>
+        <p>
+            Wären wir aber mit abnehmendem <m>\mathfrak{H}</m> z. B. von <m>D</m> aus nach <m>B</m> gekommen, so verliefe die Magnetisierung etwa, wie in der Figur gestrichelt angedeutet ist, auf der durch <m>D</m> als Umkehrpunkt definierten Kurve <m>\bar{D}</m>.
+        </p>
+        <!-- page 866 (PDF 90) -->
+        <p>
+            Wir sahen an dem Beispiele des Zyklus <m>A</m><mdash/><m>B</m><mdash/><m>A</m>, daß wenn wir in einem Punkte der Kurve <m>\bar{A}</m> umkehren, wir zu dem Punkt <m>A</m> zurückgelangen, durch den die Kurve definiert ist. Die Kurve <m>B</m><mdash/><m>C</m> ist aber nach dem Gesagten durch <m>B</m> definiert. Wenn wir also in einem Punkte <m>C</m> der Kurve <m>\bar{B}</m> umkehren, so gelangen wir nach <m>B</m> zurück. Wir drücken diese Gesetzmäßigkeit in folgenden Sätzen aus:
+        </p>
+        <!-- Original: I. (an italic statement with no heading but its numeral) -->
+        <theorem xml:id="madelung-1905-thm-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    Jede Kurve <m>\bar{A}</m>, die im Innern der Hysteresisfläche verläuft, ist durch den Umkehrpunkt <m>A</m> eindeutig definiert, aus dem sie hervorgeht.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: II. -->
+        <theorem xml:id="madelung-1905-thm-II">
+            <title>II</title>
+            <statement>
+                <p>
+                    Macht man irgend einen Punkt dieser Kurve selbst zu einem neuen Umkehrpunkt <m>B</m>, so führt die durch <m>B</m> definierte Kurve <m>\bar{B}</m> wieder zu dem Anfangspunkt <m>A</m> der Kurve <m>\bar{A}</m> zurück.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Setzen wir die Kurve <m>\bar{A}</m> über <m>B</m> hinaus fort, so trifft sie schließlich die maximale Hysteresisschleife im Punkte <m>\mathfrak{H} = +\infty</m>. Dieser Punkt ist also derjenige Umkehrpunkt, durch den die maximale Hysteresisschleife selbst definiert ist.
+        </p>
+        <!-- Original: III. -->
+        <theorem xml:id="madelung-1905-thm-III">
+            <title>III</title>
+            <statement>
+                <p>
+                    Wenn die in <m>C</m> auf <m>\bar{B}</m> entspringende Magnetisierungskurve <m>\bar{C}</m> über <m>B</m> hinaus fortgesetzt wird, so läuft sie als Fortsetzung der Kurve <m>\bar{A}</m> weiter, auf der wir ursprünglich nach <m>B</m> gelangt waren, also so, als ob der Zyklus <m>B</m><mdash/><m>C</m><mdash/><m>B</m> gar nicht vorhanden gewesen wäre.
+                </p>
+            </statement>
+        </theorem>
+        <figure xml:id="madelung-1905-fig-2">
+            <caption/>
+            <image source="madelung-1905-figure-2" width="35%">
+                <description><p>A family of curves drawn on a vertical axis, marked with an arrow and Fraktur B, and a horizontal axis, marked with an arrow and Fraktur H, which meet at a small circle at the left edge. Seven curves start from points at different heights on the vertical axis, three above the horizontal axis and the rest below it. Each begins nearly flat and then bends upwards ever more steeply to the right; the curves are much alike in shape and are shifted against one another.</p></description>
+            </image>
+        </figure>
+        <p>
+            Um nach diesen Sätzen für einen vorgeschriebenen Verlauf der Feldstärke <m>\mathfrak{H}</m> zeichnerisch die statische Magnetisierungskurve angeben zu können, müßten wir eigentlich die zu sämtlichen Punkten der maximalen Hysteresisfläche gehörigen Kurven <!-- page 867 (PDF 91) -->kennen. Es hat sich nun gezeigt, daß diejenigen Kurven, die aus Punkten gleicher Ordinate hervorgehen, z. B. <m>\bar{E}</m> und <m>\bar{F}</m>, sich durch eine Parallelverschiebung mit genügender Genauigkeit ineinander überführen lassen. Wenn also der Verlauf der Kurve <m>\bar{E}</m> bekannt ist, so ist der einer jeden anderen <m>\bar{F}</m> bekannt, wenn <m>F</m> und <m>E</m> die gleiche Ordinate besitzen. In <xref ref="madelung-1905-fig-2" text="custom">Fig. 2</xref> sind nun für eine Reihe von Ordinaten die zugehörigen Kurven gezeichnet. Aus den so gegebenen Elementen läßt sich dann jedes beliebige System von Magnetisierungskurven zusammensetzen.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="madelung-1905-sec-4">
+        <title/>
+        <p>
+            Wie in <xref ref="madelung-1905-sec-2" text="custom">2.</xref> erwähnt wurde, ist die Braunsche Röhre schon früher zur Untersuchung schnell verlaufender Magnetisierungen benutzt worden.
+        </p>
+        <p>
+            Varley<!-- Original: footnote 1, page 867 --><fn xml:id="madelung-1905-fn-867-1">W. M. Varley, l. c.</fn> verwandte die Braunsche Röhre gleichsam als Maximalmagnetometer. Er magnetisierte ein Drahtbündel durch eine elektrische Schwingung und beobachtete den maximalen Ausschlag des Fluoreszenzfleckes der Braunschen Röhre, neben der er das Drahtbündel in geeigneter Weise befestigt hatte. Dieser Ausschlag ist dem maximalen Betrag der Magnetisierung <m>\mathfrak{J}</m> proportional. Seine Messungen verfolgen die Abhängigkeit dieses Maximalwertes von <m>\mathfrak{J}</m> von der magnetisierenden Feldstärke <m>\mathfrak{H}</m> und der Schwingungszahl. Über den zeitlichen Verlauf der Magnetisierung gibt seine Methode keinen Aufschluß.
+        </p>
+        <p>
+            Ich selbst habe eine Abänderung einer von Angström angegebenen Anordnung zur Aufnahme von Magnetisierungskurven benutzt.
+        </p>
+        <p>
+            Vier von dem Magnetisierungsstrom hintereinander durchflossene Stromspulen <m>a\,b\,c\,d</m> werden bei der Ångströmschen Anordnung kreuzförmig um die Braunsche Röhre gruppiert. <m>a</m> und <m>b</m> beeinflussen das Kathodenstrahlbündel entgegensinnig und bringen bei keinem Strome eine Ablenkung hervor, <m>c</m> und <m>a</m><!-- As printed: "c und a" (zoomed at 600 dpi), where the pair c, d seems meant. --> wirken gleichsinnig und lenken den Strahl dem Magnetisierungsstrom, also der Feldstärke <m>\mathfrak{H}</m> proportional senkrecht zu ihrer Achse ab. Bringt man Eisen in eine der Spulen <m>a\,b</m>, so wird die jeweils vom Magnetisierungsstrome erzeugte Magnetisierung den Kathodenstrahl in Richtung <m>c\,d</m> ab<!-- page 868 (PDF 92) -->lenken. Die gesamte Ablenkung erfolgt in der Abszissenrichtung der Feldstärke <m>\mathfrak{H}</m> in der Ordinatenrichtung, der zugehörigen Magnetisierung <m>\mathfrak{J}</m> proportional. Bei einer zyklischen Variation des Magnetisierungsstromes beschreibt der Lichtfleck die Magnetisierungskurve <m>\mathfrak{J} = f(\mathfrak{H})</m>.
+        </p>
+        <p>
+            Wie ich nach Abschluß meiner Versuche bemerkte, hat Corbino<!-- Original: footnote 1, page 868 --><fn xml:id="madelung-1905-fn-868-1">O. M. Corbino, l. c.</fn> bereits die Ångströmsche Methode zur Beobachtung schnell verlaufender Magnetisierungen benutzt. Seine Anordnung ist aber recht unvollkommen. Die Bedeutung seiner Versuche möchte kaum über die eines Demonstrationsversuches hinausgehen.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="madelung-1905-sec-5">
+        <title/>
+        <p>
+            Meine Versuche wurden nach vielfachen Vorversuchen mit folgender Anordnung durchgeführt:
+        </p>
+        <p>
+            Ein konisches Gefäß <m>A</m> (<xref ref="madelung-1905-fig-3" text="custom">Fig. 3</xref>) aus starkem Messingblech bildete den weiteren Teil der Braunschen Röhre. Auf einem Boden lag der mit <m>\mathrm{CaWoO_4}</m> bestrichene Fluoreszenzschirm <m>S</m>, der durch Bleistiftstriche in quadratische Felder von 5 mm Seitenlänge geteilt war (<xref ref="madelung-1905-fig-4" text="custom">Fig. 4</xref>). Um einen Einblick in das Innere des Gefäßes zu haben, war ein Teil der Wand durch eine Glasplatte <m>G</m> ersetzt, die mit einer etwa 2 cm breiten Fläche mit Siegellack aufgekittet wurde. Dem Fluoreszenzschirme gegenüber mündete der Glasapparat <m>B</m>, der die Kathode <m>K</m>, eine seitliche Anode <m>E</m>, sowie zwei <!-- page 869 (PDF 93) -->abgeleitete Aluminiumdiaphragmen <m>D_1</m> und <m>D_2</m> mit 2 bez. 0,5 mm Öffnung enthielt. Bei <m>C</m> war die Röhre mit Hilfe einer Quecksilberdichtung zusammengesetzt, um von dort aus andere Diaphragmen einsetzen zu können. Die Röhre blieb während der Untersuchung mit der Luftpumpe verbunden.
+        </p>
+        <figure xml:id="madelung-1905-fig-3">
+            <caption/>
+            <image source="madelung-1905-figure-3" width="36%">
+                <description><p>A vertical section of the cathode-ray tube. At the top a narrow glass tube, labelled A, with an electrode at its upper end, widens into a bulb labelled B; a side arm on the left, labelled E, holds the side anode. Below the bulb a joint labelled C, the diaphragm D with subscript 1 and, lower down, the diaphragm D with subscript 2 lie along the narrow neck; a dashed line with an arrow leads off to the left from the level of the first diaphragm. The neck has a narrowing labelled R and then opens into a wide cone, labelled A, standing on its base. A glass window labelled G is set in the side wall of the cone, and the screen labelled S lies on its floor.</p></description>
+            </image>
+        </figure>
+        <figure xml:id="madelung-1905-fig-4">
+            <caption/>
+            <image source="madelung-1905-figure-4" width="28%">
+                <description><p>The fluorescent screen seen from above: a circle ruled into small squares, labelled S, with a curve drawn across it, set in a frame whose side, labelled G, stands at the right.</p></description>
+            </image>
+        </figure>
+        <p>
+            Die Vorteile dieser Röhre waren: ein kleiner sehr scharfer Fluoreszenzfleck ohne diffuses Nebenlicht, unverzerrte Beobachtung durch die plane Glasplatte, wegen der Verengung bei <m>R</m> relativ große Empfindlichkeit, Regulierbarkeit der Härte, Vertauschbarkeit der Diaphragmen.
+        </p>
+        <p>
+            Die Spannung zwischen den Elektroden betrug durchschnittlich 15000 Volt. Da sie nicht ganz konstant blieb, sondern von der Stromstärke, sowie von dem etwas schwankenden inneren Gasdruck der Röhre abhing, wurde die Eichung der Röhre für mehrere Spannungen ausgeführt und die Beobachtungen nachträglich nach der jedesmal mit dem Braunschen Elektrometer gemessenen Elektrodenspannung reduziert.
+        </p>
+        <p>
+            Die Magnetisierungsspulen waren auf zwei halbkreisförmig gebogene Glasröhren gewickelt (<xref ref="madelung-1905-fig-5" text="custom">Fig. 5</xref>). Sie enthielten das Untersuchungsmaterial in Form eines geschlitzten Ringes, der in dem Schlitz die Röhre an der engsten Stelle bei <m>R</m> umfaßte. Der Durchmesser dieses Ringes war 11 cm. Die Bewickelung bestand aus vier Lagen von 0,8 mm starkem Kupferdraht. Zwei kurze Spulen <m>L</m> mit vielen Windungen standen so gegen die Spulen <m>M_1</m> und <m>M_2</m> orientiert, wie <xref ref="madelung-1905-fig-5" text="custom">Fig. 5</xref> zeigt. Der Magnetisierungsstrom durchfloß sämtliche Spulen hintereinander. Die resultierende Ablenkung zeigt <xref ref="madelung-1905-fig-6" text="custom">Fig. 6</xref>. Die Spulen <m>L_1</m> und <m>L_2</m> würden allein den Kathodenstrahl in der Richtung 1 verschieben, die Spulen <m>M_1</m> und <m>M_2</m> aber in der Richtung 2. Die <!-- page 870 (PDF 94) -->Resultierende beider Linien ergibt dann bei geeigneter Orientierung und Wahl der Dimensionen für jede Stromstärke die Richtung 3, die senkrecht zu 2 steht. Die magnetischen Drähte lenken ihrerseits in Richtung 2 ab, so daß also auf diese Weise die Magnetisierung <m>\mathfrak{J}</m> durch die Ablenkung in Richtung von 2, die Feldstärke <m>\mathfrak{H}</m> durch die Ablenkung in Richtung 3 dargestellt wird. Die Bewegung des Fluoreszenzfleckes liefert daher direkt die Magnetisierungskurven, wenn der Spulenstrom variiert wird.
+        </p>
+        <figure xml:id="madelung-1905-fig-5">
+            <caption/>
+            <image source="madelung-1905-figure-5" width="28%">
+                <description><p>The magnetizing coils seen from the side of the tube: two half-rings of wound glass tube, labelled M with subscript 1 on the right and M with subscript 2 on the left, together form a slit ring; the slit at the top encloses the narrow part of the tube, marked R. A short coil labelled L with subscript 2 stands above the slit, and another, labelled L with subscript 1, inside the ring below it.</p></description>
+            </image>
+        </figure>
+        <figure xml:id="madelung-1905-fig-6">
+            <caption/>
+            <image source="madelung-1905-figure-6" width="21%">
+                <description><p>A diagram of the deflections: a circle, representing the ring, with its poles marked N and S near the top; two small bars, labelled L with subscript 1 inside the circle and L with subscript 2 above it, also carry the letters N and S. Three arrows start from a point near the top of the circle: arrow 1 points up and to the left, arrow 2 to the left, and arrow 3 downwards.</p></description>
+            </image>
+        </figure>
+        <p>
+            Gegenüber der Ångströmschen Anordnung ergibt sich so der Vorteil, daß man ein wesentlich homogeneres Feld bei <m>R</m> hat, als wenn nur ein Pol zur Ablenkung verwandt wird, eine Verzerrung des Fluoreszenzfleckes daher nie eintritt. Ferner wird das Material als fast geschlossener Ring untersucht, wodurch die entmagnetisierende Kraft der Enden kleiner und die Ablenkung des Kathodenstrahles bei gleicher Eisenmenge und Magnetisierung größer wird. Endlich werden die nötigen Windungen auf <m>M_1</m> und <m>M_2</m> vermindert. Aus diesem Grunde wird wegen der verminderten Eisenmenge auch die Selbstinduktion im Kreise und die Rückwirkung des Eisens auf den magnetisierenden Stromkreis kleiner und die dadurch bewirkte Deformation der elektrischen Ströme in ihm wesentlich reduziert.
+        </p>
+        <p>
+            Die Magnetisierungsströme wurden dadurch hergestellt, daß ein Kondensator auf ein bestimmtes Potential geladen und durch die Spulen <m>L</m> und <m>M</m> sowie bekannten Widerstand und Selbstinduktion entladen wurden.
+        </p>
+        <p>
+            Jeder einzelnen Entladung entspricht auf dem Fluoreszenzschirm der Braunschen Röhre eine Magnetisierungskurve, die aber so schnell durchlaufen wird, daß sie nicht zuverlässig verfolgt werden kann. Durch häufige Wiederholung desselben Vorganges in schneller Folge erhält man indessen eine stationäre und genügend helle Lichtspur des Kathodenbündels.
+        </p>
+        <p>
+            Dies wurde durch einen rotierenden Umschalter in folgender Weise erreicht (<xref ref="madelung-1905-fig-7" text="custom">Fig. 7</xref>). 4 Scheiben aus Hartgummi drehten sich gemeinsam auf einer Achse. Auf ihrem Umfang waren Blechstreifen befestigt (wie es aufgerollt <xref ref="madelung-1905-fig-8" text="custom">Fig. 8</xref> zeigt). Ein jeder hatte nicht ganz die Länge eines halben Um<!-- page 871 (PDF 95) -->fanges und zwar befand sich auf 1, 3 und 4 je ein solcher Streifen, auf 2 befanden sich deren zwei. Die entsprechenden Streifen auf 1 und 2 sowie auf 2 und 3 waren leitend verbunden. Auf 1, 2 und 3 schleiften je eine Feder, auf 4 zwei. Wenn sich dieser Umschalter drehte, so wurde zunächst Feder 1 und 2 und gleichzeitig die beiden auf 4 schleifenden Federn miteinander verbunden; bei weiterer Drehung wurden dann diese Kontakte wieder geöffnet und dafür 2 und 3 verbunden usf.
+        </p>
+        <figure xml:id="madelung-1905-fig-7">
+            <caption/>
+            <image source="madelung-1905-figure-7" width="35%">
+                <description><p>A perspective sketch of the rotating commutator: four discs, numbered 1 to 4, sit together on a shaft mounted on a board; a row of springs at the back rests on the discs, and two wires lead away to the right from the front.</p></description>
+            </image>
+        </figure>
+        <figure xml:id="madelung-1905-fig-8">
+            <caption/>
+            <image source="madelung-1905-figure-8" width="29%">
+                <description><p>The strips of the commutator unrolled: four horizontal bands, numbered 1 to 4 from the top, between two dashed vertical lines marking one turn. Band 1 carries one strip on the left, band 2 two strips, band 3 one strip on the right and band 4 one strip; short vertical bars join the strip of band 1 to the left strip of band 2, and the right strip of band 2 to the strip of band 3.</p></description>
+            </image>
+        </figure>
+        <p>
+            Es kam nun darauf an, in fortwährender Wiederholung folgende Schaltungen auszuführen: Durch Verbinden von 1 und 2 wurde ein mit dem einen Ende an 2 liegender Kondensator <m>K</m> (<xref ref="madelung-1905-fig-9" text="custom">Fig. 9</xref>) über eine Glühlampe als Sicherung geladen. Gleichzeitig war durch 4 ein Stromkreis geschlossen. Dieser wurde gebildet aus einer Batterie <m>A</m> mit etwa 10 Volt Spannung, den Spulen <m>L</m> und <m>M</m> an der Braunschen Röhre und einem Regulierwiderstand. Durch den in ihm fließenden Strom wurde vor jeder Kondensatorentladung der Draht in <m>M</m> bis zur Sättigung magnetisiert. Bei weiterer Drehung wurden beide Stromkreise geöffnet und durch 2 und 3 die Entladung des Kondensators durch <m>L</m> und <m>M</m>, sowie vorgeschalteten Widerstand <m>W</m> und Selbstinduktion <m>L</m> herbeigeführt. Dieser Vorgang spielte sich 10<ndash/>20 mal in der Sekunde ab. Man sah dann die Kurven ruhig auf dem Fluoreszenzschirm der Röhre stehend. Ihre Helligkeit richtete sich einerseits nach der Geschwindigkeit des Umschalters andererseits nach der Geschwindigkeit, mit der die Entladung des Kondensators verlief.
+        </p>
+        <p>
+            Da es nicht möglich war, die Teilung des Schirmes gleichzeitig mit der Kurve zu erkennen, so wurde zunächst versucht, die Kurve zu photographieren. Es zeigte sich aber, <!-- page 872 (PDF 96) -->daß sie dazu bei der zum Betrieb der Röhre verwendeten zweiplattigen Influenzmaschine viel zu lichtschwach waren. Eine Expositionszeit von 10 Min. lieferte noch kein erkennbares Bild.
+        </p>
+        <p>
+            Schließlich ermöglichte das folgende Verfahren den Verlauf <em>punktweise</em> festzulegen.
+        </p>
+        <p>
+            Mit Hilfe einer Linse wurde ein kleines Lichtkreuz auf den Fluoreszenzschirm projiziert. Durch Verschieben der Linse konnte es in der Dunkelheit auf jeden Kurvenpunkt auf dem Schirm eingestellt werden. Wurde jetzt mit Hilfe einer kleinen Glühlampe der Schirm beleuchtet, so ließ sich die genaue Lage des Kreuzes, als des beobachteten Kurvenpunktes auf der Teilung des Schirmes feststellen.
+        </p>
+        <figure xml:id="madelung-1905-fig-9">
+            <caption/>
+            <image source="madelung-1905-figure-9" width="80%">
+                <description><p>The circuit diagram of the apparatus. In the middle stands the rotating commutator, drawn as a vertical stack of contact strips with springs, with an induction coil labelled I beside it. On the right is the Braun tube, labelled B.R., with the magnetizing coils round its neck; a dashed line runs up from the commutator to the tube and on to an arrow at the top. Below the tube, an electrometer labelled B.E., a switch labelled S.W., a resistance W and a coil L lie in a circuit that returns to the commutator. On the left a capacitor K, protected by a glow lamp, is joined to the commutator. Near the middle a box labelled M stands on the commutator's shaft. At the bottom a battery A and a resistance W are joined in series across the lower contacts.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="madelung-1905-sec-6">
+        <title/>
+        <p>
+            Der Charakter der so erhaltenen dynamischen Magnetisierungskurven läßt sich am besten an einigen aus dem gesamten Beobachtungsmaterial herausgegriffenen Beispielen erläutern. <xref ref="madelung-1905-fig-10" text="custom">Fig. 10</xref> zeigt drei derartige Kurven I, II, III. Die <!-- page 873 (PDF 97) -->Stromform, die ihnen zugrunde liegt, ist die einer gerade aperiodischen Entladung. In allen drei Fällen wurde derselbe Draht (hartgezogener Stahldraht von 0,7 mm Durchmesser) verwendet. Auch die Amplituden der Schwingungen wichen nicht voneinander ab. Trotzdem zeigen die drei Kurven wesentliche Unterschiede, entsprechend der Geschwindigkeit, mit der die Schwingung verlief. Die Zeit vom Einsetzen der Schwingung bis zur Erreichung des Maximums betrug bei I etwa <m>{}^1\!/_{10000}</m> Sek., bei II das Doppelte, bei III das Vierfache.
+        </p>
+        <figure xml:id="madelung-1905-fig-10">
+            <caption/>
+            <image source="madelung-1905-figure-10" width="73%">
+                <description><p>Magnetization curves on a horizontal and a vertical axis. A wide static hysteresis loop runs from the lower left to the upper right. From a common point high on the vertical axis, three dynamic curves, labelled I, II and III, swing out to the left in loops and come back to meet the vertical axis at successively lower points: I well above the horizontal axis, II just above it and III just below it. A fourth curve, labelled IV and partly dashed, meets the vertical axis lower still.</p></description>
+            </image>
+        </figure>
+        <p>
+            Kurve IV zeigt endlich, wie die statische Magnetisierungskurve für langsamen Verlauf der magnetisierenden Kraft wäre.
+        </p>
+        <p>
+            Wir erkennen somit folgendes: Bei den dynamischen Kurven fällt das Maximum von <m>\mathfrak{H}</m> und <m>\mathfrak{J}</m> nicht mehr zusammen und zwar erscheint letzteres gegen ersteres verzögert.
+        </p>
+        <p>
+            Die Magnetisierung ändert sich langsamer, als man nach der Änderung des Feldes erwarten sollte, wenn man die statischen Magnetisierungen zugrunde legt. Beide Erscheinungen treten um so stärker hervor; je größer die Änderungsgeschwindigkeit des Feldes ist.
+        </p>
+        <!-- page 874 (PDF 98) -->
+        <p>
+            In <xref ref="madelung-1905-fig-11" text="custom">Fig. 11</xref> ist für drei verschieden starke Drahtsorten die Magnetisierungskurve gezeichnet. In den drei Fällen sind Form, Amplitude und Geschwindigkeit der Schwingung dieselben. Von den verschiedenen Drahtsorten wurden immer so viel Drähte zu einem Bündel vereinigt untersucht, daß das statische magnetische Moment der Bündel unter sonst gleichen Verhältnissen das gleiche war. So wurde von der 5 mm<!-- As printed ("5 mm", zoomed at 600 dpi); the curves of Fig. 11 are labelled 1,5, 0,7 and 0,16. --> starken Sorte nur ein Draht, von der 0,7 mm starken vier Drähte verwendet etc. Es zeigt sich hierbei, daß mit zunehmender Unterteilung des Eisens der Unterschied zwischen den statischen und dynamischen Magnetisierungskurven mehr und mehr geringer wird.
+        </p>
+        <figure xml:id="madelung-1905-fig-11">
+            <caption/>
+            <image source="madelung-1905-figure-11" width="67%">
+                <description><p>Magnetization curves on a horizontal and a vertical axis. A static hysteresis loop runs from the lower left to the upper right. From a common point high on the vertical axis three dynamic curves swing out to the left and down; they are labelled 1,5, 0,7 and 0,16 (the wire diameters), and the thickest wire's curve stays highest while the thinnest one's comes closest to the static loop.</p></description>
+            </image>
+        </figure>
+        <p>
+            In <xref ref="madelung-1905-fig-12" text="custom">Fig. 12</xref> sind ferner zwei dynamische Kurven 2 und 3 gezeichnet, die sich durch die Form des erzeugenden Stromes unterscheiden. Die Konstanten des Schwingungskreises sind unverändert geblieben bis auf den Widerstand, der bei 3 so weit vermindert wurde, daß die Schwingung periodisch wurde. 1 ist die statische maximale Hysteresisschleife. Auf Einzelheiten des Kurvenverlaufes komme ich später zurück.
+        </p>
+        <!-- page 875 (PDF 99) -->
+        <p>
+            Es erscheint mir überflüssig, von den zahlreichen von mir aufgenommenen Kurven noch weitere wiederzugeben, da ihre prinzipiellen Ergebnisse in den vorstehenden Beispielen zusammengefaßt sind. Daß der prinzipielle Verlauf durch dieselben tatsächlich für alle möglichen Bedingungen festgelegt ist, davon habe ich mich außerdem durch qualitative Beobachtung unter ausgiebiger Variation der Versuchsbedingungen überzeugt.
+        </p>
+        <figure xml:id="madelung-1905-fig-12">
+            <caption/>
+            <image source="madelung-1905-figure-12" width="76%">
+                <description><p>Three curves on a horizontal and a vertical axis. Curve 1, the static maximal hysteresis loop, runs from the lower left to the upper right. Curve 2, for an aperiodic discharge, starts from the upper end and swings down to the left in a loop. Curve 3, for a periodic discharge, swings out in a wide loop to the lower left and then turns back in a smaller spiral round the origin, ending in an arrowhead near the centre.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="madelung-1905-sec-7">
+        <title/>
+        <p>
+            Man ist bei der Untersuchung der Frage nach dem magnetischen Verhalten des Eisens in schnell variierten Feldern immer bemüht gewesen, den Einfluß der elektrischen Ströme zu eliminieren, die im Eisen auftreten, sobald sich die Magnetisierung ändert. Tatsächlich ist ja auch das Auftreten dieser Ströme keine Erscheinung, mit der man bei der Beobachtung statischer Magnetisierungen zu rechnen hat. Wohl aber läßt sich die Frage aufwerfen, ob denn nicht die gesamte Arbeit, die bei einer zyklischen Magnetisierung verbraucht wird, nicht zunächst in Form von elektrischen Strömen auch bei den langsamsten Änderungen der Magnetisierung auftritt und erst sekundär in Joulesche Wärme übergeht. Eine von Ewing<!-- Original: footnote 1, page 875 --><fn xml:id="madelung-1905-fn-875-1">J. A. Ewing, <pubtitle>Magnet. Induktion</pubtitle> l. c.</fn> <!-- page 876 (PDF 100) -->entworfene Theorie der Magnetisierung würde das jedenfalls fordern. Diese Theorie nimmt an, daß sämtliche magnetischen Moleküle frei drehbar seien; die Hysteresis komme dadurch zustande, daß die benachbarten Molekularmagnete sich gegenseitig in den Lagen festhalten, die sie einmal einnehmen.
+        </p>
+        <p>
+            Bei einer Ummagnetisierung des Eisens drehen sich die Molekularmagnete dann immer aus einer stabilen Gleichgewichtslage in eine andere. Die Bewegung geschieht offenbar durch eine labile Gleichgewichtslage hindurch. Den Übergang aus dieser in die stabile vollführt ein betrachteter Molekularmagnet freiwillig. Er würde hierbei eine beträchtliche Geschwindigkeit annehmen, wenn er nicht durch die in der Nachbarschaft auftretenden Induktionsströme gedämpft würde.
+        </p>
+        <p>
+            Diese Ströme verschwinden natürlich wieder sehr schnell. In die Beobachtung statischer Magnetisierungskurven geht ihr Feld nicht ein, da sie so schnell abklingen, daß sie bei der Messung der Magnetisierung längst verschwunden sind. Bei den dynamischen Kurven aber messen wir die Magnetisierung zu einer Zeit, wo diese Foucaultströme noch nicht verschwunden sind. Da nun das Feld der Foucaultströme immer einer Änderung der magnetischen Kraft an einem Punkte entgegenwirkt, so haben wir von ihnen erstens eine Verminderung der Magnetisierung und zweitens eine Phasenverschiebung derselben gegen das magnetisierende Feld zu erwarten. Die Resultante beider Effekte beobachten wir.
+        </p>
+        <p>
+            Man kann diese Wirkung der auftretenden Induktionsströme auch folgendermaßen charakterisieren. Es werden im Innern des Eisens Ströme induziert. Die einen fließen in Bahnen, in denen sie keinen Leitungsverlust erleiden (Magnetisierung), die anderen aber verschwinden durch Leitungsverluste wieder (Wirbelströme).
+        </p>
+        <p>
+            Mit Rücksicht auf diese theoretischen Gesichtspunkte erscheint mir eine Trennung des Wirbelstromfeldes vom Felde der Magnetisierung keinen Sinn zu haben. Daher habe ich keinen Versuch gemacht, eine derartige Trennung durchzuführen. Ich halte es vielmehr für zweckmäßig mit dem Begriff <q>dynamische Induktion</q> zu operieren. Darunter sei verstanden, die Gesamtheit der Kraftwirkung, die innerhalb <!-- page 877 (PDF 101) -->des Eisens in einem unendlich schmalen Schlitze senkrecht zur Kraftrichtung auf den Pol 1 ausgeübt wird, ohne Unterschied, ob dieselbe vom Felde der Spule oder dem der Wirbelströme herrührt.
+        </p>
+        <p>
+            Daß die im Eisen auftretenden Wirbelströme bedeutend stärker sind als die in einem unmagnetischen Metall auftretenden, ließ sich durch ein einfaches Experiment zeigen. Der Stahldraht wurde mit einem Mantel von Quecksilber umgeben. Es ergab sich, daß die Kurven dann nicht beobachtbar von den ohne Quecksilber erhaltenen differierten. Es mag dies als Beweis dafür dienen, daß die bei Magnetisierungen auftretenden Wirbelströme nicht als eine Folgeerscheinung der Feldänderung in der Spule als vielmehr der Induktionsänderungen im Stahl auftreten, und daß sie untrennbar mit jeder Magnetisierung verbunden sind, solange das Material nicht so fein verteilt ist, daß ein Auftreten von elektrischen Strömen in ihm ausgeschlossen ist.
+        </p>
+        <p>
+            Die aus den beobachteten Kurven gewonnenen Ergebnisse lassen sich auch<!-- The u is broken on the scan ("ar.ch"). -->, zunächst qualitativ, aus Überlegungen über die auftretenden Ströme ableiten. Die Wirkung dieser Ströme nimmt mit der Geschwindigkeit zu, weil die sie hervorrufende elektromotorische Kraft ihr proportional ist, und weil wir zu einer Zeit beobachten, in der die Ströme durch Leitungsverluste noch nicht so stark geschwächt sind. Mit der Dicke des verwandten Drahtes nimmt der Effekt zu, weil die Ströme, die längs der Oberfläche verlaufen, die tiefer liegenden Teile des Drahtes vor dem Eindringen der Magnetisierung schützen.
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="madelung-1905-sec-8">
+        <title/>
+        <p>
+            Nach der <xref ref="madelung-1905-sec-7" text="custom">im vorstehenden Abschnitte</xref> vertretenen Auffassung ist die Abweichung der dynamischen Magnetisierungskurven von den statischen wesentlich auf die bei schnellen Änderungen der <q>dynamischen Induktion</q> auftretenden Wirbelströme zurückzuführen.
+        </p>
+        <p>
+            Es sei versucht, dafür einen Ansatz zu gewinnen und die Beziehung der dynamischen Kurven zu den statischen in mathematischer Form auszudrücken.
+        </p>
+        <p>
+            Da die Verteilung der Magnetisierung im Innern des Eisens nicht einmal für statische Verhältnisse bekannt ist, so ist die strenge Berechnung der Wirbelströme ein vorläufig <!-- page 878 (PDF 102) -->nicht zu lösendes Problem. Die im nachstehenden durchgeführte Rechnung bestätigt indessen in erster Annäherung die Richtigkeit der oben zugrunde gelegten Auffassung.
+        </p>
+        <p>
+            Wir wollen, um das Problem zu vereinfachen, die Annahmen machen, 1. daß die Magnetisierung gleichmäßig über die Länge und den Querschnitt des Drahtes verteilt sei; 2. daß sich die gesamte Wirkung der Wirbelströme ersetzen lasse durch die eines einzigen Stromkreises mit dem Momentanstrom <m>i</m>, dem Widerstand <m>w</m> und dem Selbstinduktionskoeffizienten <m>L</m>. Dann ist für die elektromotorische Kraft, die in jedem Momente induziert wird, die bekannte Gleichung anzusetzen:
+            <md number="yes" xml:id="madelung-1905-eq-1">
+                e = w\,i + \frac{d(L\,i)}{d\,t}\,.
+            </md>
+        </p>
+        <p>
+            <m>L\,i</m> ist gleich der Zahl der Induktionsröhren dieser Wirbelströme. Durch sie wird eine Feldstärke <m>\mathfrak{H}_w</m> definiert. Für diese ist
+            <md number="yes" xml:id="madelung-1905-eq-2">
+                L\,i = a\,.\,\mu\,.\,\mathfrak{H}_w\,,
+            </md>
+            wo <m>\mu</m> die Permeabilität und <m>a</m> gleich der von dem fiktiven Wirbelstrom umschlossenen Fläche ist. Der Wert <m>a</m> ist nicht konstant, sondern ändert sich mit der Verteilung der Magnetisierung im Eisen.
+        </p>
+        <p>
+            Aus <xref ref="madelung-1905-eq-2" text="custom">(2)</xref> folgt
+            <md>
+                \frac{d(L\,i)}{d\,t} = a\,\frac{d(\mu\,\mathfrak{H}_w)}{d\,t}
+            </md>
+            und aus <xref ref="madelung-1905-eq-1" text="custom">(1)</xref>
+            <md>
+                i\,w = \frac{a\,.\,w\,.\,\mu}{L}\cdot\mathfrak{H}_w = w\,.\,b\,\mathfrak{H}_w\,,
+            </md>
+            weil <m>\mu</m> und <m>L</m> offenbar einander proportional sind.
+        </p>
+        <p>
+            Die elektromotorische Kraft des fiktiven Wirbelstromes wird nun gleich der Zahl der in der Zeiteinheit in die Fläche <m>a</m> eintretenden Kraftlinien:
+            <md number="yes" xml:id="madelung-1905-eq-3">
+                e = -\,a\,.\,\frac{d(\mu\,\mathfrak{H})}{d\,t}\,,
+            </md>
+            wo <m>\mathfrak{H}</m> die von dem magnetisierenden Strom herrührende Feldstärke bedeutet.
+        </p>
+        <!-- page 879 (PDF 103) -->
+        <p>
+            Aus <xref ref="madelung-1905-eq-1" text="custom">(1)</xref>, <xref ref="madelung-1905-eq-2" text="custom">(2)</xref> und <xref ref="madelung-1905-eq-3" text="custom">(3)</xref> erhalten wir
+            <md>
+                <mrow>-\,a\,.\,\frac{d(\mu\,\mathfrak{H})}{d\,t} = w\,.\,b\,.\,\mathfrak{H}_w + \frac{d(\mu\,\mathfrak{H}_w)}{d\,t}\,,</mrow>
+                <mrow>\frac{d\,\mu\,(\mathfrak{H} + \mathfrak{H}_w)}{d\,t} = -\,\frac{w\,.\,b}{a}\,\mathfrak{H}_w = -\,k\,.\,\mathfrak{H}_w\,.</mrow>
+            </md>
+            <!-- First line as printed: the last fraction has no factor a before it (zoomed). -->
+            <m>\mu(\mathfrak{H} + \mathfrak{H}_w)</m> ist die Gesamtzahl der durch die Querschnittseinheit des Drahtes fließenden Induktionslinien, also die <q>dynamische Induktion</q> <m>\mathfrak{B}</m>.
+        </p>
+        <p>
+            Daher
+            <md number="yes" xml:id="madelung-1905-eq-4">
+                \frac{d\,\mathfrak{B}}{d\,t} = -\,k\,.\,\mathfrak{H}_w\,,
+            </md>
+            d. h. die fiktive Feldstärke der bei dynamischen Magnetisierungen auftretenden Wirbelströme ist gleich dem Differentialquotienten der dynamischen Induktion nach der Zeit.
+        </p>
+        <p>
+            Die aufgenommenen Magnetisierungskurven liefern uns
+            <md>
+                \mathfrak{J} = (\mathfrak{H} + \mathfrak{H}_w)\,.
+            </md>
+            <!-- As printed, with no function sign before the bracket (zoomed at 600 dpi). -->
+        </p>
+        <p>
+            Es bedeutet also <m>\mathfrak{H}_w</m> die Differenz der Werte von <m>\mathfrak{H}</m>, die bei der statischen und der dynamischen Kurve zu gleichen Werten der Magnetisierung gehören.
+        </p>
+        <p>
+            Die Beziehung <xref ref="madelung-1905-eq-4" text="custom">(4)</xref> läßt sich an den beobachteten Kurven prüfen.
+        </p>
+        <p>
+            Eine Methode, diese Prüfung auszuführen, ist die, die Gleichung <xref ref="madelung-1905-eq-4" text="custom">(4)</xref> graphisch zu integrieren und die so gewonnenen <m>\mathfrak{B}</m>-Kurven mit den beobachteten <m>\mathfrak{J}</m>-Kurven zu vergleichen.
+        </p>
+        <figure xml:id="madelung-1905-fig-13">
+            <caption/>
+            <image source="madelung-1905-figure-13" width="52%">
+                <description><p>Curves constructed from equation (4), on a horizontal axis marked with an arrow pointing left and Fraktur H, and a vertical axis at the right marked with an arrow and J. A static hysteresis loop fills the drawing. Three constructed curves, labelled 1, 2 and 3, run from the common point at the upper right down to the left, curving more strongly as the label increases. Two broken curves lie inside them: a dashed one labelled a, the observed curve, and a dash-dotted one labelled b. Along the top, short ticks numbered 1 to 12 mark the steps of the graphical construction.</p></description>
+            </image>
+        </figure>
+        <p>
+            In <xref ref="madelung-1905-fig-13" text="custom">Fig. 13</xref> sind einige so gewonnene Kurven 1, 2, 3 für verschiedene <m>k</m> gezeichnet. Da <m>J</m><!-- Italic Latin J here, not the Fraktur letter (zoomed at 600 dpi). --> sehr groß gegen <m>\mathfrak{H}</m> und <m>\mathfrak{H}_w</m> ist, fallen diese Kurven <m>\mathfrak{B}</m> nahe mit denen von <m>\mathfrak{J}</m> zusammen. Man sieht, daß die konstruierten Kurven aber mit den beobachteten <m>a</m> nur <!-- page 880 (PDF 104) -->dem Charakter nach übereinstimmen. Der Grund ist wohl darin zu suchen, daß <m>k</m> nicht konstant ist, sondern sich mit der Verteilung der Magnetisierung im Innern des Drahtes ändert.
+        </p>
+        <p>
+            Eine wesentlich bessere Übereinstimmung mit Kurve <m>a</m> erhält man, wenn man statt der Kurven <m>\mathfrak{J}</m> Kurven <m>(\mathfrak{J} - l\,\mathfrak{H}_w)</m> zum Vergleiche heranzieht (z. B. <m>b</m>). Eine physikalische Deutung dieses Zusammenhanges ist aber nicht wohl zu erkennen.
+        </p>
+        <p>
+            Aus dem Beobachtungsmaterial der Varleyschen Arbeit<!-- Original: footnote 1, page 880 --><fn xml:id="madelung-1905-fn-880-1">W. M. Varley, l. c.</fn> habe ich versucht, die Größe von <m>k</m> zu bestimmen. Es zeigte sich, daß sehr nahe <m>k\,.\,d/\sqrt{N}</m> konstant war, wo <m>d</m> den Durchmesser des Drahtes und <m>N</m> die Frequenz der Schwingung ist. Das bedeutet:
+        </p>
+        <p>
+            Die Magnetisierungskurven zweier Drahtsorten, deren Dicke sich wie <m>1:a</m> verhalten, sind die gleichen, wenn die Frequenz der Schwingung, die auf den ersten wirkt, <m>a^2</m> mal größer ist als die andere.
+        </p>
+        <p>
+            Diese Beziehung gestattet eine Extrapolation der erhaltenen Resultate auf Frequenzen, die der Beobachtung nicht mehr zugänglich sind. Man sieht, daß die Wirkung der in der drahtlosen Telegraphie gebräuchlichen Wellen von der Frequenz <m>10^6</m>/sec auf einen Draht von 0,1 mm dieselbe ist, wie die Wirkung einer Schwingung <m>10^4</m>/sec auf einen solchen von 1 mm Dicke.
+        </p>
+        <p>
+            Ferner erkennt man, daß für <m>d = 0</m>, also für <m>\infty</m> unterteilten Draht <m>k = \infty</m> wird. Eine Abweichung der dynamischen Kurven gegen die statischen ist dann nicht mehr vorhanden. Dieser Umstand spricht für die oben gegebene Erklärung für das Zustandekommen dynamischer Magnetisierungen durch innere Wirbelströme.
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="madelung-1905-sec-9">
+        <title/>
+        <p>
+            Für den Verlauf der statischen Magnetisierungskurven haben wir oben (unter <xref ref="madelung-1905-sec-3" text="custom">3</xref>) gezeigt, daß die Umkehrpunkte eine hervorragende Bedeutung besitzen. Durch ihre Lage war der gesamte Verlauf der Kurven definiert. Eine ähnliche Rolle spielen bei den dynamischen Magnetisierungskurven die Umkehrpunkte der Magnetisierung. Diese fallen ja bei den statischen Kurven mit denen des Änderungssinnes der Feldstärke zusammen. Bei den dynamischen Vorgängen aber kehrt <!-- page 881 (PDF 105) -->sich der Änderungssinn der Magnetisierung immer später um als der des Feldes.
+        </p>
+        <p>
+            Wir betrachten als Beispiel den Fall, den die <xref ref="madelung-1905-fig-14" text="custom">Fig. 14</xref> darstellt. Durch eine schnelle Feldschwankung seien wir auf der dynamischen Kurve <m>A</m><mdash/><m>B</m><mdash/><m>C</m> bis <m>C</m> gelangt. Die Größe <m>d\mathfrak{B}/dt</m> ist in <m>C</m> gleich Null geworden. Lassen wir jetzt auch <m>d\mathfrak{H}/dt = 0</m> werden, so werden wir uns nicht aus dem Punkt <m>C</m> entfernen. Wir haben hier offenbar einen Fall statischen Gleichgewichtes. Der magnetische Zustand des Eisens ist also im Punkte <m>C</m> derselbe, wie wenn wir auf der statischen Magnetisierungskurve <m>A</m><mdash/><m>C</m> nach <m>C</m> gelangt wären.
+        </p>
+        <p>
+            Für die dynamischen Kurven galt nun mit einiger Annäherung <m>d\mathfrak{B}/dt = -\,k\,.\,\mathfrak{H}_w</m>. <m>\mathfrak{H}_w</m> stellte hierbei die Differenz der Abszissen der dynamischen und der statischen Kurve dar. Wir müssen also immer eine statische Kurve haben, auf die wir uns bei der Konstruktion der dynamischen beziehen können. Diese Kurve ist für die dynamische <m>C\,D\,E</m> die Kurve <m>\bar{C}</m>. Der Verlauf der dynamischen Kurve <m>C\,D\,E</m> ist also in ähnlicher Weise durch die Lage des Punktes <m>C</m> bestimmt wie die Kurve <m>\bar{C}</m> selbst.
+        </p>
+        <figure xml:id="madelung-1905-fig-14">
+            <caption/>
+            <image source="madelung-1905-figure-14" width="44%">
+                <description><p>A demagnetization by a rapid field swing, on a horizontal and a vertical axis. A steep static curve rises from the lower left through the point A on the vertical axis to the upper right, where the points H and G lie on a short loop. A dynamic loop starts at C, just above the horizontal axis, and runs through B on the left and up past A; a second, flatter loop runs from C through F to D and E on the right. Short dashed verticals mark the abscissae b at B and d at D, and g at G. A dashed curve from C to F is the static curve through C.</p></description>
+            </image>
+        </figure>
+        <p>
+            Lassen wir jetzt <m>\mathfrak{H}</m> und <m>d\mathfrak{H}/dt = 0</m> werden, so erreicht die dynamische Kurve von <m>E</m> aus den gleichen Punkt <m>F</m> der Ordinatenachse, wie die statische Kurve <m>\bar{E}</m>. Denn <m>d\mathfrak{B}/dt</m> kann erst gleich Null werden, wenn auch <m>\mathfrak{H}_w = 0</m> wird, d. h. wenn die dynamische Kurve die statische trifft. Lassen wir <m>\mathfrak{H}</m> wieder langsam im negativen Sinne wachsen, so erreicht die statische Kurve wieder den Punkt <m>C</m>. Es läßt sich die Lage dieses Punktes also noch nachträglich feststellen. Da <m>E</m> auf <m>\bar{C}</m> liegt, so ist auch die Lage von <m>E</m> noch festzustellen als Schnittpunkt der Kurven <m>\bar{C}</m> und <m>\bar{F}</m>.
+        </p>
+    </section>
+
+    <!-- page 882 (PDF 106) -->
+    <!-- Original: 10. -->
+    <section xml:id="madelung-1905-sec-10">
+        <title/>
+        <introduction>
+            <p>
+                Auf Grund der gewonnenen Ergebnisse sollen einige häufig vorkommende Fälle diskutiert werden. Diese Diskussion wird, glaube ich, ein neues Licht auf die Ergebnisse früherer Autoren werfen. Die scheinbar vollständig sich widersprechenden früheren Ergebnisse werden zum größten Teil erklärt und bestätigt.
+            </p>
+        </introduction>
+
+        <!-- Original: 1. (in § 10) -->
+        <subsection xml:id="madelung-1905-sec-10-1">
+            <title>Die Hysteresisfläche bei konstantem Wechselfeld</title>
+            <p>
+                Wie in <xref ref="madelung-1905-sec-2" text="custom">2.</xref> erwähnt wurde, ist ihr Flächeninhalt proportional der Arbeit, die zu einer zyklischen Magnetisierung nötig ist.
+            </p>
+            <p>
+                Gegeben ist ein sinusförmiges Wechselfeld konstanter Amplitude. Die Fragestellung lautet: Wird die Hysteresisfläche bei steigender Frequenz größer oder kleiner?
+            </p>
+            <p>
+                <xref ref="madelung-1905-fig-15" text="custom">Fig. 15</xref> stellt die magnetischen Kurven dar. 1 ist die maximale Hysteresiskurve, 2, 5 und 7 sind drei statische Zykel, 3, 4, 6 drei dynamische.
+            </p>
+            <figure xml:id="madelung-1905-fig-15">
+                <caption/>
+                <image source="madelung-1905-figure-15" width="65%">
+                    <description><p>Hysteresis curves on a horizontal and a vertical axis. The maximal hysteresis loop, labelled 1, runs from the lower left to the upper right. Inside it lie nested loops round the origin: the static cycles 2, 5 and 7 and the dynamic cycles 3, 4 and 6, the dynamic ones broader and tilted flatter than the static ones of the same field amplitude. Dashed vertical lines at either side mark the field amplitudes of the cycles.</p></description>
+                </image>
+            </figure>
+            <p>
+                Aus der Figur lassen sich folgende Sätze entnehmen:
+            </p>
+            <p>
+                Bei schnellen zyklischen Magnetisierungen nimmt, wenn die Amplitude des Feldes konstant bleibt, mit zunehmender Frequenz bei schwachen Feldern die Magnetisierungsarbeit pro Zyklus ab (5 : 6), bei starken Feldern erst zu (2 : 3) und dann ab (2 : 4).
+            </p>
+            <!-- page 883 (PDF 107) -->
+            <p>
+                Für konstante Maximalwerte von <m>J</m> nimmt natürlich die Magnetisierungsarbeit immer mit der Frequenz zu (7 : 6). Diese Resultate stimmen mit denen von Wien<!-- Original: footnote 1, page 883 --><fn xml:id="madelung-1905-fn-883-1">W. Wien, l. c.<!-- As printed, "W. Wien"; the work cited earlier (footnote 5, page 863) is by M. Wien. --></fn> überein, der aber nicht erkannt zu haben scheint, daß im ersten Falle bei starken Feldern die Magnetisierungsarbeit zunächst zunimmt. Diese Erscheinung wurde aber auch von Dina<!-- Original: footnote 2, page 883 --><fn xml:id="madelung-1905-fn-883-2">A. Dina, <pubtitle>Elektrotechn. Zeitschr.</pubtitle> 21. p. 740. 1900.</fn> beobachtet. Dina aber erkannte nicht, daß auch bei starken Feldern mit zunehmender Frequenz die Arbeit wieder kleiner wird.
+            </p>
+            <p>
+                Bei unendlich großer Frequenz würden die Kurven mit der Abszissenachse zusammenfallen.
+            </p>
+        </subsection>
+
+        <!-- Original: 2. (in § 10) -->
+        <subsection xml:id="madelung-1905-sec-10-2">
+            <title>Magnetischer Effekt eines schnell verlaufenden Stromes</title>
+            <p>
+                Wie früher gezeigt wurde, nimmt der magnetische Effekt einer Schwingung mit der Amplitude zu, mit der Frequenz ab. Es bleibt die Frage offen, wie der Effekt von der Schwingungsform, also von der Dämpfung abhängt.
+            </p>
+            <p>
+                Bei der direkten Beobachtung der dynamischen Kurven in der Braunschen Röhre zeigte sich, wenn man durch Widerstandsänderung die Dämpfung variierte, die zunächst überraschende Tatsache, daß der Fall größten Effektes derjenige war, in dem die Schwingung gerade aperiodisch geworden war. Die Stärke des Effektes als Funktion des Widerstandes im Kreise stellte sich folgendermaßen dar (<xref ref="madelung-1905-fig-16" text="custom">Fig. 16</xref>). Man sieht, daß die Stärke des Effektes eine periodische Funktion der Dämpfung ist. Der geringe Effekt im Punkte <m>\alpha</m><!-- Greek alpha by the glyph's open, tailed shape (zoomed at 600 dpi); the figure's label is the same letter. --> kommt dadurch zustande, daß die zweite Amplitude die Wirkung der ersten wieder nahezu aufhebt.
+            </p>
+            <figure xml:id="madelung-1905-fig-16">
+                <caption/>
+                <image source="madelung-1905-figure-16" width="52%">
+                    <description><p>A graph of the strength of the effect against the resistance. The horizontal axis is marked with an arrow and W, the vertical axis with an upward arrow; a level on the vertical axis is marked J = 0. The curve starts at that level with small wiggles, then oscillates with growing swings: a low hump, a deeper dip, a higher crest, and a deep minimum marked α, before rising steeply to a sharp peak, where a vertical line is drawn, and falling off slowly to the right.</p></description>
+                </image>
+            </figure>
+            <!-- page 884 (PDF 108) -->
+            <p>
+                Einige der beobachteten Kurven sind in <xref ref="madelung-1905-fig-17" text="custom">Fig. 17</xref> dargestellt. Man erkennt auch bei ihnen, daß bei der schwächsten Dämpfung die Restmagnetisierung nahezu gleich Null wird. Bei zunehmender Dämpfung nimmt der Effekt teils zu, teils ab (<m>1'</m> und <m>1''</m>). Den größten Wert erreicht er für die aperiodische Dämpfung <m>1'''</m>.
+            </p>
+            <figure xml:id="madelung-1905-fig-17">
+                <caption/>
+                <image source="madelung-1905-figure-17" width="51%">
+                    <description><p>Hysteresis curves on a horizontal and a vertical axis. A static loop runs from the point 1 at the lower left to the point 2 at the upper right, with a dashed curve close above its upper branch. From points on the left branch labelled 1′, 3, 1″ and 1‴, and from 3′, a set of solid, dashed and dotted curves run to the right towards the points 2′, 4 and 2″ near the vertical axis; smaller loops through 5, 6 and 7 lie round the origin.</p></description>
+                </image>
+            </figure>
+            <p>
+                Die Periodizität tritt besonders deutlich bei relativ langsamer Schwingung mit großer Amplitude auf.
+            </p>
+            <p>
+                Die Wirkung einer aperiodischen Schwingung wird gleich Null, wenn ihre Richtung magnetisierende Tendenz hat. Für eine periodische Schwingung wird sie immer kleiner sein, wenn die erste Amplitude so gerichtet war, als im zuerst beobachteten Falle.
+            </p>
+            <p>
+                Rutherford<!-- Original: footnote 1, page 884 --><fn xml:id="madelung-1905-fn-884-1">R. Rutherford, l. c.<!-- As printed, "R. Rutherford"; footnote 2 on page 861 has "E. Rutherford". --></fn>, der dies bereits erkannt hatte, machte folgendes Experiment. Er entmagnetisierte zwei gleiche Stahlnadeln, die bis zur Sättigung magnetisiert waren, durch den Entladungsschlag einiger Leydener Flaschen. Und zwar ließ er das Feld dieses Schlages im entgegengesetzten Sinne auf die beiden Nadeln wirken. Er richtete es dann so ein, indem er die Zahl der auf die Nadeln wirkenden Drahtwindungen veränderte, daß der magnetische Effekt in beiden Nadeln der gleiche war. Da nun Rutherford der Ansicht war, daß die erste Amplitude unwirksam bleiben müsse, wenn sie magnetisierende Tendenz hatte (da eine weitere Magnetisierung unmöglich war), so glaubte er im Verhältnis der für gleiche Entmagnetisierungen in den beiden Fällen nötigen Windungen das Dämpfungsverhältnis, nämlich das Verhältnis der beiden ersten Amplituden, der verwandten Schwingung zu sehen. (Vgl. <xref ref="madelung-1905-p-rutherford" text="custom">p. 862</xref>.)
+            </p>
+            <!-- page 885 (PDF 109) -->
+            <p>
+                Meine <xref ref="madelung-1905-fig-14" text="custom">Fig. 14</xref> (<xref ref="madelung-1905-fig-14" text="custom">p. 881</xref>) illustriert den tatsächlichen Entmagnetisierungsvorgang. Man erkennt aus ihr, daß die Anwesenheit der ersten Schwingung <m>A\,G\,H\,I</m> durchaus nicht bedeutungslos ist, auch wenn sie für sich allein keinen beobachtbaren Effekt geliefert hätte.
+            </p>
+            <p>
+                Die Rutherfordsche Methode<!-- Printed run together, "DieRutherfordscheMethode," in a narrow line beside Fig. 18. -->, das Dämpfungsverhältnis einer Schwingung zu bestimmen, ist also nicht anwendbar.
+            </p>
+            <p>
+                Ein unmagnetischer Draht wird durch eine schwach gedämpfte Schwingung nicht bleibend magnetisiert (<xref ref="madelung-1905-fig-18" text="custom">Fig. 18</xref>). Dieser Fall ist von Interesse, weil er bei den Varleyschen Versuchen in Betracht kommt.
+            </p>
+            <figure xml:id="madelung-1905-fig-18">
+                <caption/>
+                <image source="madelung-1905-figure-18" width="40%">
+                    <description><p>A static hysteresis loop on a horizontal and a vertical axis, with a curve that starts at the origin and spirals round it in two loops, ending in an arrowhead pointing back towards the origin: an unmagnetized wire is left without remanent magnetization by a weakly damped oscillation.</p></description>
+                </image>
+            </figure>
+        </subsection>
+
+        <!-- Original: 3. (in § 10) -->
+        <subsection xml:id="madelung-1905-sec-10-3">
+            <title>Magnetischer Effekt einer Folge von Wellenzügen</title>
+            <p>
+                Eine Folge aperiodischer Schwingungen liefert, wenn zuvor der Draht bis zur Sättigung magnetisiert ist, das in <xref ref="madelung-1905-fig-19" text="custom">Fig. 19</xref> dargestellte System von Kurven.
+            </p>
+            <p>
+                Man erkennt daraus, daß eine Folge von Schwingungen den Effekt der ersten vermehrt. Doch erreicht dieser nie den Betrag, den die statische Kurve andeutet. Eine weitere Vergrößerung des Effektes tritt nicht mehr ein, sobald in <xref ref="madelung-1905-fig-19" text="custom">Fig. 19</xref> <!-- page 886 (PDF 110) -->(bezeichnet mit <em>def.</em>) angedeutete Lage eingetreten ist. Die Kurve kehrt dann immer wieder in ihren Ausgangspunkt zurück.
+            </p>
+            <figure xml:id="madelung-1905-fig-19">
+                <caption/>
+                <image source="madelung-1905-figure-19" width="33%">
+                    <description><p>A series of flat loops on a vertical axis at the right and a horizontal axis near the bottom, with a dashed vertical line at the left. A steep curve rises from the lower left; from it a sequence of loops, the first labelled 1 and the next 2, step downwards, each starting where the last returned, until the loop labelled def. repeats itself. A dashed curve below, labelled stat., shows where the static curve would lead.</p></description>
+                </image>
+            </figure>
+            <p>
+                Für eine Folge periodischer Schwingungen wird das Kurvensystem komplizierter (<xref ref="madelung-1905-fig-20" text="custom">Fig. 20</xref>). Die Verhältnisse sind im übrigen die gleichen wie bei aperiodischen Schwingungen.
+            </p>
+            <figure xml:id="madelung-1905-fig-20">
+                <caption/>
+                <image source="madelung-1905-figure-20" width="37%">
+                    <description><p>A series of loops on a horizontal and a vertical axis, for periodic oscillations. From a steep curve rising to the upper right, loops with small inner curls step downwards: the first labelled 1, the last, which repeats itself, labelled def. A dashed curve below, labelled stat., shows the static curve.</p></description>
+                </image>
+            </figure>
+            <p>
+                Diese Ergebnisse stimmen mit Rutherfords und meinen magnetometrischen Beobachtungen<!-- Original: footnote 1, page 886 --><fn xml:id="madelung-1905-fn-886-1">Vgl. unter <xref ref="madelung-1905-sec-13" text="custom">13</xref>.<!-- The page prints "13" (the last digit is open like a 3, zoomed at 500 dpi); the magnetometric observations are described in 11 and 12. --></fn> überein. Die früheren Erklärungen, wie sie Maurain und Marconi für den Entmagnetisierungsvorgang geben, erscheint hiernach unnötig kompliziert. Maurain<!-- Original: footnote 2, page 886 --><fn xml:id="madelung-1905-fn-886-2">Ch. Maurain, l. c.</fn> sagt: <foreign xml:lang="fr">Il est probable que le champ oscillant <em>agit en facilitant le mouvement</em> des particles magnétiques, dont il provoque la trépidation.</foreign> Marconi<!-- Original: footnote 3, page 886 --><fn xml:id="madelung-1905-fn-886-3">G. Marconi, <pubtitle>Proc. Roy. Soc. London</pubtitle>, 70. p. 341. 1902.</fn> drückt sich ähnlich hierüber aus. Eine derartige Hypothese ist aber neben meiner einfachen Erklärungsweise unnötig geworden.
+            </p>
+        </subsection>
+
+        <!-- Original: 4. (in § 10) -->
+        <subsection xml:id="madelung-1905-sec-10-4">
+            <title>Rutherford-Marconi-Detektor</title>
+            <p>
+                Bei der Aufstellung einer Theorie des Marconischen Detektors<!-- Original: footnote 4, page 886 --><fn xml:id="madelung-1905-fn-886-4">Vgl. <xref ref="madelung-1905-sec-1" text="custom">1</xref>.</fn> tritt die Komplikation ein, daß gleichzeitig ein langsam und ein schnell veränderliches Feld wirkt. Die Übersicht wird auch hier am einfachsten an der Hand der Magnetisierungskurven.
+            </p>
+            <p>
+                In Fig. 22<!-- As printed, "Fig. 22" (zoomed at 600 dpi); the figure on this page, showing the three cases, is Fig. 21, and Fig. 22 is the circuit of 11. Left unlinked. --> sind drei Fälle gezeichnet. Man erkennt, daß in den steilsten Partien der Hysteresisschleife der Sprung der magnetischen Kraft am größten wird. Da diese bei steigender Feldstärke liegen, ist der Erfahrungssatz bestätigt, daß bei zunehmendem Felde die Empfindlichkeit des Detektors die größte ist.
+            </p>
+            <figure xml:id="madelung-1905-fig-21">
+                <caption/>
+                <image source="madelung-1905-figure-21" width="40%">
+                    <description><p>A hysteresis loop, slanting from the lower left to the upper right, on a horizontal and a vertical axis. Three small loops sit on the loop's branches: one on the left branch near the horizontal axis, one on the right branch above it, and one on the lower branch at the bottom left, with a fourth small loop inside the main loop below the axis; the loops on the steep parts are the largest.</p></description>
+                </image>
+            </figure>
+        </subsection>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="madelung-1905-sec-11">
+        <title/>
+        <p>
+            Außer der beschriebenen Beobachtung des Verlaufes der dynamischen Magnetisierung wurde von mir eine genaue <!-- page 887 (PDF 111) -->magnetometrische Messung der durch schnell verlaufende Ströme hervorgerufenen magnetischen Effekte ausgeführt.
+        </p>
+        <p>
+            Es wurde zu diesem Zwecke ein Spulenmagnetometer angewandt.
+        </p>
+        <p>
+            Die Versuchsanordnung bei den Messungen war die folgende (<xref ref="madelung-1905-fig-22" text="custom">Fig. 22</xref>).
+        </p>
+        <p>
+            Die verschiedenen Stromkreise waren:
+            <ol marker="1.">
+                <li>Die Spule <m>H</m> lag mit einem Druckkontakt an 2 Volt.</li>
+                <li>Die Spulen <m>M_1\,M_2\,M_3</m>, in Serie geschaltet, lagen mit einem Stromwender, Ampèremeter, regulierbarem Widerstand und Selbstinduktion und Schlüssel an 10 Volt. Außerdem lag in diesem Kreise eine Wippe, die gestattete, die Spulen <m>M</m> in Kreis 4 einzuschalten.</li>
+                <li>Die Spule <m>K</m> lag mit Stromwender, Präzisionsgalvanometer, regulierbarem Widerstand und Schlüssel an 6 Volt.</li>
+                <li>Ein Kondensator wurde durch einen Taster an einer Akkumulatorenbatterie bis 400 Volt geladen und über die erwähnte Wippe durch die Spulen <m>M</m> entladen. Die Spannung am Kondensator wurde mit einem elektrostatischen Voltmeter gemessen.</li>
+            </ol>
+        </p>
+        <figure xml:id="madelung-1905-fig-22">
+            <caption/>
+            <image source="madelung-1905-figure-22" width="70%">
+                <description><p>The circuit diagram of the magnetometric measurements. In the middle lie two coils side by side: the magnetizing coil M with subscript 1 on the left and, on the right, the coil M with subscript 2 wound round a magnetometer coil K; between them stands a small coil H with a magnetometer needle. Leads numbered I to IV go to the four circuits: II at the upper left, with a resistance, a meter and a reversing switch; I at the top, with a key D; III at the right, with a galvanometer, a key, a reversing switch and a variable resistance; IV at the lower right. At the bottom, a capacitor C with a key is joined through a coil, a resistance and a glow lamp to the reversing switch on the left.</p></description>
+            </image>
+        </figure>
+        <p>
+            Für die Messungen war es von Wichtigkeit, die Elemente des Schwingungskreises genau zu kennen. Da Papierkondensatoren nicht konstant genug waren, wurde ein großer Glasplattenkondensator von 0,6 Mikrof. benutzt. Seine Kapazität wurde nach der absoluten Methode von Maxwell<!-- Original: footnote 1, page 887 --><fn xml:id="madelung-1905-fn-887-1">J. C. Maxwell, <pubtitle>Elektr.</pubtitle> II. § 775.</fn> gemessen. <!-- page 888 (PDF 112) -->Die Selbstinduktion der Spulen <m>M</m> wurde mit dem Wienschen Variometer<!-- Original: footnote 1, page 888 --><fn xml:id="madelung-1905-fn-888-1">F. Kohlrausch, <pubtitle>Lehrbuch der prakt. Physik</pubtitle> p. 530. 1901; M. Wien, <pubtitle>Wied. Ann.</pubtitle> 57. p. 249. 1896.</fn> bestimmt. Die Selbstinduktion des Kreises bestand aus Normalien von <m>10^6</m>, <m>10^7</m> und <m>10^8</m> C.G.S.
+        </p>
+        <p>
+            Für die zumeist verwandte aperiodische Entladung gilt:
+            <md>
+                Q_t = Q_0\,\frac{e^{-\beta t}}{2\,\alpha}\,\bigl[(\alpha + \beta)\,e^{\alpha t} + (\alpha - \beta)\,e^{-\alpha t}\bigr]\,,
+            </md>
+            wo
+            <md>
+                \alpha = \sqrt{\frac{1}{4}\,\frac{w^2}{L^2} - \frac{1}{c\,L}} \quad\text{und}\quad \beta = \frac{1}{4}\,\frac{w}{L}
+            </md>
+            <!-- The exponent of L in α is cut like a 3, as the small 2 often is in this scan (conventions.md); read as 2. -->
+            ist. (<m>Q =</m> Ladung, <m>w =</m> Widerstand, <m>L =</m> Selbstinduktion, <m>E =</m> Spannung, <m>c =</m> Kapazität, <m>\mathrm{log\,nat}\,e = 1</m>).
+        </p>
+        <p>
+            Für die gerade aperiodische Schwingung wird
+            <md>
+                <mrow>w = 2\,\sqrt{\frac{L}{C}}\,,</mrow>
+                <mrow>i_{\mathrm{max.}} = \frac{2\,E}{e\,.\,w} = 0{,}737\,.\,\frac{E}{w}\,,</mrow>
+                <mrow>t/i = i_{\mathrm{max.}} = \sqrt{C\,.\,L}\,.</mrow>
+            </md>
+            <!-- Third line as printed: "t/i = i_max." on the line, slash and all; the time at which i reaches its maximum seems meant. -->
+            Auch bei diesen Messungen war die Schwingungsform meist die gerade aperiodische.
+        </p>
+    </section>
+
+    <!-- Original: 12. -->
+    <section xml:id="madelung-1905-sec-12">
+        <title/>
+        <p>
+            Es wurde zunächst bestätigt, daß eine aperiodische Schwingung keine beobachtbare Wirkung auf den bis zur Sättigung magnetisierten Stahldraht ausübt, wenn sie im magnetisierenden Sinne gerichtet war. Wurde durch Veränderung des Widerstandes oder eines anderen Elementes des Schwingungskreises die Dämpfung vermindert, so trat erst dann ein Effekt ein, wenn die Schwingung periodisch geworden war. Allerdings blieb zunächst die Wirkung sehr langsam, offenbar weil zunächst die zweite Amplitude sehr wenig wächst. Die Beobachtung der Entmagnetisierung könnte bei zwei bekannten Elementen eines Schwingungskreises dazu dienen, das dritte zu bestimmen. Man würde etwa bei bekannter Kapazität den Widerstand so lange variieren, bis gerade Entmagnetisierung eintritt.
+        </p>
+        <p>
+            In diesem Punkte gilt
+            <md>
+                w = 2\,\sqrt{\frac{L}{C}}\,, \quad L = \frac{w^2\,c}{2}\,.
+            </md>
+            <!-- As printed: denominator 2 (zoomed at 600 dpi), C in the root and c in the fraction. -->
+            <!-- page 889 (PDF 113) -->
+            Hierdurch wäre <m>L</m> bestimmt. Allerdings würde man bei dieser Methode keine große Genauigkeit aus den angegebenen Gründen erwarten können. Bei höheren<!-- As printed: no noun follows "höheren". --> wäre die von Wien rechnerisch verfolgte scheinbare Erhöhung des Ohmschen Widerstandes durch Wirbelströme zu berücksichtigen.
+        </p>
+        <p>
+            Es wurde sodann die Stärke des magnetischen Effektes einer einzelnen Schwingung und einer Reihe von solchen in Abhängigkeit von der Amplitude verfolgt. Die erhaltenen Resultate lassen sich folgendermaßen zusammenfassen:
+        </p>
+        <p>
+            Der magnetische Effekt einer schnellen Schwingung, sowie einer Folge von solchen nimmt mit der Geschwindigkeit ab.
+        </p>
+        <figure xml:id="madelung-1905-fig-23">
+            <caption/>
+            <image source="madelung-1905-figure-23" width="65%">
+                <description><p>A graph of demagnetization against amplitude. The horizontal axis is labelled Amplitude, with marks at 1 Amp. and 2; the vertical axis is labelled Entmagn. with an arrow. Three curves rise from the origin: the steepest, labelled stat. Entmagnet., climbs in an S-shape and levels off at the top; the middle one, labelled Entmagn. durch Folge v. aper. Schw., rises in a similar but lower S-shape; the lowest, labelled Entmagn. durch 1 aper. Schw., rises nearly straight.</p></description>
+            </image>
+        </figure>
+        <p>
+            Er erreichte nie den Wert, den eine langsam verlaufende Schwingung gleicher Amplitude hervorgebracht hätte (<xref ref="madelung-1905-fig-23" text="custom">Fig. 23</xref>).
+        </p>
+        <p>
+            Die prozentuale Abweichung gegen diesen Wert nimmt mit wachsender Amplitude zunächst zu, dann ab.
+        </p>
+        <p>
+            Der Effekt einer einzelnen Schwingung ist innerhalb eines beträchtlichen Intervalles der Amplitude ungefähr proportional.
+        </p>
+    </section>
+
+    <!-- Original: 13. -->
+    <section xml:id="madelung-1905-sec-13">
+        <title/>
+        <p>
+            Durch die vorliegende Untersuchung sind die folgenden Resultate gewonnen worden:
+        </p>
+        <p>
+            Es wurden neue Gesichtspunkte für die Erkenntnis des Verlaufes und die Konstruktion von <em>statischen</em> Magnetisierungskurven gegeben.
+        </p>
+        <p>
+            Mit Hilfe der Braunschen Röhre wurden <em>dynamische</em> <!-- page 890 (PDF 114) -->Magnetisierungskurven aufgenommen und ihre typischen Gesetzmäßigkeiten erkannt.
+        </p>
+        <p>
+            Durch Betrachtung der im Eisen bei Änderung der Induktion auftretenden Wirbelströme wurde der Verlauf der dynamischen Kurven erklärt.
+        </p>
+        <p>
+            Es wurde eine Methode gegeben<!-- Original: footnote 1, page 890 --><fn xml:id="madelung-1905-fn-890-1">Vgl. Original-Dissertation, Göttingen 1905.</fn>, mittels welcher die dynamischen Magnetisierungskurven für beliebige gegebene Fälle <m>\mathfrak{H} = f(t)</m> angenähert konstruiert werden können.
+        </p>
+        <p>
+            Durch die so ermöglichte Prüfung einer Reihe von häufig vorkommenden Fällen dynamischer Magnetisierung wurde ein Teil der sie betreffenden Beobachtungen früherer Autoren bestätigt und erklärt.
+        </p>
+        <p>
+            Die Wirkungsweise des Magnetdetektors wurde auf die Gesetze der dynamischen Magnetisierung zurückgeführt; die Bedingungen seiner Empfindlichkeit wurden damit der induktiven Beurteilung zugänglich gemacht.
+        </p>
+        <p>
+            Durch die Benutzung des Varleyschen Beobachtungsmaterials wurde gefunden, daß meine Resultate durch Extrapolation auf Frequenzen sich erweitern lassen, bei denen eine Beobachtung mit der Braunschen Röhre ausgeschlossen ist.
+        </p>
+        <p>
+            Zum Schlusse ist es mir eine angenehme Pflicht, meinem verehrten Lehrer Herrn Prof. H. Th. Simon an dieser Stelle für seine Unterstützung bei dieser Arbeit meinen Dank auszusprechen.
+        </p>
+        <p>
+            Göttingen, Physikalisches Institut der Universität, Abteilung für angewandte Elektrizitätslehre, März 1905.
+        </p>
+        <p>
+            (Eingegangen 2. August 1905).
+        </p>
+    </section>
 </chapter>
