@@ -1,9 +1,604 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 5. Lichtelektrische Zerstreuung an Isolatoren bei Atmosphärendruck -->
 <chapter xml:id="reiger-1905" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 935 (PDF 159) -->
+    <!-- The heading prints a semicolon after the title, before the byline. -->
     <title>Lichtelektrische Zerstreuung an Isolatoren bei Atmosphärendruck</title>
+    <!-- Byline as printed: "von R. Reiger." -->
     <author>R. Reiger</author>
-    <p>
-        Not yet transcribed (printed pages 935-946).
-    </p>
+
+    <introduction>
+        <!-- Centred under the byline, in small bold type; a chapter allows no subtitle, so it is a paragraph. -->
+        <p>
+            (Auszug aus einem Kapitel meiner Erlanger Habilitationsschrift.<!-- Original: footnote 1, page 935 --><fn xml:id="reiger-1905-fn-935-1"><pubtitle>Sitzungsber. d. Phys.-med. Soz. in Erlangen</pubtitle>. 37. p. 1. 1905.</fn>)
+        </p>
+        <p>
+            Die Zerstreuung einer negativen Ladung<!-- Original: footnote 2, page 935 --><fn xml:id="reiger-1905-fn-935-2">Zur Literatur über lichtelektrische Zerstreuung vgl. E. v. Schweidler, <pubtitle>Jahrbuch der Radioaktivität</pubtitle> 1. p. 358. 1904.</fn> unter dem Einfluß von ultraviolettem Licht wird vielfach als eine Eigenschaft der <em>Metalle</em> und <em>weniger nichtmetallischer Leiter</em> hingestellt. Es wurde jedoch für <em>fast alle Körper</em> eine lichtelektrische Empfindlichkeit nachgewiesen.
+        </p>
+        <p>
+            Der Nachweis der lichtelektrischen Empfindlichkeit wird nach zwei verschiedenen Methoden geführt, die man nach G. C. Schmidt<!-- Original: footnote 3, page 935 --><fn xml:id="reiger-1905-fn-935-3">G. C. Schmidt, <pubtitle>Wied. Ann.</pubtitle> 64. p. 708. 1898.</fn> als statische und dynamische bezeichnen kann. Bei der statischen Methode wird entweder die Substanz selbst auf ein hohes negatives Potential geladen oder ein gegenüberstehendes Drahtnetz auf ein hohes positives und die zeitliche Änderung des Elektrometerausschlages mit und ohne Belichtung bestimmt. Diese Versuchsanordnung versagte bei einzelnen Substanzen. Dagegen zeigte sich nach G. C. Schmidt stets eine Zerstreuung bei der sogenannten dynamischen Methode. Die letztere entspricht einer Versuchsanordnung von E. Wiedemann und H. Ebert<!-- Original: footnote 4, page 935 --><fn xml:id="reiger-1905-fn-935-4">E. Wiedemann u. H. Ebert, <pubtitle>Wied. Ann.</pubtitle> 33. p. 241. 1888.</fn>, die von G. C. Schmidt<!-- The page prints the footnote mark 3) here a second time; the note is attached to its first mark above. --> in folgender Weise modifiziert wurde. Zwei parallel geschaltete Funkenstrecken sind mit den Polen einer Influenzmaschine verbunden. Die eine Funkenstrecke <m>a</m> besteht aus zwei Metallkugeln, die andere <m>b</m> aus einer Metallkugel und der zu untersuchenden Substanz in einem Porzellantiegel. Die Substanz ist mit dem negativen Pol der Influenzmaschine verbunden. Werden die Funkenstrecken so eingestellt, daß gerade der Funken in <m>a</m> übergeht und nicht in <m>b</m>, so kann die lichtelektrische Empfind<!-- page 936 (PDF 160) -->lichkeit der betreffenden Substanz dadurch nachgewiesen werden, daß beim Belichten die Entladung ausschließlich durch die Funkenstrecke <m>b</m> geht.
+        </p>
+        <p>
+            <!-- "Kreusler": the l is broken at mid-height on the page and looks like an i at low magnification; its stem reaches the ascender line (zoomed at 1200 dpi), and the footnote prints "Kreusler". -->
+            Die Empfindlichkeit der letzten Methode erklärt sich aus den Versuchen von H. Kreusler<!-- Original: footnote 1, page 936 --><fn xml:id="reiger-1905-fn-936-1">H. Kreusler, <pubtitle>Ann. d. Phys.</pubtitle> 6. p. 398. 1901.</fn>, nach denen die lichtelektrische Empfindlichkeit der Metalle in der Nähe des Funkenpotentials stark wächst. Es muß jedoch stets auch mit der statischen Methode bei Verwendung hoher Potentiale gelingen, eine Wirkung zu erzielen, wenn nur die elektrometrische Messung verfeinert und die ultraviolette Lichtquelle verstärkt wird.<!-- Original: footnote 2, page 936 --><fn xml:id="reiger-1905-fn-936-2">In bezug auf die Verwendung des Lichtbogens und der Quecksilberlampe von Heräus zu lichtelektrischen Versuchen sei auf die Arbeit von W. Hallwachs, <pubtitle>Physik. Zeitschr.</pubtitle> 5. p. 489. 1904 verwiesen.</fn>
+        </p>
+    </introduction>
+
+    <!-- Original: a) Versuchsanordnung. -->
+    <section xml:id="reiger-1905-sec-a">
+        <title>Versuchsanordnung</title>
+        <p>
+            Zur Messung der lichtelektrischen Ströme diente ein Quadrantenelektrometer nach W. Hallwachs<!-- Original: footnote 3, page 936 --><fn xml:id="reiger-1905-fn-936-3">W. Hallwachs, <pubtitle>Wied. Ann.</pubtitle> 29. p. 1. 1886.</fn>. Die Versuchsanordnung ist die in <xref ref="reiger-1905-fig-1" text="custom">Fig. 1</xref> gegebene.
+        </p>
+        <!-- Original: Fig. 1. (no caption) -->
+        <figure xml:id="reiger-1905-fig-1">
+            <caption/>
+            <image source="reiger-1905-figure-1" width="80%">
+                <description><p>A hand-drawn diagram of the apparatus. At the left, the quadrant electrometer, drawn as a circle cut into four quadrants labelled q, q-prime, q-prime and q, stands inside a dashed box labelled W at its two lower corners; an arrow from the lower left quadrant q-prime leads to the word Erde. A thick wire leaves the lower right quadrant q and runs to the right through a dashed tube labelled w-prime at both ends to the hatched plate A of the condenser. Across a gap marked d with a dotted double arrow stands the plate G, with the hatched plate B behind it. A dashed box labelled w surrounds the condenser; an arrow from its lower right corner leads to Erde. Above the box, the lamp L is marked by a small star; a dashed line runs from it past the bar m m through the slit C to the plate G. From B a wire runs to the right to a battery of several cells, whose last pole is marked by an arrow to the word Erde.</p></description>
+            </image>
+        </figure>
+        <p>
+            <m>AB</m> ist ein kleiner Kondensator. Er bestand aus zwei Messingplatten (Radius <m>r = 2</m> cm) auf Stützen aus Ebonit, die längs einer Holzleiste verschiebbar waren. Auf die Platte <m>B</m> des Kondensators war die Platte <m>G</m> des zu untersuchenden Isolators aufgekittet. Die Platten <m>B</m> und <m>G</m> waren mit dem negativen Pol einer Batterie verbunden, deren positiver Pol geerdet war. Die Platte <m>A</m> war durch einen blanken Kupferdraht mit dem einen Quadrantenpaar <m>qq</m> des Elektrometers verbunden, das andere Quadrantenpaar <m>q'q'</m> war zur Erde ab<!-- page 937 (PDF 161) -->geleitet. Die Nadel war mit dem einen Pol einer Hilfsbatterie verbunden, deren anderer Pol ebenso wie das Gehäuse des Elektrometers zur Erde abgeleitet war. Der Kondensator befand sich in einem Kasten aus Weißblech <m>ww</m>, in dem sich bei <m>C</m> ein Spalt zur Belichtung der Platte <m>G</m> befand. Da das Gehäuse des Elektrometers sich nicht als genügender Schutz gegen elektrostatische Einflüsse erwies, so wurde auch das Elektrometer in einen Kasten <m>WW</m> aus Weißblech gebracht. Die Zuleitung von <m>A</m> nach dem Elektrometer befand sich in einer Messingröhre <m>w'w'</m>.<!-- Original: footnote 1, page 937 --><fn xml:id="reiger-1905-fn-937-1">Zuerst wurden Glasröhren mit Stanniolbelegungen verwendet. Es traten dabei störende Potentialdifferenzen auf, vermutlich herrührend von <m>\mathrm{Sn/H_2SO_4}</m>, da der verwendete flüssige Leim schwach sauer reagierte.</fn> <m>WW</m>, <m>ww</m> und <m>w'w'</m> waren geerdet.
+        </p>
+        <p>
+            Auch <m>qq</m> war für gewöhnlich zur Erde abgeleitet. Die Verbindung zur Erde (Erdkontakt) konnte von dem Orte des Beobachtungsfernrohres aus aufgehoben werden. Vor dem Spalte <m>C</m> befand sich ein zur Erde abgeleitetes Metallblech <m>mm</m>, das ebenfalls vom Orte des Beobachtungsfernrohres aus entfernt werden konnte. Als Lichtquelle diente eine Bogenlampe <m>L</m>.
+        </p>
+        <p>
+            Die untersuchten Isolatoren waren quadratische Platten von 6 cm Seite. Zur Ladung dieser Platten dienten kreisförmige Stanniolbelege (Radius <m>r = 2</m> cm), die auf der Rückseite mit flüssigem Leim aufgeklebt waren. Ein an den Stanniolbeleg angelöteter Kupferdraht war mit dem Pol der Batterie und der Messingplatte <m>B</m> des Kondensators verbunden. Die Oberfläche des Isolators nahm, wie die später mitgeteilten Versuche zeigen, tatsächlich das Potential des Stanniolbeleges an.
+        </p>
+        <p>
+            Die Empfindlichkeit des Elektrometers wurde für jede Versuchsreihe am Anfang und Ende festgestellt, sie betrug meist <m>2{,}5\,.\,10^{-3}</m> Volt pro Skalenteil. Die Stromstärke wurde in der Regel aus der Ladung in 30 Sekunden nach der Formel
+            <md>
+                i = C\,\frac{dV}{dt}
+            </md>
+            bestimmt. Die Kapazität <m>C</m> des geladenen Systems wurde durch Ladungsteilung mit einer Kugel von 10 cm Radius bestimmt, wobei die Kapazität des Zuleitungsdrahtes berücksichtigt wurde.
+        </p>
+        <!-- page 938 (PDF 162) -->
+        <p>
+            Die Messung der schwachen Ströme stellte große Anforderungen an die Isolation von Elektrometer und Kondensator. Eine vollständige Isolation des Systems konnte nicht erzielt werden.<!-- Original: footnote 1, page 938 --><fn xml:id="reiger-1905-fn-938-1">Wie dieselbe möglichst hoch gesteigert wurde und den übrigbleibenden Störungen Rechnung getragen wurde vgl. l. c. p. 7.</fn>
+        </p>
+    </section>
+
+    <!-- Original: b) Die wirksamen Strahlen. -->
+    <section xml:id="reiger-1905-sec-b">
+        <title>Die wirksamen Strahlen</title>
+        <p>
+            Die wirksamen Strahlen liegen bei den meisten Körpern, von denen lichtelektrische Ströme ausgehen, im Ultraviolett. Auch bei den Isolatoren sind es <em>vor allem die äußersten ultravioletten Strahlen</em>, die wirksam sind. Da der lichtelektrische Strom der Intensität der auffallenden ultravioletten Strahlen proportional ist, so gestattet das Verhältnis des Stromes mit und ohne die absorbierende Substanz ein Urteil über die Intensität der durchgegangenen wirksamen Strahlen zu gewinnen.
+        </p>
+        <p>
+            In <xref ref="reiger-1905-tab-1" text="custom">Tab. 1</xref> ist für verschiedene absorbierende Medien die Menge der durchgegangenen, für eine Glasplatte wirksamen Strahlen aus den Strömen mit und ohne absorbierende Substanz berechnet und in Prozenten angegeben.
+        </p>
+        <!-- Original: Tabelle 1. (no caption) -->
+        <!-- 3 and 8 are close in this face; each digit of the numbers was read at 600 dpi against "3 Proz." and the 8 of "3,83". -->
+        <table xml:id="reiger-1905-tab-1">
+            <title/>
+            <tabular halign="center" top="major">
+                <col halign="left" right="minor"/>
+                <col right="minor"/>
+                <col/>
+                <row bottom="minor">
+                    <cell>Absorbierende Substanz</cell>
+                    <cell><line>Dicke</line><line>mm</line></cell>
+                    <cell><line>Durchgegangene</line><line>wirksame Strahlen</line></cell>
+                </row>
+                <row>
+                    <cell>Glimmer . . . . . . . . .</cell>
+                    <cell>0,03</cell>
+                    <cell>3 Proz.</cell>
+                </row>
+                <row>
+                    <cell>„ . . . . . . . . .</cell>
+                    <cell>0,26</cell>
+                    <cell><m>\lt</m> 0,5 „</cell>
+                </row>
+                <row>
+                    <cell>Glas (weiß, gelb und blau) . .</cell>
+                    <cell>1,9<ndash/>2,5</cell>
+                    <cell><m>\lt</m> 0,5 „</cell>
+                </row>
+                <row>
+                    <cell>Flußspat . . . . . . . . .</cell>
+                    <cell>3,07</cell>
+                    <cell>15 „</cell>
+                </row>
+                <row>
+                    <cell>Quarz I . . . . . . . . .</cell>
+                    <cell>2,52</cell>
+                    <cell>75 „</cell>
+                </row>
+                <row>
+                    <cell>Quarz I . . . . . . . . .</cell>
+                    <cell>5,03</cell>
+                    <cell>60 „</cell>
+                </row>
+                <row>
+                    <cell>Quarz II . . . . . . . . .</cell>
+                    <cell>3,83</cell>
+                    <cell>60 „</cell>
+                </row>
+                <row>
+                    <!-- "Qnarz" as printed (a turned u; zoomed at 600 dpi). -->
+                    <cell>Qnarz III . . . . . . . .</cell>
+                    <cell>3,00</cell>
+                    <cell>15 „</cell>
+                </row>
+            </tabular>
+        </table>
+        <p>
+            Auffallend ist der Unterschied zwischen den verschiedenen Quarzplatten, speziell zwischen den beiden mit I bezeichneten Platten und der Platte III. Die starke Absorption der wirksamen Strahlen durch Flußspat dürfte zum größten Teil darauf zurückzuführen sein, daß die verwendete Platte nicht sehr klar war.
+        </p>
+        <!-- page 939 (PDF 163) -->
+        <p>
+            Bei den stark absorbierenden Medien Glas und Glimmer betrug der Elektrometergang ohne Belichtung mehr als 2 Proz. des Elektrometerganges bei Belichtung mit absorbierender Substanz. Dies war speziell der Fall bei Glas und Glimmer von der Dicke 0,26 mm.
+        </p>
+        <p>
+            Aus <xref ref="reiger-1905-tab-1" text="custom">Tab. 1</xref> könnte man schließen, daß die ultravioletten Strahlen allein bei Glas wirksam sind. Es scheint mir jedoch wahrscheinlich, daß auch die <em>sichtbaren Strahlen</em> eine, wenn auch <em>sehr geringe Zerstreuung</em> der negativen Elektrizität hervorbringen. Dafür sprechen einige <em>Versuche mit einer etwas modifizierten dynamischen Methode</em>.
+        </p>
+        <p>
+            An den Enden eines Lecherschen Drahtsystems wurden Kondensatorplatten angebracht. Auf diese kamen elektrodenlose Röhren zu liegen, in denen der Druck einige Millimeter Hg betrug. Die Brücke wurde verschoben, bis im Dunklen gerade keine leuchtende Entladung eintrat. Wurde die Röhre mit einer Glühlampe belichtet oder mit diffusem Sonnenlicht, so trat sofort eine leuchtende Entladung ein.
+        </p>
+        <p>
+            Die Erscheinung war meist erst nach einigen Vorversuchen zu erhalten. Hat man aber einmal die günstigen Versuchsbedingungen für das Auftreten der Erscheinung hergestellt, so reagiert die Röhre stets auf einen auffallenden Lichtstrahl.
+        </p>
+        <p>
+            Der Grund dieser Erscheinung dürfte in folgendem zu suchen sein: Unter dem Einfluß des Lichtes werden von dem Glas negative Elektronen, d. h. Kathodenstrahlen ausgesandt. Die Strahlung ist an und für sich schwach, bewirkt aber eine schwache Ionisation der Luft, und dadurch fällt die Spannung, die zur Einleitung einer leuchtenden Entladung nötig ist, und es wird die Entladung schon bei etwas niedrigerem Potential einsetzen. Ist dagegen keine Ionisation vorhanden, so wird keine leuchtende Entladung erzielt, da das eventuell nur wenige Volt höhere Potential, das zur Einleitung einer leuchtenden Entladung nötig wäre, gerade nicht erreicht wird.
+        </p>
+        <p>
+            An eine direkte Herabsetzung des Kathodenpotentials an sich ist nicht zu denken. Dies zeigen die Versuche von W. C. Baker<!-- Original: footnote 1, page 939 --><fn xml:id="reiger-1905-fn-939-1">W. C. Baker, <pubtitle>Cambr. Proc.</pubtitle> 11. p. 472. 1902; <pubtitle>Beibl.</pubtitle> 27. p. 84. 1903.</fn> mit den lichtelektrisch sehr viel empfindlicheren Zn-<!-- page 940 (PDF 164) -->Elektroden. Bei der Bestrahlung der Zn-Elektrode mit ultraviolettem Licht wurde der Potentialabfall an der Kathode nicht herabgesetzt, dagegen sank das Potential, das zum Einsetzen der Entladung nötig war, von 558 auf 510 Volt.
+        </p>
+        <p>
+            Bei den obigen Versuchen ist noch zu berücksichtigen, daß ultraviolettes Licht, wenigstens die hauptsächlich wirksamen Strahlen großer Brechbarkeit, fast gar nicht mehr vorhanden waren, denn das diffuse Sonnenlicht mußte außer durch die Glaswand der Entladungsröhre auch noch durch ein doppelwandiges Glasfenster gehen. Daß überhaupt noch eine Wirkung vorhanden war, scheint mir darauf zurückzuführen zu sein, daß <em>die lichtelektrische Empfindlichkeit für Spannungen wie im lufterfüllten Raume in der Nähe des Funkenpotentiales</em><!-- Original: footnote 1, page 940 --><fn xml:id="reiger-1905-fn-940-1">H. Kreusler, l. c.</fn>, <em>so auch im luftverdünnten Raume in der Nähe des Kathodenfalles wahrscheinlich stark wächst</em>.
+        </p>
+        <p>
+            Den definitiven Schluß, daß bei Glas auch die sichtbaren Strahlen eine Zerstreuung hervorbringen, möchte ich aus den obigen Versuchen noch nicht ziehen, denn es könnte immerhin noch möglich sein, daß der lichtelektrische Effekt durch eine Spur von Alkalimetall<!-- Original: footnote 2, page 940 --><fn xml:id="reiger-1905-fn-940-2">E. Warburg u. T. Ihmori (<pubtitle>Wied. Ann.</pubtitle> 27. p. 481. 1886) haben gezeigt, daß die durch Wägung gemessene Wasserhaut, welche sich bei alkalihaltigem Glas oberhalb der Temperatur des Taupunktes bildet, von einer kleinen Quantität freien oder locker gebundenen Alkalis herrührt.</fn> bedingt ist, das durch frühere Entladungen freigemacht wurde, denn bei Alkalimetallen wirken ja besonders die sichtbaren Strahlen.<!-- Original: footnote 3, page 940 --><fn xml:id="reiger-1905-fn-940-3">J. Elster u. H. Geitel, <pubtitle>Wied. Ann.</pubtitle> 52. p. 433. 1894.</fn>
+        </p>
+    </section>
+
+    <!-- Original: c) Unipolarität der Wirkung. -->
+    <section xml:id="reiger-1905-sec-c">
+        <title>Unipolarität der Wirkung</title>
+        <p>
+            Entspricht die lichtelektrische Zerstreuung Kathodenstrahlen, die von dem belichteten Körper ausgehen, so muß der Charakter der lichtelektrischen Zerstreuung streng unipolar sein, wie dies in der Tat bisher stets gefunden wurde.
+        </p>
+        <p>
+            In <xref ref="reiger-1905-tab-2" text="custom">Tab. 2</xref> sind die Ströme mit und ohne Belichtung bei wechselnder Ladung einer Glasplatte gegeben.
+        </p>
+        <!-- page 941 (PDF 165) -->
+        <!-- Original: Tabelle 2. (no caption) -->
+        <!-- The exponent -13: the small 3 is cut like an 8 here, as the conventions say of small exponents (zoomed at 1200 dpi); read 13, the exponent of every other table of currents in the entry and of the text on PDF 170. -->
+        <table xml:id="reiger-1905-tab-2">
+            <title/>
+            <tabular halign="center" top="major">
+                <col right="minor"/>
+                <col right="minor"/>
+                <col/>
+                <row>
+                    <cell>Pot. der Glasplatte</cell>
+                    <cell colspan="2">Strom (Amp.)</cell>
+                </row>
+                <row bottom="minor">
+                    <cell>(Volt)</cell>
+                    <cell>ohne Belichtung</cell>
+                    <cell>mit Belichtung</cell>
+                </row>
+                <row>
+                    <cell><m>+1200</m></cell>
+                    <cell><m>0{,}12\,.\,10^{-13}</m></cell>
+                    <cell><m>0{,}21\,.\,10^{-13}</m></cell>
+                </row>
+                <row>
+                    <cell><m>-1200</m></cell>
+                    <cell>0,09 „</cell>
+                    <cell>16,8 „</cell>
+                </row>
+                <row>
+                    <cell><m>+1200</m></cell>
+                    <cell>0,20 „</cell>
+                    <cell>0,36 „</cell>
+                </row>
+            </tabular>
+        </table>
+        <p>
+            Die Tabelle zeigt, daß auch bei positiver Ladung der Platte ein etwas größerer Strom bei der Belichtung übergeht als ohne die Belichtung. Es dürfte dies jedoch teils von der Wirkung des ultravioletten Lichtes auf die Luft<!-- Original: footnote 1, page 941 --><fn xml:id="reiger-1905-fn-941-1">P. Lenard, <pubtitle>Ann. d. Phys.</pubtitle> 1. p. 486. 1900.</fn> herrühren, teils dadurch bedingt sein, daß an der Glasplatte diffus reflektiertes Licht auf die Platte <m>A</m> des Kondensators fällt, hier negative Elektrizität zerstreut und dadurch einen positiven Elektrometergang bedingt.
+        </p>
+    </section>
+
+    <!-- Original: d) Lichtelektrische Zerstreuung an Glasplatten. -->
+    <section xml:id="reiger-1905-sec-d">
+        <title>Lichtelektrische Zerstreuung an Glasplatten</title>
+        <p>
+            1. <em>Die lichtelektrische Zerstreuung war für verschiedene Glasplatten verschieden, jedoch für alle untersuchten Glasplatten von derselben Größenordnung</em>.
+        </p>
+        <!-- Original: Tabelle 3. (no caption) -->
+        <!-- 3 and 8 read at 1200 dpi: the 3 is open on the left, the 8 closed. The value of row 12 has a closed digit (18,1), that of row 4 an open one (13,1). Exponent -13 as in Tabelle 2. -->
+        <table xml:id="reiger-1905-tab-3">
+            <title/>
+            <tabular halign="center" top="major">
+                <col halign="left" right="minor"/>
+                <col right="minor"/>
+                <col/>
+                <row bottom="minor">
+                    <cell>Glasplatte</cell>
+                    <cell><line>Dicke</line><line>(cm)</line></cell>
+                    <cell><line>Lichtelektr.</line><line>Strom</line></cell>
+                </row>
+                <row>
+                    <cell>1. Fensterglas, stark grünlich . . . .</cell>
+                    <cell>0,35</cell>
+                    <cell><m>4{,}5\,.\,10^{-13}</m></cell>
+                </row>
+                <row>
+                    <cell>2. „ schwach grünlich . . .</cell>
+                    <cell>0,14</cell>
+                    <cell>10,1 „</cell>
+                </row>
+                <row>
+                    <cell>3. Weißes Glas . . . . . . . . .</cell>
+                    <cell>0,12</cell>
+                    <cell>16,4 „</cell>
+                </row>
+                <row>
+                    <cell>4. „ „ . . . . . . . . .</cell>
+                    <cell>0,22</cell>
+                    <!-- The ditto mark of this row is broken on the page (two dots and a comma). -->
+                    <cell>13,1 „</cell>
+                </row>
+                <row>
+                    <cell>5. Spiegelglas . . . . . . . . .</cell>
+                    <cell>0,63</cell>
+                    <cell>5,5 „</cell>
+                </row>
+                <row>
+                    <cell>6. „ . . . . . . . . . .</cell>
+                    <cell>0,69</cell>
+                    <cell>6,5 „</cell>
+                </row>
+                <row>
+                    <cell>7. Fensterglas mit matter Oberfläche . .</cell>
+                    <cell>0,26</cell>
+                    <cell>16,4 „</cell>
+                </row>
+                <row>
+                    <cell>8. Farbiges Glas, rot . . . . . . .</cell>
+                    <cell>0,17</cell>
+                    <cell>12,8 „</cell>
+                </row>
+                <row>
+                    <cell>9. „ „ gelb-braun . . . . .</cell>
+                    <cell>0,22</cell>
+                    <cell>19,9 „</cell>
+                </row>
+                <row>
+                    <cell>10. „ „ grün . . . . . . .</cell>
+                    <cell>0,23</cell>
+                    <cell>12,3 „</cell>
+                </row>
+                <row>
+                    <cell>11. „ „ blau . . . . . . .</cell>
+                    <cell>0,22</cell>
+                    <cell>10,3 „</cell>
+                </row>
+                <row>
+                    <cell>12. „ „ rötlich-violett . . . .</cell>
+                    <cell>0,30</cell>
+                    <cell>18,1 „</cell>
+                </row>
+            </tabular>
+        </table>
+        <!-- page 942 (PDF 166) -->
+        <p>
+            In vorstehender <xref ref="reiger-1905-tab-3" text="custom">Tab. 3</xref> ist der lichtelektrische Strom für <m>V = -1200</m> Volt für verschiedene Glasplatten gegeben. Der Abstand der belichteten Oberfläche von der Kondensatorplatte <m>A</m> war 2 cm. Der Abstand des Flammenbogens betrug 12,5 cm. Der Strom in der Bogenlampe war 4,5 Ampere.
+        </p>
+        <p>
+            2. <em>Die Intensität des lichtelektrischen Stromes nimmt zu mit dem Potential der Glasplatte in der für die unselbständige Strömung charakteristischen Weise</em>.
+        </p>
+        <p>
+            <xref ref="reiger-1905-tab-4" text="custom">Tab. 4</xref> gibt die lichtelektrischen Ströme für einige Glasplatten in ihrer Abhängigkeit vom Potential bei Atmosphärendruck. Der Abstand der Kondensatorplatte <m>A</m> von der Glasplatte <m>G</m> betrug wie oben <m>d = 2</m> cm. Der Abstand der Lichtquelle war 12<ndash/>13 cm. Die Stromstärke in der Bogenlampe ist mit <m>J</m> bezeichnet.
+        </p>
+        <p>
+            Bei den mit * versehenen Stromstärken betrug der Elektrometergang ohne Belichtung mehr als 2 Proz. des Elektrometerganges mit Belichtung, und zwar bei 8 Volt 3 Proz., bei 4 Volt 10 Proz. und bei 2 Volt 32 Proz. Bei 0 Volt war kein Unterschied des Elektrometerganges mit und ohne Belichtung zu beobachten.
+        </p>
+        <p>
+            In <xref ref="reiger-1905-fig-2" text="custom">Fig. 2</xref> ist die Beziehung zwischen der Intensität des lichtelektrischen Stromes und der Spannung für die Glasplatten Nr. 9 und Nr. 1 gegeben.
+        </p>
+        <!-- Original: Tabelle 4. (no caption) -->
+        <!-- The three group heads ("Glaspl. Nr. 9 J = 4,2." and so on) are printed above the table's top rule. The column heads' exponent -13 as in Tabelle 2. -->
+        <table xml:id="reiger-1905-tab-4">
+            <title/>
+            <tabular halign="center">
+                <col halign="right" right="minor"/>
+                <col right="major"/>
+                <col halign="right" right="minor"/>
+                <col right="major"/>
+                <col halign="right" right="minor"/>
+                <col/>
+                <row bottom="major">
+                    <cell colspan="2">Glaspl. Nr. 9 <m>J = 4{,}2</m>.</cell>
+                    <cell colspan="2">Glaspl. Nr. 1 <m>J = 5{,}0</m>.</cell>
+                    <cell colspan="2">Glaspl. Nr. 6 <m>J = 5{,}0</m>.</cell>
+                </row>
+                <row bottom="minor">
+                    <cell><line>Pot. der</line><line>Glaspl.</line><line>(Volt)</line></cell>
+                    <cell><line>Lichtelektr.</line><line>Strom</line><line>(Amp. <m>10^{-13}</m>)</line></cell>
+                    <cell><line>Pot. der</line><line>Glaspl.</line><line>(Volt)</line></cell>
+                    <cell><line>Lichtelektr.</line><line>Strom</line><line>(Amp. <m>10^{-13}</m>)</line></cell>
+                    <cell><line>Pot. der</line><line>Glaspl.</line><line>(Volt)</line></cell>
+                    <cell><line>Lichtelektr.</line><line>Strom</line><line>(Amp. <m>10^{-13}</m>)</line></cell>
+                </row>
+                <row>
+                    <cell><m>-2</m></cell>
+                    <!-- UNREADABLE: PDF page 166, Tabelle 4, first value of Glaspl. Nr. 9: the last digit is broken, a short stem with a dot above it; read 1 (the OCR reads +, which could be a broken 4). -->
+                    <cell><m>\lt</m> 0,01*</cell>
+                    <cell><m>-20</m></cell>
+                    <cell>0,4</cell>
+                    <cell><m>-20</m></cell>
+                    <cell>0,7</cell>
+                </row>
+                <row>
+                    <cell><m>-4</m></cell>
+                    <cell>0,12*</cell>
+                    <cell><m>-40</m></cell>
+                    <cell>1,0</cell>
+                    <cell><m>-40</m></cell>
+                    <cell>1,6</cell>
+                </row>
+                <row>
+                    <cell><m>-8</m></cell>
+                    <cell>0,41*</cell>
+                    <cell><m>-80</m></cell>
+                    <cell>1,6</cell>
+                    <cell><m>-80</m></cell>
+                    <cell>2,5</cell>
+                </row>
+                <row>
+                    <cell><m>-12</m></cell>
+                    <cell>0,75</cell>
+                    <cell><m>-200</m></cell>
+                    <cell>3,2</cell>
+                    <cell><m>-200</m></cell>
+                    <cell>4,9</cell>
+                </row>
+                <row>
+                    <cell><m>-16</m></cell>
+                    <cell>1,0</cell>
+                    <cell><m>-400</m></cell>
+                    <cell>4,2</cell>
+                    <cell><m>-400</m></cell>
+                    <cell>5,8</cell>
+                </row>
+                <row>
+                    <cell><m>-20</m></cell>
+                    <!-- "1.3" as printed, with a full point, not a comma (zoomed at 1200 dpi); the last digit is open on the left like a 3, though less clearly than elsewhere. -->
+                    <cell>1.3</cell>
+                    <cell><m>-800</m></cell>
+                    <cell>5,6</cell>
+                    <cell><m>-800</m></cell>
+                    <cell>7,6</cell>
+                </row>
+                <row>
+                    <cell><m>-40</m></cell>
+                    <cell>2,5</cell>
+                    <cell><m>-1400</m></cell>
+                    <cell>6,6</cell>
+                    <cell><m>-1400</m></cell>
+                    <cell>11,1</cell>
+                </row>
+                <row>
+                    <cell><m>-80</m></cell>
+                    <cell>4,8</cell>
+                    <cell><m>-2600</m></cell>
+                    <cell>8,2</cell>
+                    <cell><m>-2600</m></cell>
+                    <cell>12,4</cell>
+                </row>
+                <row>
+                    <cell><m>-200</m></cell>
+                    <cell>8,2</cell>
+                    <cell/>
+                    <cell/>
+                    <cell/>
+                    <cell/>
+                </row>
+                <row>
+                    <cell><m>-400</m></cell>
+                    <cell>11,4</cell>
+                    <cell/>
+                    <cell/>
+                    <cell/>
+                    <cell/>
+                </row>
+                <row>
+                    <cell><m>-800</m></cell>
+                    <cell>14,8</cell>
+                    <cell/>
+                    <cell/>
+                    <cell/>
+                    <cell/>
+                </row>
+                <row>
+                    <cell><m>-1400</m></cell>
+                    <cell>16,9</cell>
+                    <cell/>
+                    <cell/>
+                    <cell/>
+                    <cell/>
+                </row>
+                <row>
+                    <cell><m>-2600</m></cell>
+                    <cell>20,6</cell>
+                    <cell/>
+                    <cell/>
+                    <cell/>
+                    <cell/>
+                </row>
+            </tabular>
+        </table>
+        <!-- page 943 (PDF 167) -->
+        <!-- Fig. 2 is set inside the next paragraph, between "für jede unselbständige" and "Strömung³) dar"; it is placed after the paragraph. -->
+        <p>
+            Die Kurven zeigen, daß bei Glas die Beziehung zwischen Intensität und Spannung dieselbe ist, wie sie für die lichtelektrischen Ströme bei Metallen zuerst von E. v. Schweidler<!-- Original: footnote 1, page 943 --><fn xml:id="reiger-1905-fn-943-1">E. v. Schweidler, <pubtitle>Sitzungsber. d. k. Akad. d. Wissensch. zu Wien</pubtitle> 108. IIa. p. 273. 1899.</fn> gefunden wurde. Diese Beziehung stellt, wie sich gezeigt hat, überhaupt den charakteristischen Verlauf<!-- Original: footnote 2, page 943 --><fn xml:id="reiger-1905-fn-943-2">J. S. Townsend, <pubtitle>Phil. Mag.</pubtitle> (6) 1. p. 198. 1901.</fn> der Abhängigkeit der Stromstärke von der Spannung für jede unselbständige Strömung<!-- Original: footnote 3, page 943 --><fn xml:id="reiger-1905-fn-943-3">J. Stark, <pubtitle>Ann. d. Phys.</pubtitle> 4. p. 402. 1901.</fn> dar, d. h. für jede Strömung, bei der die Ionisation durch einen sekundären Ionisator geschaffen wird.
+        </p>
+        <!-- Original: Fig. 2. (no caption) -->
+        <figure xml:id="reiger-1905-fig-2">
+            <caption/>
+            <image source="reiger-1905-figure-2" width="90%">
+                <description><p>A hand-drawn graph on a rectangular grid. The horizontal axis, labelled Spannung (Volt) with an arrow, runs from 0 to 2500, marked at 500, 1000, 1500, 2000 and 2500, with grid lines every 200. The vertical axis, labelled Stromstärke (Amp. 10 to the minus 13), runs from 0 to 25, marked every 5. Two curves rise from the origin, steeply at first and then slowly and almost linearly. The upper curve, for glass plate Nr. 9, passes about 8 at 200 volts, 11.5 at 400, 15 at 800, 17 at 1400 and reaches about 20.5 at 2600 volts. The lower curve, for glass plate Nr. 1, passes about 3.5 at 200 volts, 5 at 400, 6 at 1000, 7 at 1400 and reaches about 9 at 2600 volts. The measured points are marked by small crosses; the curves carry no labels.</p></description>
+            </image>
+        </figure>
+        <p>
+            Für kleine elektromotorische Kräfte steigt die Intensität linear an, für die mittleren elektromotorischen Kräfte tritt die charakteristische Kurve des Sättigungsstromes deutlich hervor. Für die höchsten beobachteten elektromotorischen Kräfte zeigt die Kurve jedoch deutlich, daß ein weiteres Steigen der Intensität stattfindet.
+        </p>
+    </section>
+
+    <!-- Original: e) Darf das Potential an der Glasoberfläche gleich dem Potential des Stanniolbeleges gesetzt werden? -->
+    <section xml:id="reiger-1905-sec-e">
+        <title>Darf das Potential an der Glasoberfläche gleich dem Potential des Stanniolbeleges gesetzt werden?</title>
+        <p>
+            Wir haben bei den bisherigen Versuchen angenommen, daß die <em>bestrahlte Glasoberfläche das Potential des Stanniolbeleges besitzt</em>. Daß die Glasoberfläche dieses Potential annimmt, läßt
+            <!-- page 944 (PDF 168) -->
+            sich leicht zeigen, wenn man durch eine Sonde das Potential an der Glasoberfläche bestimmt. An einen Kupferdraht war ein Stanniolstreifen von <m>\tfrac{1}{2}</m> mm Breite angelötet. Das äußerste Ende des letzteren wurde an die Vorderfläche der Glasplatte angeklebt, deren hinterer Stanniolbeleg auf ein Potential <m>V_1</m> geladen wurde. Das mit der Sonde verbundene Elektrometer zeigte nach einiger Zeit das Potential <m>V_2 = V_1</m> an, sobald das Elektrometer sehr gut isoliert war. War die Isolation des Elektrometers schlecht, so war das Verhältnis <m>V_2/V_1</m> stets konstant, auch wenn <m>V_1</m> innerhalb der weitesten Grenzen sich änderte. Es ging dann ein Strom durch die Glasplatte und das Elektrometer zur Erde. Das Elektrometer kann daher in diesem Falle zu Sondenmessungen nur benutzt werden, wenn der Widerstand im Elektrometer so groß ist, daß der Widerstand der Glasplatte dagegen verschwindet.
+        </p>
+        <p>
+            Die Tatsache, daß die Oberfläche der Glasplatte das Potential des Stanniolbeleges schon nach verhältnismäßig kurzer Zeit (einigen Minuten) annimmt, berechtigt jedoch noch nicht zu der Annahme, daß bei dem lichtelektrischen Strome die Glasplatte das Potential des Stanniolbeleges hat, es wird vielmehr, wenn <m>E</m> das Potential des Stanniolbeleges, <m>w</m> der Widerstand der Glasplatte und <m>i</m> die Intensität des lichtelektrischen Stromes ist, das Potential <m>e</m> der Glasplatte gegeben sein durch:
+            <md>
+                e = E - iw\,.
+            </md>
+        </p>
+        <p>
+            <em>Nur wenn <m>iw</m> klein ist gegen <m>E</m>, sind wir berechtigt <m>e = E</m> zu setzen</em>.
+        </p>
+        <p>
+            Daß wir in der Tat bei den schwachen lichtelektrischen Strömen <m>e = E</m> setzen können, zeigt der folgende Versuch: Da die lichtelektrische Zerstreuung an Ruß sehr viel größer ist als an Glas, so kann der durch das Ohmsche Gesetz bedingte Spannungsabfall an dem Isolator vernachlässigt werden, wenn die Zerstreuung an einer berußten Glasoberfläche nur wenig von der Zerstreuung an einer berußten Metalloberfläche abweicht. <xref ref="reiger-1905-tab-5" text="custom">Tab. 5</xref> gibt die Intensität der lichtelektrischen Ströme für eine berußte Aluminium- und Messingplatte und für eine berußte Glasplatte (Nr. 4 in <xref ref="reiger-1905-tab-3" text="custom">Tab. 3</xref>).
+        </p>
+        <!-- page 945 (PDF 169) -->
+        <!-- Original: Tabelle 5. (no caption) -->
+        <!-- The head "Potential der Glasplatte (Volt)" spans both head rows on the page. Exponent -13 as in Tabelle 2. -->
+        <table xml:id="reiger-1905-tab-5">
+            <title/>
+            <tabular halign="center" top="major">
+                <col right="minor"/>
+                <col right="minor"/>
+                <col right="minor"/>
+                <col/>
+                <row>
+                    <cell>Potential der Glasplatte</cell>
+                    <cell colspan="3"><line>Lichtelektrischer Strom in Amp. <m>10^{-13}</m></line><line>bei berußtem</line></cell>
+                </row>
+                <row bottom="minor">
+                    <cell>(Volt)</cell>
+                    <cell>Glas</cell>
+                    <cell>Aluminium</cell>
+                    <cell>Messing</cell>
+                </row>
+                <row>
+                    <cell><m>-2</m></cell>
+                    <cell>3,0</cell>
+                    <cell>3,1</cell>
+                    <cell><mdash/></cell>
+                </row>
+                <row>
+                    <cell><m>-4</m></cell>
+                    <cell>8,7</cell>
+                    <cell>9,9</cell>
+                    <cell>9,5</cell>
+                </row>
+                <row>
+                    <cell><m>-8</m></cell>
+                    <cell>29,0</cell>
+                    <cell>28,1</cell>
+                    <cell><mdash/></cell>
+                </row>
+            </tabular>
+        </table>
+        <p>
+            Aus den Beobachtungen ergibt sich, daß der <em>lichtelektrische Strom für berußte Metall- und Glasplatten bei kleinen elektromotorischen Kräften nahezu denselben Wert</em> hat. Bei <m>-8</m> Volt war der Strom bei Glas stärker als bei Aluminium. Dies rührte von Intensitätsschwankungen der Bogenlampe her.
+        </p>
+        <p>
+            Eine direkte Bestimmung des Widerstandes der Glasplatte<!-- Original: footnote 1, page 945 --><fn xml:id="reiger-1905-fn-945-1">l. c. p. 15.</fn> ergab, daß der Spannungsabfall längs der Glasplatte für die beobachteten lichtelektrischen Ströme in der Tat so klein ist, daß man berechtigt ist, das Potential der Glasoberfläche gleich dem Potential des Stanniolbeleges zu setzen.
+        </p>
+    </section>
+
+    <!-- Original: f) Lichtelektrische Zerstreuung an verschiedenen Isolatoren. -->
+    <section xml:id="reiger-1905-sec-f">
+        <title>Lichtelektrische Zerstreuung an verschiedenen Isolatoren</title>
+        <p>
+            Die bisherigen Beobachtungen haben sich auf Glas beschränkt, es findet jedoch <em>auch an anderen Isolatoren</em> eine <em>lichtelektrische Zerstreuung statt</em>.
+        </p>
+        <p>
+            <xref ref="reiger-1905-tab-6" text="custom">Tab. 6</xref> enthält einige Beobachtungen bei einer Ladung des Stanniolbeleges auf <m>-2400</m> Volt. Der Strom in der Bogenlampe war 5 Amp.
+        </p>
+        <!-- Original: Tabelle 6. (no caption) -->
+        <!-- 3 and 8 read at 1200 dpi: "33,5" and "35,2" have the ball terminal of a 3 and no waist; compare the two 8s of "18,8". Exponent -13 as in Tabelle 2. -->
+        <table xml:id="reiger-1905-tab-6">
+            <title/>
+            <tabular halign="center" top="major">
+                <col halign="left" right="minor"/>
+                <col right="minor"/>
+                <col/>
+                <row bottom="minor">
+                    <cell>Isolator</cell>
+                    <cell><line>Dicke</line><line>(mm)</line></cell>
+                    <cell><line>Lichtelektr. Strom</line><line>Amp. <m>10^{-13}</m></line></cell>
+                </row>
+                <row>
+                    <cell>Ebonit . . . . . . .</cell>
+                    <cell>1,05</cell>
+                    <cell>17,8</cell>
+                </row>
+                <row>
+                    <cell>„ . . . . . . .</cell>
+                    <cell>2,94</cell>
+                    <cell>70,0</cell>
+                </row>
+                <row>
+                    <cell>„ . . . . . . .</cell>
+                    <cell>5,07</cell>
+                    <cell>33,5</cell>
+                </row>
+                <row>
+                    <cell>Glimmer . . . . . .</cell>
+                    <cell>0,6</cell>
+                    <cell>18,8</cell>
+                </row>
+                <row>
+                    <cell>Siegellack . . . . .</cell>
+                    <cell>2,85</cell>
+                    <cell>35,2</cell>
+                </row>
+                <row>
+                    <cell>Wachs . . . . . . .</cell>
+                    <cell>4,7</cell>
+                    <cell>2,3</cell>
+                </row>
+                <row>
+                    <cell>Kolophonium . . . .</cell>
+                    <cell>4,75</cell>
+                    <cell>16,4</cell>
+                </row>
+            </tabular>
+        </table>
+        <!-- page 946 (PDF 170) -->
+        <p>
+            Die Platten aus Siegellack, Wachs, Kolophonium und Paraffin wurden durch Gießen der geschmolzenen Substanz auf (erwärmtes) Quecksilber erhalten.
+        </p>
+        <p>
+            Vergleicht man die Intensität der lichtelektrischen Ströme für die drei Ebonitplatten, so sieht man, daß deren lichtelektrische Empfindlichkeit verschieden, jedoch von derselben Größenordnung ist. Der Widerstand kann nach den Beobachtungen an den Platten verschiedener Dicke für die Intensität der Ströme nicht wesentlich in Betracht kommen.<!-- Original: footnote 1, page 946 --><fn xml:id="reiger-1905-fn-946-1">l. c. p. 17.</fn>
+        </p>
+        <p>
+            Die lichtelektrischen Ströme bei Paraffin waren äußerst schwach. Bei Verwendung sehr viel größerer Lichtintensität konnten jedoch Ströme von <m>1\,.\,10^{-13}</m> Amp. erzielt werden. Bei der Intensität der lichtelektrischen Ströme dürfte der Widerstand der Paraffinplatte eine wesentliche Rolle spielen.
+        </p>
+        <p>
+            <em>Die Versuche haben gezeigt, daß die lichtelektrische Zerstreuung bei den Isolatoren in derselben Weise wie bei den Metallen auftritt. Die Erscheinungen unterscheiden sich für verschiedene Substanzen nur durch die Intensität der Ströme. Die Intensität der lichtelektrischen Ströme wurde für Isolatoren kleiner gefunden als für Kohle (und auch Aluminium).</em><!-- Original: footnote 2, page 946 --><fn xml:id="reiger-1905-fn-946-2">Ein Vergleich mit anderen Metallen wurde nicht durchgeführt, und die Versuche von anderen Beobachtern lassen sich zum Vergleich schwer heranziehen, da die Intensität der ultravioletten Strahlungsquellen bei verschiedenen Beobachtern verschieden war. Es dürfte jedoch die lichtelektrische Empfindlichkeit von Ebonit der Empfindlichkeit einzelner Metalle wenig nachstehen.</fn> <em>Der Unterschied rührt nicht von dem Widerstand der Isolatorplatten her, da der Spannungsabfall längs der Isolatorplatte vernachlässigt werden kann, wenn die Dicke der Isolatorschicht klein ist.</em>
+        </p>
+        <p>
+            <em>Nach den Versuchen von P. Lenard</em><!-- Original: footnote 3, page 946 --><fn xml:id="reiger-1905-fn-946-3">P. Lenard, <pubtitle>Ann. d. Phys.</pubtitle> 2. p. 359. 1900.</fn> <em>entspricht die Zerstreuung an Metallen Kathodenstrahlen, die von dem Metall ausgehen und in nächster Nähe desselben absorbiert werden. Dasselbe trifft auch für Isolatoren zu, da im Vakuum unter dem Einfluß von ultraviolettem Licht von einer negativ geladenen Isolatorplatte ebenfalls Kathodenstrahlen ausgehen.</em><!-- Original: footnote 4, page 946 --><fn xml:id="reiger-1905-fn-946-4">l. c. p. 120 ff.</fn>
+        </p>
+        <!-- The place and date are letter-spaced on the page ("Erlangen" more widely); set as plain text. -->
+        <p>
+            Erlangen, Physikalisches Institut, Juni 1905.
+        </p>
+        <p>
+            (Eingegangen 3. Juli 1905.)
+        </p>
+    </section>
 </chapter>
