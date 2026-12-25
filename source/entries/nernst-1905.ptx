@@ -2,9 +2,41 @@
 <!-- Original: 15. Zur Bestimmung der Gefrierpunkte verdünnter Lösungen (Antwort an Hrn. Meyer-Wildermann) -->
 <chapter xml:id="nernst-1905" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Zur Bestimmung der Gefrierpunkte verdünnter Lösungen (Antwort an Hrn. Meyer-Wildermann)</title>
+    <!-- Byline as printed: "von W. Nernst und H. Hausrath." -->
     <author>W. Nernst</author>
     <author>H. Hausrath</author>
+
+    <!-- page 1018 (PDF 242) -->
+    <!-- Letter-spaced names (Nernst, Abegg, Hausrath, Meyer-Wildermann, Wildermann, Raoult) are set as plain text. -->
     <p>
-        Not yet transcribed (printed pages 1018-1020).
+        Im Jahre 1894 hat der eine von uns<!-- Original: footnote 1, page 1018 --><fn xml:id="nernst-1905-fn-nernst-abegg">W. Nernst u. R. Abegg, <pubtitle>Zeitschr. f. physik. Chem.</pubtitle> 15. p. 681. 1894.</fn> eine Theorie über die Einstellung des Gefrierpunktes verdünnter Lösungen entwickelt, durch welche gewisse Fehlerquellen, die den meisten älteren Bestimmungen anhafteten, aufgedeckt wurden und eine sichere Bestimmung von Gefrierpunkten verdünnter Lösungen wohl erst möglich wurde. Die insbesondere von Abegg<!-- Original: footnote 2, page 1018 --><fn xml:id="nernst-1905-fn-abegg">R. Abegg, <pubtitle>Zeitschr. f. physik. Chem.</pubtitle> 20. p. 220<ndash/>221. 1896.</fn> ausgeführten Versuche, welche die Theorie vollkommen bestätigten, wurden später von Hausrath<!-- Original: footnote 3, page 1018 --><fn xml:id="nernst-1905-fn-hausrath">H. Hausrath, <pubtitle>Ann. d. Phys.</pubtitle> 9. p. 522. 1902.<!-- XREF: Annalen der Physik, 4. Folge, Band 9, not in this book --></fn> mit gleichem Ergebnis unter Anwendung von Thermoelementen wiederholt, welche die Schmelz- und Gefriergeschwindigkeit in nächster Nähe des Gleichgewichtes zu messen erlaubten. In einer seiner Arbeit vorangeschickten Übersicht über die bis dahin angewandten Methoden wurde der inzwischen von Hrn. Meyer-Wildermann<!-- Original: footnote 4, page 1018 --><fn xml:id="nernst-1905-fn-meyer-wildermann-zs">Meyer-Wildermann, <pubtitle>Zeitschr. f. physik. Chem.</pubtitle> 30. p. 359. 1899; 32. p. 288. 1900.</fn> gemachte Anspruch, erst die richtige, von der Nernstschen<!-- "Nernst-" / "schen" broken at the line end; joined like "Nernstsche" on page 1020. --> abweichende theoretische Grundlage für einwandsfreie Gefrierpunktsbestimmungen gegeben zu haben, und seine Kritik der Nernst-Abeggschen Messungen zurückgewiesen.
     </p>
+    <p>
+        Auf diesen Gegenstand kommt Hr. Meyer-Wildermann in einer kürzlich in diesen <pubtitle>Annalen</pubtitle> erschienenen Notiz<!-- Original: footnote 5, page 1018 --><fn xml:id="nernst-1905-fn-meyer-wildermann-ann">Meyer-Wildermann, <pubtitle>Ann. d. Phys.</pubtitle> 16. p. 410. 1905.<!-- XREF: Annalen der Physik, 4. Folge, Band 16, not in this book --></fn> zurück. Da dieselbe durchaus nichts Neues erbringt, sondern rein polemischen Charakters ist, so glauben wir uns in der Erwiderung der Angriffe, deren Form wir durchaus dem Urteil des Lesers überlassen möchten, möglichst kurz fassen zu sollen.
+    </p>
+
+    <!-- page 1019 (PDF 243) -->
+    <p>
+        Hr. Meyer-Wildermann schreibt mit Beziehung auf eine Bemerkung des einen von uns<!-- Original: footnote 1, page 1019 --><fn xml:id="nernst-1905-fn-hausrath-525">H. Hausrath, l. c. p. 525.</fn>, wonach die Geschwindigkeitskonstante für den Schmelz- und Gefrierprozeß als die gleiche angenommen wurde: <q>Es ist natürlich leicht für Hrn. Hausrath, uns jetzt mitzuteilen, daß auch Nernst seine Gleichung für beide Reaktionen, Eisschmelzen und Eisausscheidung, anwandte und nur die (unberechtigte) Annahme machte, daß beide Reaktionen dieselbe Konstante besitzen</q>; er behauptet ferner: <q>Mit keinem einzigen Wort wird von Nernst und Abegg weder im theoretischen, noch im experimentellen Teile Eisausscheidung erwähnt.</q>
+    </p>
+    <p>
+        Dem gegenüber ist zu bemerken, daß die von Nernst gegebene Gleichung (l. c. p. 682)
+        <!-- Original: equation (1) -->
+        <md>
+            <mrow xml:id="nernst-1905-eq-1" number="yes">dt = K(T_0 - t)\, dz,</mrow>
+        </md>
+        wie es ja ganz selbstverständlich ist, in der Nähe des Gleichgewichtes, wenn überhaupt, offenbar auf beide entgegengesetzte Reaktionen anwendbar sein muß. Zum Überfluß heißt es aber in den einleitenden Bemerkungen zur Begründung obiger Gleichung: <q>Dann wird sich <m>t</m> in dem Sinne ändern, daß es sich <m>T_0</m> nähert, indem entweder festes Lösungsmittel schmilzt oder ausfriert und die damit verbundene Absorption oder Entwickelung von Wärme die Temperatur der Flüssigkeit erniedrigt oder erhöht, je nachdem <m>t</m> über oder unter <m>T_0</m> liegt.</q>
+    </p>
+    <p>
+        Wenn Hr. Meyer-Wildermann ferner bemerkt: <q>Es ist mir unverständlich, wie Hr. Hausrath jetzt wissen kann, was Hr. Nernst 8 Jahre zurückdachte, aber nicht mitteilte, und wie er über Experimente über Eisausscheidung jetzt berichten kann, die 8 Jahre zurück von Hrn. Abegg ausgeführt werden sollten, die zur Zeit aber von Hrn. Abegg nirgends erwähnt wurden</q>, so ist hiergegen wiederum zu bemerken, daß in der erwähnten Arbeit von Nernst und Abegg ausführlich Versuche mitgeteilt wurden, bei denen das Gleichgewicht bald von der einen, bald von der anderen Seite erreicht wurde p. 689 und 690)<!-- As printed: no opening parenthesis before "p. 689". -->, bei denen es sich also bald um Abscheidung, bald um Auflösung von Eis handelte.
+    </p>
+    <p>
+        Angesichts der obigen Zitate können wir uns nur fragen,
+        <!-- page 1020 (PDF 244) -->
+        ob denn Hr. Wildermann die Arbeit von Nernst und Abegg, gegen die er sich wendet, überhaupt ernstlich gelesen hat. Unter solchen Umständen sehen wir auch keine Veranlassung, hier auf die oben erwähnte Arbeit von Hrn. Wildermann einzugehen, deren Titel (wörtlich) lautet: <q>Über die Geschwindigkeit der Reaktion vor vollständigem Gleichgewichte und vor dem Übergangspunkte. Der wahre Sinn des Gesetzes des chemischen Gleichgewichtes heterogener Systeme. Das Gesetz der chemischen Reaktionsgeschwindigkeit in heterogenen Systemen etc.</q>, zumal diese Arbeit, soweit wir sehen, völlig ohne Einfluß auf unsere Anschauungen über die darin behandelten Fragen geblieben ist. Wir lehnen es daher auch ab, um die Fortsetzung einer offenbar zwecklosen und unfruchtbaren Polemik zu vermeiden, auf die sonstigen Einwände des Hrn. Meyer-Wildermann gegen die Zulässigkeit der Formel <xref ref="nernst-1905-eq-1" text="custom">(1)</xref> wie auch gegen Hausraths Versuche und Methoden einzugehen. Dies können wir um so mehr, als auch Raoult<!-- Original: footnote 1, page 1020 --><fn xml:id="nernst-1905-fn-raoult">F. M. Raoult, <pubtitle>Zeitschr. f. physik. Chem.</pubtitle> 27. p. 633. 1898.</fn>, der berufene Altmeister der Kryoskopie, seine letzte Arbeit über diesen Gegenstand der Ausarbeitung einer neuen, sinnreichen<!-- A speck before "sinn-" on the page, read as dirt. --> Methode widmete zu dem von ihm ausführlich dargelegten Zweck, eine sichere Einhaltung der durch die Nernstsche Theorie vorgezeichneten Versuchsbedingungen zu ermöglichen. Andererseits hat das von Hrn. Meyer-Wildermann bemängelte Meßprinzip, wie die Versuche von Hausrath zeigen, eine Ausdehnung kryoskopischer Untersuchungen auf mindestens die zehnfachen der bisher erreichten Verdünnungen gebracht.
+    </p>
+    <p>
+        (Eingegangen 22. Juli 1905.)
+    </p>
+    <!-- The printer's imprint below the article, "Druck von Metzger & Wittig in Leipzig.", closes the Heft and is left out. -->
 </chapter>
