@@ -2,8 +2,523 @@
 <!-- Original: 8. Über die Reflexion der Kathodenstrahlen an dünnen Metallblättchen. Nach Versuchen von S. Williams mitgeteilt -->
 <chapter xml:id="warburg-1905" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Reflexion der Kathodenstrahlen an dünnen Metallblättchen. Nach Versuchen von S. Williams mitgeteilt</title>
+    <!-- Byline as printed, continuing the heading: "von E. Warburg." The running head of the even pages reads "S. Williams u. E. Warburg." -->
     <author>E. Warburg</author>
-    <p>
-        Not yet transcribed (printed pages 977-985).
-    </p>
+
+    <!-- page 977 (PDF 201) -->
+    <!-- Centred under the heading, in small type; a chapter allows no subtitle, so it is a paragraph, in an introduction since sections follow. -->
+    <introduction>
+        <p>
+            (Der Berl. Akad. vorgelegt am 27. April 1905.)
+        </p>
+    </introduction>
+    <!-- Names letter-spaced on the page (Thomson, Williams, Dewar, Töpler, Martens, Leithäuser, Starke, Austin, Gehrcke, Warburg) are set as plain text. -->
+
+    <!-- Original: § 1. -->
+    <section xml:id="warburg-1905-sec-1">
+        <title/>
+        <p>
+            Von der Stelle, an welcher die Oberfläche eines Körpers von Kathodenstrahlen getroffen wird, gehen nach allen Richtungen hin Kathodenstrahlen aus. Dieses Phänomen, welches als Reflexion der Kathodenstrahlen bezeichnet wird, kann man sich wohl am einfachsten so vorstellen, daß die Elektronen, nachdem sie teils mehr teils weniger tief in den Körper eingedrungen sind, von den Körpermolekülen zurückgeworfen werden.<!-- Original: footnote 1, page 977 --><fn xml:id="warburg-1905-fn-warburg-1904">E. Warburg, <pubtitle>Verh. der Deutsch. Physik. Ges.</pubtitle> 1904. p. 9.</fn> Hr. J. J. Thomson<!-- Original: footnote 2, page 977 --><fn xml:id="warburg-1905-fn-thomson">J. J. Thomson, <pubtitle>Conduction of electricity through gases</pubtitle> p. 509. Cambridge 1903.</fn> nimmt hingegen an, daß der größte Teil der reflektierten Strahlen aus Elektronen gebildet wird, welche durch den Stoß der auffallenden Elektronen aus den Körpermolekülen frei gemacht werden.
+        </p>
+        <p>
+            Wie dem auch sein mag, so ist es jedenfalls von Interesse, zu untersuchen, wie dick die an der Oberfläche liegende Schicht ist, in welcher der Vorgang der Reflexion sich abspielt. Darüber haben Versuche des Hrn. Williams über die Reflexion der Kathodenstrahlen an dünnen Metallblättchen einigen Aufschluß gegeben, Versuche, über welche hier zu berichten ich mir erlaube.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="warburg-1905-sec-2">
+        <title/>
+        <p>
+            <xref ref="warburg-1905-fig-1" text="custom">Fig. 1</xref> zeigt den benutzten Apparat. <m>K_{\mathrm{I}}</m>, <m>K_{\mathrm{II}}</m> sind zwei gleiche zur Erde abgeleitete Aluminiumkathoden, <m>r_{\mathrm{I}}</m>, <m>r_{\mathrm{II}}</m> zwei Reflektoren, die als Anoden dienen, <m>r_{\mathrm{I}}</m> eine dicke Platte, <m>r_{\mathrm{II}}</m> ein dünnes Blättchen aus demselben Metall. Die einfallenden Kathodenstrahlen sind, was wichtig ist, senkrecht zur Reflektoroberfläche gerichtet. Die von <m>r_{\mathrm{I}}</m> und <m>r_{\mathrm{II}}</m> reflektierten Strahlen passieren je zwei Diaphragmen <m>s_{\mathrm{I}}</m>, <m>s_{\mathrm{I}}'</m> und <m>s_{\mathrm{II}}</m>, <m>s_{\mathrm{II}}'</m>, 1 mm lang, 6 mm breit, so daß auf dem Fluoreszenzschirm <m>S</m>
+            <!-- page 978 (PDF 202) -->
+            zwei helle Flecke <m>f_{\mathrm{I}}</m>, <m>f_{\mathrm{II}}</m> entstehen, deren einer von <m>r_{\mathrm{I}}</m>, deren anderer von <m>r_{\mathrm{II}}</m> herrührt. Sofern der Apparat um die Achse <m>AA'</m> symmetrisch ist, kann man aus der relativen Helligkeit von <m>f_{\mathrm{I}}</m> und <m>f_{\mathrm{II}}</m> die relativen Reflexionskoeffizienten von <m>r_{\mathrm{I}}</m> und <m>r_{\mathrm{II}}</m> ermitteln. Hierbei ist vorausgesetzt, daß die Stromstärken, mithin auch die Kathodenstrahlen, in I und II die gleiche Intensität besitzen. Reflektiert nun <m>r_{\mathrm{II}}</m> stärker als <m>r_{\mathrm{I}}</m>, so gelangen in II mehr reflektierte Kathodenstrahlen als in I, wodurch vermöge der ionisierenden Wirkung der Strahlen der Strom in II stärker als in I wird. Dies ist z. B. der Fall, wenn <m>r_{\mathrm{II}}</m> eine Kupferplatte, <m>r_{\mathrm{I}}</m> eine Aluminiumplatte ist, und wird durch das Galvanometer <m>G</m> erkannt, durch welches man mittels des Schlüssels <m>X</m> sukzessive den von <m>K_{\mathrm{I}}</m> und <m>K_{\mathrm{II}}</m> kommen<!-- page 979 (PDF 203) -->den Strom hindurchschickt. Dabei geht der Strom immer gleichzeitig durch I und II über gleiche Widerstände zur Erde.
+        </p>
+        <!-- Fig. 1 is set on page 978 (PDF 202) across the type area, between "in I und II die gleiche" and "Intensität besitzen." -->
+        <!-- Original: Fig. 1. (no caption; the figure carries a printed key, transcribed in the description) -->
+        <figure xml:id="warburg-1905-fig-1">
+            <caption/>
+            <image source="warburg-1905-figure-1" width="70%">
+                <description>
+                    <p>A drawing of the apparatus. In the middle stands a glass vessel shaped like an inverted Y: from a central neck, with the anode lead <m>A</m> at its top and the ground joint <m>Q</m> below it, two arms I (left) and II (right) slope down and outwards, each ending in a side tube that holds an aluminium cathode, <m>K_{\mathrm{I}}</m> and <m>K_{\mathrm{II}}</m>; a side tube labelled Pumpe leaves the neck to the left. Where the arms meet, the two reflectors <m>r_{\mathrm{I}}</m> and <m>r_{\mathrm{II}}</m> sit at the end of the anode rod <m>A'</m>, facing the cathodes; the stops <m>b_{\mathrm{I}}</m>, <m>b_{\mathrm{II}}</m> are marked in the arms and the slits <m>s_{\mathrm{I}}</m>, <m>s_{\mathrm{II}}</m> just below the reflectors. Under the vessel a long rectangular tube runs down into a box <m>B</m>, with the second slits <m>s_{\mathrm{I}}'</m>, <m>s_{\mathrm{II}}'</m> near its top and the screen <m>S</m>, with the fluorescent spots <m>f_{\mathrm{I}}</m>, <m>f_{\mathrm{II}}</m>, and the closing plate <m>W</m> at its bottom, below which is the lens <m>L</m>. On either side of the tube stand the magnetizing coils <m>C_{\mathrm{I}}</m> and <m>C_{\mathrm{II}}</m>, drawn as rectangles with vertical windings. Below the lens is the photometer <m>P</m>, a vertical tube with prisms, with the incandescent lamp <m>g</m> and the prism <m>p</m> at its top and a resistance <m>R</m> in the lamp's leads. At the upper left are the galvanometer <m>G</m> with a resistance <m>R</m>, the key <m>X</m> with a second resistance <m>R</m>, and earth leads <m>E</m>; at the upper right the influence machine <m>M</m> (with its poles marked <m>-</m> and <m>+</m>), the condenser <m>H</m>, the electrometer <m>D</m> and further earth leads <m>E</m>.</p>
+                    <p>The printed key, in two columns: <m>B</m> = Kasten. <m>C_{\mathrm{I}}\, C_{\mathrm{II}}</m> = Spulen. W = Abschlußplatte. <m>P</m> = Photometer. <m>p</m> = Prisma. <m>S</m> = Schirm. <m>f_{\mathrm{I}}\, f_{\mathrm{II}}</m> = Fluoreszenzfläche. <m>g</m> = Glühlampe. <m>E</m> = Zur Erde. <m>X</m> = Schlüssel. <m>R</m> = Widerstand. <m>D</m> = Elektrometer. <m>G</m> = Galvameter. <m>M</m> = Influenzmaschine. <m>K_{\mathrm{I}}\, K_{\mathrm{II}}</m> = Kathoden. <m>A\, A'</m> = Anode. <m>r_{\mathrm{I}}\, r_{\mathrm{II}}</m> = Reflektoren. <m>S_{\mathrm{I}}\, S_{\mathrm{II}}\, S_{\mathrm{I}}'\, S_{\mathrm{II}}'</m> = Spalte. <m>b_{\mathrm{I}}\, b_{\mathrm{II}}</m> = Blende. <m>L</m> = Linse. <m>H</m> = Kondensator. <m>Q</m> = Schliff.</p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Die genannte Fehlerquelle wurde praktisch dadurch beseitigt, daß man bei <m>b_1</m> und <m>b_2</m> Schirme mit schmalen Spalten einsetzte, so daß die durch <m>s_{\mathrm{I}}</m>, <m>s_{\mathrm{I}}'</m> und <m>s_{\mathrm{II}}</m>, <m>s_{\mathrm{II}}'</m> gelangenden Strahlen von den Projektionen der 1 mm langen, 15 mm breiten Spalte in <m>b_{\mathrm{I}}</m> und <m>b_{\mathrm{II}}</m> auf die bezüglichen Reflektoren <m>r_{\mathrm{I}}</m> und <m>r_{\mathrm{II}}</m> herkamen. Dies beeinträchtigte die Helligkeit der Flecke <m>f_{\mathrm{I}}</m> und <m>f_{\mathrm{II}}</m> nicht wesentlich, während der größte Teil der reflektierten Kathodenstrahlen von den Röhren I und II abgehalten war. Man eliminierte jede weitere Unsymmetrie, indem man die Beobachtung nach Umlegung der Reflektoren <m>r_{\mathrm{I}}</m> und <m>r_{\mathrm{II}}</m> um 180<degree/> mittels des Schliffes <m>Q</m> wiederholte.
+            <!-- As printed (zoomed at 600 dpi): "b_1 und b_2" with arabic subscripts here, "b_I und b_II" with Roman ones two lines below. -->
+        </p>
+        <p>
+            Der gewünschte Grad der Luftverdünnung wurde, nach Vorpumpen mit einer Sprengelpumpe, nach Dewar<!-- Original: footnote 1, page 979 --><fn xml:id="warburg-1905-fn-dewar">J. Dewar, <pubtitle>Compt. rend.</pubtitle> 139. p. 261. 1904.</fn> durch einen Behälter mit Kokusnußkohle in einem Bade von flüssiger Luft leicht und bequem hergestellt.
+        </p>
+        <p>
+            Zur Erzeugung der auffallenden homogenen Kathodenstrahlen diente eine 20 plattige Töplersche Influenzmaschine.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="warburg-1905-sec-3">
+        <title/>
+        <p>
+            War nun <m>r_{\mathrm{I}}</m> eine dicke Aluminiumplatte, <m>r_{\mathrm{II}}</m> ein 0,53 μ dickes Aluminiumblättchen, so bemerkte bei 20000-Voltstrahlen<!-- Original: footnote 2, page 979 --><fn xml:id="warburg-1905-fn-potential">Potentialdifferenz zwischen Anode und Kathode gleich 20000 Volt.</fn> schon das bloße Auge, daß <m>f_{\mathrm{I}}</m> heller war als <m>f_{\mathrm{II}}</m>, daß also das dünne Blättchen weniger als die dicke Platte reflektierte. Da aber homogene Kathodenstrahlen bei der Reflexion unhomogen werden<!-- Original: footnote 3, page 979 --><fn xml:id="warburg-1905-fn-gehrcke">E. Gehrcke, <pubtitle>Sitzungsber. d. k. Akad. d. Wissensch. zu Berlin.</pubtitle> 1901. p. 461.</fn>, so nahm man die photometrischen Messungen an den magnetischen Spektren der reflektierten Strahlen vor. Die Spektren wurden hervorgebracht durch die Wirkung der Magnetisierungsspulen <m>C_{\mathrm{I}}</m> und <m>C_{\mathrm{II}}</m> und waren ungefähr dreimal so lang, wie die 5 mm langen unabgelenkten Flecke <m>f</m>. Die Methode der Messungen war folgende. Die Spektren I und II (<xref ref="warburg-1905-fig-2" text="custom">Fig. 2</xref>) wurden je in drei 5 mm lange Bezirke 1, 2, 3 geteilt und 1. <m>\mathrm{I}_1</m> mit <m>\mathrm{I}_2</m> und <m>\mathrm{I}_3</m>, 2. <m>\mathrm{I}_1</m> mit <m>\mathrm{II}_1</m>, <m>\mathrm{I}_2</m> mit <m>\mathrm{II}_2</m>, <m>\mathrm{I}_3</m> mit <m>\mathrm{II}_3</m> durch
+            <!-- page 980 (PDF 204) -->
+            ein Martenssches Photometer<!-- Original: footnote 1, page 980 --><fn xml:id="warburg-1905-fn-martens">F. F. Martens, <pubtitle>Physik. Zeitschr.</pubtitle> 1. p. 299. 1900.</fn> verglichen. Als Vergleichslichtquelle diente im allgemeinen eine Glühlampe; nur bei niedrigeren Potentialen, bei welchen die Kathoden I und II zugleich miteinander betrieben werden konnten, geschahen die Vergleichungen unter 2. direkt.
+        </p>
+        <!-- Fig. 2 is set on page 979 (PDF 203) at the right of the lines "werden3), so nahm man die photo-" to "unabgelenkten Flecke f. Die Methode". -->
+        <!-- Original: Fig. 2. (no caption) -->
+        <figure xml:id="warburg-1905-fig-2">
+            <caption/>
+            <image source="warburg-1905-figure-2" width="20%">
+                <description><p>Two tall rectangles side by side, headed I. and II., each divided by horizontal lines into three equal boxes numbered from the bottom 1, 2, 3: the two spectra, each cut into the three regions (Bezirke) 1, 2, 3.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="warburg-1905-sec-4">
+        <title/>
+        <p>
+            Es handelt sich darum, aus diesen Messungen die Stromdichte in den verschiedenen Bezirken der Spektren zu bestimmen, indem die Stromdichte in <m>\mathrm{I}_1 = 1</m> gesetzt wird. Bezeichnet man nun durch <m>H</m>, <m>H'</m> die Helligkeiten zweier durch Kathodenstrahlen auf demselben Schirm erzeugten Fluoreszenzflecke, durch <m>i</m> und <m>i'</m> die Stromdichte der beiden Bündel, durch <m>V</m> und <m>V'</m> deren Potentiale, so ist nach Leithäuser für die hier vorkommenden Potentiale
+            <md>
+                \frac{H'}{H} = \frac{i'}{i} \cdot \frac{F(V')}{F(V)},
+            </md>
+            wo die Werte der Funktion <m>F</m> aus den Leithäuserschen Messungen<!-- Original: footnote 2, page 980 --><fn xml:id="warburg-1905-fn-leithaeuser">G. E. Leithäuser, <pubtitle>Ann. d. Phys.</pubtitle> 15. p. 296. 1904.</fn> zu entnehmen sind. Also
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="warburg-1905-eq-1" number="yes">\frac{i'}{i} = \frac{H'}{H} \cdot \frac{F(V)}{F(V')}.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Potentiale der mit gleichen arabischen Ziffern bezeichneten Bezirke in beiden Spektren sind gleich, die mittleren Potentiale verschieden stark abgelenkter Bezirke verhalten sich umgekehrt wie die Quadrate der Ablenkungen. Die Ablenkung <m>z</m> eines Bezirkes wurde der Ablenkung seines Mittelpunktes, das Potential der Bezirke <m>\mathrm{I}_1</m> und <m>\mathrm{II}_1</m> <mdash/> nicht ganz genau <mdash/> der Potentialdifferenz der Elektroden gleich gesetzt.
+        </p>
+        <p>
+            Man mache
+            <!-- Original: (2). The subscript of k is "m 1", as in k_21, k_31 of (3); the 1 is small and set a little apart from the m. No punctuation follows on the page. -->
+            <md>
+                <mrow xml:id="warburg-1905-eq-2" number="yes">\frac{i_{\mathrm{II},m}}{i_{\mathrm{I},m}} = n_m, \qquad \frac{i_{\mathrm{I},m}}{i_{\mathrm{I},1}} = k_{m1}</mrow>
+            </md>
+            und bezeichne durch <m>J_{\mathrm{I}}</m> und <m>J_{\mathrm{II}}</m> die Integralwerte der die beiden Spektren erzeugenden Ströme, welche sich <mdash/> sofern die mehr als 3 abgelenkten Strahlen zu vernachlässigen sind <mdash/> wie die Reflexionskoeffizienten <m>r_{\mathrm{I}}</m> und <m>r_{\mathrm{II}}</m> verhalten.
+            <!-- page 981 (PDF 205) -->
+            Dann ist, indem der Flächeninhalt der einzelnen Bezirke gleich 1 und die Stromdichte im Bezirk <m>\mathrm{I}_1</m> gleich 1 gesetzt wird,
+            <!-- Original: (3). The small subscript digits 2 and 3 of k_21, k_31 are cut alike in this scan (conventions); read as 2 and 3 by the pairing with n_2, n_3 and by the numerical example of § 5. -->
+            <md>
+                <mrow xml:id="warburg-1905-eq-3" number="yes">\frac{J_{\mathrm{II}}}{J_{\mathrm{I}}} = \frac{r_{\mathrm{II}}}{r_{\mathrm{I}}} = \frac{n_1 + n_2 \cdot k_{21} + n_3 \cdot k_{31}}{1 + k_{21} + k_{31}}.</mrow>
+            </md>
+            Die <m>i</m> werden nach <xref ref="warburg-1905-eq-1" text="custom">(1)</xref>, die <m>n</m> und <m>k</m> nach <xref ref="warburg-1905-eq-2" text="custom">(2)</xref> berechnet.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="warburg-1905-sec-5">
+        <title/>
+        <p>
+            Zur Prüfung der Methode wurde die Reflexion von 16500-Voltstrahlen an dicken Platten aus Kupfer (I) und Aluminium (II) verglichen. Die Ergebnisse waren folgende:
+        </p>
+        <!-- On the page a brace closes the rows F(V) and H_I on the right and is followed by "daraus" and the two values of k beside the table; they follow it here. -->
+        <tabular halign="center">
+            <col halign="left"/>
+            <col/>
+            <col/>
+            <col/>
+            <row>
+                <cell>Bezirk</cell>
+                <cell>1</cell>
+                <cell>2</cell>
+                <cell>3</cell>
+            </row>
+            <row>
+                <cell><m>z</m> cm</cell>
+                <cell>1,7</cell>
+                <cell>2,2</cell>
+                <cell>2,7</cell>
+            </row>
+            <row>
+                <cell><m>V</m></cell>
+                <cell>16500</cell>
+                <cell>9850</cell>
+                <cell>6550</cell>
+            </row>
+            <row>
+                <cell><m>F(V)</m></cell>
+                <cell>182,6</cell>
+                <cell>110,1</cell>
+                <cell>56,4</cell>
+            </row>
+            <row>
+                <cell><m>H_{\mathrm{I}}</m></cell>
+                <cell>0,601</cell>
+                <cell>0,178</cell>
+                <cell>0,044</cell>
+            </row>
+            <row>
+                <cell><m>n</m></cell>
+                <cell>0,518</cell>
+                <cell>0,616</cell>
+                <cell>0,787</cell>
+            </row>
+        </tabular>
+        <p>
+            daraus
+            <md>
+                <mrow>k_{21} \amp = \frac{0{,}178}{0{,}601} \cdot \frac{182{,}6}{110{,}1} = 0{,}518</mrow>
+                <mrow>k_{31} \amp = \frac{0{,}044}{0{,}601} \cdot \frac{182{,}6}{56{,}4} = 0{,}237</mrow>
+            </md>
+            <!-- The page sets "(§ 4)" inside the display, after its last line; it refers to § 4 (warburg-1905-sec-4), the section of equation (3). -->
+            <md>
+                <mrow>\frac{J_{\mathrm{II}}}{J_{\mathrm{I}}} \amp = \frac{0{,}518 + 0{,}616 \cdot 0{,}518 + 0{,}787 \cdot 0{,}237}{1 + 0{,}518 + 0{,}237} = \frac{1{,}006}{1{,}728} = 0{,}58</mrow>
+                <mrow>\amp = \frac{r\ \text{Aluminium}}{r\ \text{Kupfer}} \quad (\S\ 4).</mrow>
+            </md>
+        </p>
+        <p>
+            Nach Hrn. Starke<!-- Original: footnote 1, page 981 --><fn xml:id="warburg-1905-fn-starke">H. Starke, <pubtitle>Ann. d. Phys.</pubtitle> 3. p. 95. 1900; L. Austin u. H. Starke, <pubtitle>Verhandl. d. Deutsch. Physik. Gesellsch.</pubtitle> 1902. p. 124.</fn> ist dieses Verhältnis vom Potential der einfallenden Strahlen unabhängig und gleich <m>\frac{25}{45} = 0{,}56</m>, eine befriedigende Übereinstimmung, wenn man bedenkt, daß die Fehler der obigen Messungen auf 6 Proz. zu veranschlagen sind.
+            <!-- The small fraction is worn: the second digit of its numerator could be 5 or 6 on the image; read 25, which gives the printed 0,56. -->
+        </p>
+        <p>
+            Man bemerkt, daß die <m>n</m>-Werte steigen, wenn man zu größeren Ablenkungen fortschreitet; d. h. daß die starke Reflexion des Kupfers besonders die schnelleren, weniger ablenkbaren Strahlen betrifft. <xref ref="warburg-1905-kurve-1" text="custom">Kurve 1</xref> enthält die graphische Darstellung, <m>z_0</m> ist das <m>z</m> des ersten Bezirkes.
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="warburg-1905-sec-6">
+        <title/>
+        <p>
+            Hierunter folgen die Ergebnisse der Versuche mit dünnen Aluminiumblättchen. Der nach Hrn. Starke vom Potential der auffallenden Strahlen unabhängige Reflexionskoeffizient für eine dicke Aluminiumplatte wurde gleich 1 gesetzt. <m>r</m> bedeutet also den Reflexionskoeffizienten des Aluminiumblättchens relativ zu dem einer dicken Aluminiumplatte. <m>V_1</m> ist das Potential der auffallenden Strahlen. Die graphische
+            <!-- page 982 (PDF 206) -->
+            Darstellung ist in den <xref first="warburg-1905-kurve-2" last="warburg-1905-kurve-9" text="custom">Kurven 2<ndash/>9</xref> gegeben. Dabei ist die Stromdichte im Bezirk 1 des Reflexionsspektrums einer dicken Aluminiumplatte gleich 10 gesetzt.
+        </p>
+        <!-- The graphs Kurve 1 to 9: each on a grid of 18 by 7 squares; the horizontal axis is z − z_0, numbered 0, 5, 10, 15 (one square per unit); the vertical axis is the current density J (Stromdichte), marked 10 at the fifth line from the bottom (two units per square). -->
+        <!-- Original: Kurve 1. -->
+        <figure xml:id="warburg-1905-kurve-1">
+            <caption>Entladungspotential 16500 Volt.</caption>
+            <image source="warburg-1905-figure-3" width="55%">
+                <description><p>A graph on a square grid. The horizontal axis is labelled with an arrow pointing left and the words Abstand im Spektrum z − z₀, and numbered 0, 5, 10, 15; the vertical axis is labelled J, Stromdichte, with an arrow pointing up, and marked 10. Two broken lines through measured points fall from left to right. The upper one, marked Cu, starts at about 19 at 0, passes about 10 at 5 and about 4.5 at 10, and continues as a dashed line to the axis at about 15. The lower one, marked Al., starts at 10 at 0, passes about 5.7 at 5 and about 3.5 at 10, and continues dashed, crossing the Cu line near 13 and reaching the axis at about 18.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Kurve 2. -->
+        <figure xml:id="warburg-1905-kurve-2">
+            <caption>Entladungspotential 11000 Volt. Blättchendicke = 0,53 μ.</caption>
+            <image source="warburg-1905-figure-4" width="55%">
+                <description><p>A graph on a square grid, the horizontal axis z − z₀ with an arrow pointing right, numbered 0, 5, 10, 15; the vertical axis J with an arrow pointing up, marked 10. One broken line, marked I and II, falls from 10 at 0 to about 3.6 at 5 and about 2.1 at 10, and continues dashed to the axis at about 18.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Kurve 3. -->
+        <figure xml:id="warburg-1905-kurve-3">
+            <caption>Entladungspotential 16500 Volt. Blättchendicke = 0,53 μ.</caption>
+            <image source="warburg-1905-figure-5" width="55%">
+                <description><p>A graph on a square grid, the horizontal axis z − z₀ with an arrow pointing left, numbered 0, 5, 10, 15; the vertical axis J with an arrow pointing up, marked 10. Two broken lines fall from left to right: I from 10 at 0 to about 5 at 5 and about 1.2 at 10; II, below it, from about 6.6 at 0 to about 2.6 at 5 and about 0.6 at 10. Both continue dashed to the axis at about 16.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Kurve 4. -->
+        <figure xml:id="warburg-1905-kurve-4">
+            <caption>Entladungspotential 21800 Volt. Blättchendicke = 0,53 μ.</caption>
+            <image source="warburg-1905-figure-6" width="55%">
+                <description><p>A graph on a square grid, the horizontal axis z − z₀ with an arrow pointing right, numbered 0, 5, 10, 15; the vertical axis J with an arrow pointing up, marked 10. Two broken lines fall from left to right: I from 10 at 0 to about 3.5 at 5 and about 1.2 at 10; II, below it, from about 5.2 at 0 to about 0.9 at 5 and about 0.4 at 10. Both continue dashed to the axis at about 14 and 15.</p></description>
+            </image>
+        </figure>
+        <!-- page 983 (PDF 207) -->
+        <!-- Original: Kurve 5. -->
+        <figure xml:id="warburg-1905-kurve-5">
+            <caption>Entladungspotential 27800 Volt. Blättchendicke = 0,53 μ.</caption>
+            <image source="warburg-1905-figure-7" width="55%">
+                <description><p>A graph on a square grid, the horizontal axis z − z₀ with an arrow pointing right, numbered 0, 5, 10, 15; the vertical axis J with an arrow pointing up, marked 10. Line I falls steeply from 10 at 0 to about 0.8 at 5 and continues dashed to the axis at about 9. Line II, dashed throughout, falls from about 3.4 at 0 to the axis at about 3.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Kurve 6. -->
+        <figure xml:id="warburg-1905-kurve-6">
+            <caption>Entladungspotential 16500 Volt. Blättchendicke = 1,90 μ.</caption>
+            <image source="warburg-1905-figure-8" width="55%">
+                <description><p>A graph on a square grid, the horizontal axis z − z₀ with an arrow pointing left, numbered 0, 5, 10, 15; the vertical axis J with an arrow pointing up, marked 10. One broken line, marked I and II, falls from 10 at 0 to about 5 at 5 and about 3.2 at 10, and continues dashed to the axis at about 18.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Kurve 7. -->
+        <figure xml:id="warburg-1905-kurve-7">
+            <caption>Entladungspotential 21800 Volt. Blättchendicke = 1,90 μ.</caption>
+            <image source="warburg-1905-figure-9" width="55%">
+                <description><p>A graph on a square grid, the horizontal axis z − z₀ with an arrow pointing right, numbered 0, 5, 10, 15; the vertical axis J with an arrow pointing up, marked 10. Two broken lines fall steeply and then flatten: I from 10 at 0 to about 1.5 at 5 and about 1 at 10; II, just below it, from about 8 at 0 to about 1.1 at 5 and about 0.6 at 10. Both continue dashed to the axis at about 16.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Kurve 8. Its caption (21800 Volt, 2,55 μ) is as printed; the table on page 984 gives Kurve 8 as V_1 = 27800 under Blättchendicke 1,9 μ. -->
+        <figure xml:id="warburg-1905-kurve-8">
+            <caption>Entladungspotential 21800 Volt. Blättchendicke = 2,55 μ.</caption>
+            <image source="warburg-1905-figure-10" width="55%">
+                <description><p>A graph on a square grid, the horizontal axis z − z₀ with an arrow pointing right, numbered 0, 5, 10, 15; the vertical axis J with an arrow pointing up, marked 10. Two straight lines fall from left to right: I from 10 at 0 to about 1.5 at 5; II, below it, from about 8.2 at 0 to about 0.7 at 5. Both continue dashed to the axis at about 9 and 7.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Kurve 9. Its caption (2,55 μ) is as printed; the table on page 984 sets Kurve 9 under Blättchendicke 2,44 μ. -->
+        <figure xml:id="warburg-1905-kurve-9">
+            <caption>Entladungspotential 27800 Volt. Blättchendicke = 2,55 μ.</caption>
+            <image source="warburg-1905-figure-11" width="55%">
+                <description><p>A graph on a square grid, the horizontal axis z − z₀ with an arrow pointing right, numbered 0, 5, 10, 15; the vertical axis J with an arrow pointing up, marked 10. Two lines, marked I and II, run almost together from 10 at 0 down to about 1.5 at 5, and continue dashed to the axis at about 10.</p></description>
+            </image>
+        </figure>
+        <!-- page 984 (PDF 208) -->
+        <!-- The whole of page 984 is one table set sideways. It has three blocks side by side, one for each Blättchendicke (0,53 μ; 1,9 μ; 2,44 μ), each block divided into groups headed by V_1, r and the number of the Kurve. The column Bezirk is printed only in the first block; the rows of the other two blocks stand level with its rows (Kurve 6 with Kurve 3, Kurve 7 with Kurve 4, Kurve 8 with Kurve 5; the line "V_1 = 21800, r = 1." of the third block with the heading of Kurve 4, Kurve 9 with Kurve 5). Here the three blocks follow one another. -->
+        <!-- The heading reads "0,53 μ." with a worn last digit that could be 8 on the image; 0,53 as in § 3, § 8 and the captions. -->
+        <tabular halign="center">
+            <col halign="left"/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <row>
+                <cell colspan="5">Blättchendicke 0,53 μ.</cell>
+            </row>
+            <row>
+                <cell colspan="5"><m>V_1 = 11000</m>, <m>r = 0{,}99</m>. <xref ref="warburg-1905-kurve-2" text="custom">Kurve 2</xref>.</cell>
+            </row>
+            <row>
+                <cell>Bezirk</cell>
+                <cell><m>z</m> cm</cell>
+                <cell><m>V</m></cell>
+                <cell><m>n_m</m></cell>
+                <cell><m>k_{m1}</m></cell>
+            </row>
+            <row>
+                <cell>1</cell>
+                <cell>2,3</cell>
+                <cell>11000</cell>
+                <cell>1,021</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>2</cell>
+                <cell>2,8</cell>
+                <cell>7400</cell>
+                <cell>0,958</cell>
+                <cell>0,508</cell>
+            </row>
+            <row>
+                <cell>3</cell>
+                <cell>3,3</cell>
+                <cell>5350</cell>
+                <cell>0,949</cell>
+                <cell>0,318</cell>
+            </row>
+            <row>
+                <cell colspan="5"><m>V_1 = 16500</m>, <m>r = 0{,}60</m>. <xref ref="warburg-1905-kurve-3" text="custom">Kurve 3</xref>.</cell>
+            </row>
+            <row>
+                <cell>1</cell>
+                <cell>2</cell>
+                <cell>16500</cell>
+                <cell>0,656</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>2</cell>
+                <cell>2,5</cell>
+                <cell>10600</cell>
+                <cell>0,517</cell>
+                <cell>0,489</cell>
+            </row>
+            <row>
+                <cell>3</cell>
+                <cell>3</cell>
+                <cell>7850</cell>
+                <cell>0,451</cell>
+                <cell>0,188</cell>
+            </row>
+            <row>
+                <cell colspan="5"><m>V_1 = 21800</m>, <m>r = 0{,}48</m>. <xref ref="warburg-1905-kurve-4" text="custom">Kurve 4</xref>.</cell>
+            </row>
+            <row>
+                <cell>1</cell>
+                <cell>1,8</cell>
+                <cell>21800</cell>
+                <cell>0,518</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>2</cell>
+                <cell>2,3</cell>
+                <cell>13400</cell>
+                <cell>0,274</cell>
+                <cell>0,831</cell>
+            </row>
+            <row>
+                <cell>3</cell>
+                <cell>2,8</cell>
+                <cell>9000</cell>
+                <cell>0,216</cell>
+                <cell>0,142</cell>
+            </row>
+            <row>
+                <cell colspan="5"><m>V_1 = 27800</m>, <m>r = 0{,}30</m>. <xref ref="warburg-1905-kurve-5" text="custom">Kurve 5</xref>.</cell>
+            </row>
+            <row>
+                <cell>1</cell>
+                <cell>1,5</cell>
+                <cell>27800</cell>
+                <cell>0,329</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>2</cell>
+                <cell>2,0</cell>
+                <cell>15600</cell>
+                <cell><mdash/></cell>
+                <cell>0,096</cell>
+            </row>
+            <row>
+                <cell>3</cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+            </row>
+        </tabular>
+        <tabular halign="center">
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <row>
+                <cell colspan="4">Blättchendicke 1,9 μ.</cell>
+            </row>
+            <row>
+                <cell colspan="4"><m>V_1 = 16500</m>, <m>r = 1</m>. <xref ref="warburg-1905-kurve-6" text="custom">Kurve 6</xref>.</cell>
+            </row>
+            <row>
+                <cell><m>z</m></cell>
+                <cell><m>V</m></cell>
+                <cell><m>n_m</m></cell>
+                <cell><m>k_{m1}</m></cell>
+            </row>
+            <row>
+                <cell>2,1</cell>
+                <cell>16500</cell>
+                <cell>1,023</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>2,6</cell>
+                <cell>10800</cell>
+                <cell>0,978</cell>
+                <cell>0,358</cell>
+            </row>
+            <row>
+                <cell>3,1</cell>
+                <cell>7600</cell>
+                <cell>0,934</cell>
+                <cell>0,214</cell>
+            </row>
+            <row>
+                <cell colspan="4"><m>V_1 = 21800</m>, <m>r = 0{,}77</m>. <xref ref="warburg-1905-kurve-7" text="custom">Kurve 7</xref>.</cell>
+            </row>
+            <row>
+                <cell>1,8</cell>
+                <cell>21800</cell>
+                <cell>0,796</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>2,3</cell>
+                <cell>13400</cell>
+                <cell>0,710</cell>
+                <cell>0,151</cell>
+            </row>
+            <row>
+                <cell>2,8</cell>
+                <cell>9000</cell>
+                <cell>0,555</cell>
+                <cell>0,099</cell>
+            </row>
+            <row>
+                <cell colspan="4"><m>V_1 = 27800</m>, <m>r = 0{,}65</m>. <xref ref="warburg-1905-kurve-8" text="custom">Kurve 8</xref>.</cell>
+            </row>
+            <row>
+                <cell>1,5</cell>
+                <cell>27800</cell>
+                <cell>0,671</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>2,0</cell>
+                <cell>15600</cell>
+                <cell>0,510</cell>
+                <cell>0,125</cell>
+            </row>
+            <row>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+            </row>
+        </tabular>
+        <tabular halign="center">
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <row>
+                <cell colspan="4">Blättchendicke 2,44 μ.</cell>
+            </row>
+            <row>
+                <cell colspan="4"><m>V_1 = 21800</m>, <m>r = 1</m>.</cell>
+            </row>
+            <row>
+                <cell colspan="4"><m>V_1 = 27800</m>, <m>r = 0{,}91</m>. <xref ref="warburg-1905-kurve-9" text="custom">Kurve 9</xref>.</cell>
+            </row>
+            <row>
+                <cell><m>z</m></cell>
+                <cell><m>V</m></cell>
+                <cell><m>n_m</m></cell>
+                <cell><m>k_{m1}</m></cell>
+            </row>
+            <row>
+                <cell>1,5</cell>
+                <cell>27800</cell>
+                <cell>0,947</cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>2,0</cell>
+                <cell>15600</cell>
+                <cell>0,756</cell>
+                <cell>0,222</cell>
+            </row>
+            <row>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+            </row>
+        </tabular>
+    </section>
+
+    <!-- page 985 (PDF 209) -->
+    <!-- Original: § 7. -->
+    <section xml:id="warburg-1905-sec-7">
+        <title/>
+        <p>
+            Es wurde noch die Reflexion eines Kupferblättchens (unechtes Blattgold) von der Dicke 0,66 μ mit der Reflexion einer dicken Kupferplatte verglichen. Selbst bei dem Potential 27800 Volt der auffallenden Strahlen konnte kein Unterschied der Helligkeit in den beiden Spektren bemerkt werden.
+            <!-- A speck after "noch" on the page is not a mark of the text. -->
+        </p>
+    </section>
+
+    <!-- Original: § 8. -->
+    <section xml:id="warburg-1905-sec-8">
+        <title/>
+        <p>
+            Aus diesen Messungen kann man folgende Schlüsse ziehen:
+            <ol marker="1.">
+                <li>
+                    <p>
+                        Die Reflexion der Kathodenstrahlen erfolgt an einem dünnen Metallblättchen ebenso wie an einer dicken Platte aus demselben Metall, solange die Geschwindigkeit bez. das Potential der auffallenden Strahlen kleiner ist als ein gewisser Wert, welcher der kritische Potentialwert heißen mag. Überschreitet das Potential der auffallenden Strahlen den kritischen Wert, so nimmt die Reflexion ab, und zwar tritt diese Abnahme im Spektrum der reflektierten Strahlen zuerst bei den mehr abgelenkten Strahlen auf und schreitet bei wachsendem Potential der auffallenden Strahlen zu den weniger abgelenkten im reflektierten Bündel fort. Der kritische Potentialwert hängt ab von der Dicke und von der Natur des Blättchens und beträgt bei Aluminium für Blättchendicken von 0,53 μ, 1,9 μ, 2,44 μ bez. 11000, 16500, 21800 Volt. Für ein Kupferblättchen von der Dicke 0,66 μ ist der kritische Potentialwert größer als 27800 Volt.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Sofern eine möglicherweise vorhandene Verschiedenheit in der Beschaffenheit des Metalles an der Oberfläche und im Innern auf diese Phänomene ohne Einfluß ist, geht aus dem Gesagten hervor, daß die Dicke der an der Oberfläche liegenden Schicht, in welcher die Reflexion sich abspielt, bei Aluminium für 11000-Voltstrahlen 0,53 μ, für 16500-Voltstrahlen 1,9 μ, für 21800-Voltstrahlen 2,44 μ beträgt. Viel dünner ist diese Schicht bei dem dichteren Kupfer, bei welchem sie für 27800-Voltstrahlen dünner als 0,66 μ ist.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <p>
+            Diese Ergebnisse entsprechen im allgemeinen den Vorstellungen, welche ich mir von der Bewegung der Elektronen in wägbaren Körpern l. c.<!-- "l. c." here and below: probably Warburg's paper of footnote 1, page 977 (warburg-1905-fn-warburg-1904). --> gebildet habe. Im einzelnen aber und besonders in quantitativer Beziehung zeigt sich schlechte Übereinstimmung mit den l. c. gegebenen, auf das Verhalten der durchgehenden Strahlen gegründeten Berechnungen, worauf hier nicht näher eingegangen werden soll.
+        </p>
+        <p>
+            (Eingegangen 28. Juli 1905.)
+        </p>
+    </section>
 </chapter>
