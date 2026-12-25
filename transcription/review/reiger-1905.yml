@@ -1,0 +1,18 @@
+entry: reiger-1905
+decisions:
+  - pdf_page: 165
+    where: "§ d, Tabelle 3, row 12 (rötlich-violett), Lichtelektr. Strom"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["8", "3"]
+    note: "On the archive's 400-dpi photograph (zooms r12-photo, r12-digit-photo), row 12 reads 13,1. Its second digit is open on the left with a flat upper bowl, the same shape as the 3 of 10,3 directly above it, of 13,1 in row 4 (r3-r4-photo) and of 0,36 in Tabelle 2 (tab2-photo). The 8s of 12,8 in row 8 (r8-r10-photo) and of 16,8 in Tabelle 2 have two closed round loops. The decision rests on the printed shape alone: no other passage gives plate 12's value. Corrected 18,1 to 13,1, rewrote the table comment, and took out the READING 1 mark and the reader note."
+  - pdf_page: 167
+    where: "§ e heading, last line: \"gesetzt\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed, the heading reads 'gesetzt' (the bold face's z before the final t). The OCR's 'gesetst' is OCR damage, and the sense is the same either way."
+summary: "Two findings. The § e heading word 'gesetzt' already matches the page (rejected). The archive's 400-dpi photograph shows row 12 of Tabelle 3 as 13,1, not 18,1. The entry is corrected and its reader note (READING 1) is removed."
