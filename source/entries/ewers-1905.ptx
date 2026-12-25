@@ -1412,7 +1412,7 @@
                         Gerade so wie früher bei den einatomigen Gasen, übt auch hier eine Temperaturerniedrigung von <m>+18^{\circ}</m> auf <m>-189^{\circ}</m> keinen sehr großen Einfluß auf die Stromcharakteristiken aus, wie z. B. aus <xref ref="ewers-1905-fig-17" text="custom">Fig. 17</xref> für einen Druck von 97 mm Hg ersichtlich ist.
                     </p>
                     <!-- Original: Figs. 16 and 17, page 844, side by side -->
-                    <sidebyside widths="48% 54%" valign="bottom">
+                    <sidebyside widths="45% 51%" valign="bottom">
                         <figure xml:id="ewers-1905-fig-16">
                             <caption>Wasserstoff bei <m>-189^{\circ}</m> (Stromcharakteristiken)</caption>
                             <image source="ewers-1905-figure-16">
