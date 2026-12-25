@@ -2,9 +2,639 @@
 <!-- Original: 4. Über eine an dünnen Isolatorschichten beobachtete Erscheinung -->
 <chapter xml:id="greinacher-1905" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über eine an dünnen Isolatorschichten beobachtete Erscheinung</title>
+    <!-- Byline as printed: "von H. Greinacher und K. Herrmann." -->
     <author>H. Greinacher</author>
     <author>K. Herrmann</author>
-    <p>
-        Not yet transcribed (printed pages 922-934).
-    </p>
+
+    <!-- page 922 (PDF 146) -->
+    <!-- Original: § 1. -->
+    <section xml:id="greinacher-1905-sec-1">
+        <title/>
+        <p>
+            Macht man das Gas zwischen zwei Metallen leitend, so verhalten sich dieselben wie die Pole eines galvanischen Elementes, indem sie wie diese eine bestimmte Potentialdifferenz aufweisen. Es ist bereits gezeigt worden<!-- Original: footnote 1, page 922 --><fn xml:id="greinacher-1905-fn-dissertation">H. Greinacher, Dissertation, Berlin 1904. <pubtitle>Ann. d. Phys.</pubtitle> 16. p. 708. 1905.</fn>, daß diese der Hauptsache nach durch die auf den Metallen befindlichen wäßrigen Schichten zustande kommt, und daß das leitende Gas im wesentlichen nur die Potentiale dieser Schichten ausgleicht. Da somit in der Gaszelle wie im galvanischen Element dieselben elektromotorischen Kräfte wirken, so war zu erwarten, daß beide in derselben Weise polarisierbar sind. Für eine durch Radiumbestrahlung hergestellte Zelle ist dies auch bereits von W. Gaede<!-- Original: footnote 2, page 922 --><fn xml:id="greinacher-1905-fn-gaede">W. Gaede, <pubtitle>Ann. d. Phys.</pubtitle> 14. p. 641. 1904.</fn> nachgewiesen worden. Dasselbe ergab sich für Zellen, deren einer Pol eine mit Radiotellur belegte Platte, deren anderer Pol irgend ein Metall war. Die Polarisationserscheinung war hingegen nur schwach ausgeprägt, wie folgende Messungen zeigen.
+        </p>
+        <p>
+            Es wurde die Potentialdifferenz einer mit Radiotellur belegten Silberplatte gegen eine Magnesiumplatte gemessen, dann wurde erstere einer Nickelplatte gegenübergestellt. Nachdem an die beiden Platten während 5 Min. eine Potentialdifferenz von ca. 110 Volt (städtische Zentrale) angelegt worden war, wurde die Silberplatte wieder gegenüber der Magnesiumscheibe gemessen. Der Unterschied gegen den früheren Wert ergab dann die Polarisation an der Silberplatte. Je nachdem diese beim Polarisieren Anode oder Kathode gewesen war, ergab sich für <m>\mathrm{Mg/Ag'}</m> (<m>\mathrm{Ag'}</m> = mit Radiotellur belegtes Silber)
+        </p>
+        <!-- page 923 (PDF 147) -->
+        <!-- The page sets the two halves of this table side by side: Ag'-Anode with its values on the left, Ag'-Kathode on the right. The last row of each half is a two-line label ("Nach 30 Min. Kurz- / schließen d. Zelle") closed by a brace to the value. -->
+        <tabular halign="left">
+            <col/>
+            <col halign="right"/>
+            <col/>
+            <col halign="right"/>
+            <row>
+                <cell><m>\mathrm{Ag'}</m>-Anode</cell>
+                <cell>Volt</cell>
+                <cell><m>\mathrm{Ag'}</m>-Kathode</cell>
+                <cell>Volt</cell>
+            </row>
+            <row>
+                <cell>Anfänglich . . .</cell>
+                <cell>0,94</cell>
+                <cell>Anfänglich . . .</cell>
+                <cell>1,02</cell>
+            </row>
+            <row>
+                <!-- "1,08": the last digit is closed on the left like an 8 (zoomed at 600 dpi); compare the 3 of "1,33" in the next table. -->
+                <cell>Nach 5 Min. Polar.</cell>
+                <cell>1,08</cell>
+                <cell>Nach 5 Min. Polar.</cell>
+                <cell>0,96</cell>
+            </row>
+            <row>
+                <cell>Nach 30 Min. Kurzschließen d. Zelle</cell>
+                <cell>1,01</cell>
+                <cell>Nach 15 Min. Kurzschließen d. Zelle</cell>
+                <cell>0,99</cell>
+            </row>
+        </tabular>
+        <p>
+            In ähnlicher Weise wurde für eine Zelle <m>\mathrm{Mg/Cu'}</m>, an welche direkt während 15 Min. die Zentrale (Mg-Kathode) angelegt war, gefunden
+        </p>
+        <tabular halign="left">
+            <col/>
+            <col halign="right"/>
+            <row>
+                <cell/>
+                <cell><line><m>\mathrm{Mg/Cu'}</m></line><line>Volt</line></cell>
+            </row>
+            <row>
+                <cell>Anfänglich . . . . . . . . .</cell>
+                <cell>1,30</cell>
+            </row>
+            <row>
+                <cell>Nach dem Polarisieren . . . . .</cell>
+                <cell>1,38</cell>
+            </row>
+            <row>
+                <!-- "1,33" and "1,38" above: the last digits differ on the page (zoomed at 600 dpi), open 3 here, closed 8 above. -->
+                <cell>Nach 15 Min. Kurzschließen . . .</cell>
+                <cell>1,33</cell>
+            </row>
+        </tabular>
+        <p>
+            Wie die Zahlen zeigen, ist eine geringe Polarisation sowohl im einen als im anderen Sinne vorhanden. Auch die Flüssigkeitsoberflächen scheinen im selben Maße polarisierbar zu sein, wie dies wenigstens an verdünnter Schwefelsäure nachgewiesen wurde.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="greinacher-1905-sec-2">
+        <title/>
+        <p>
+            Es ist gezeigt worden, daß mit der Entfernung der Wasserhaut von den Metallplatten auch die elektromotorische Kraft der Gaszelle verschwindet. Danach war zu erwarten, daß auch die Polarisationsfähigkeit verschwinden würde. Die Entfernung der Wasserhaut wurde nach früherem<!-- Original: footnote 1, page 923 --><fn xml:id="greinacher-1905-fn-lc-30">H. Greinacher, l. c. p. 30 bez. p. 724.</fn> auf folgende Weise ausgeführt: Zwei Metallblechstreifen, wovon der eine einseitig mit Radiotellur belegt war, wurden in eine Glasröhre eingeschmolzen, so daß sie sich in ca. 2 mm Abstand gegenüberstanden. Das Glasgefäß wurde, nachdem in eine Erweiterung etwas <m>\mathrm{P_2O_5}</m> gebracht war, abgeschmolzen. Darauf erhitzte man die Röhre <m>\frac{1}{2}</m><ndash/><m>1\frac{1}{2}</m> Stunden auf 140<ndash/>170<degree/>. Während zwar nach dieser Behandlung der Voltaeffekt zumeist verschwunden war, zeigte sich dagegen, daß nach Durchschicken eines polarisierenden Stromes die beiden Metallstreifen beträchtliche Potentialdifferenzen aufwiesen, bei genügend langer Dauer des Stromes bis zu 60 Volt. In diesem Falle konnte von einer Polarisation im üblichen Sinne keine Rede mehr sein. Es zeigte sich auch, daß diese Spannung nicht von einer Ladung der Glaswand herrührte, da sie nach längerer
+            <!-- page 924 (PDF 148) -->
+            Dauer des Stromes durch Kurzschließen nur langsam verschwand.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="greinacher-1905-sec-3">
+        <title/>
+        <p>
+            Was zunächst die quantitativen Verhältnisse dieser Erscheinung betrifft, die allgemein ohne Rücksicht auf irgendwelche Vorstellung über den Vorgang mit <q>Aufladung</q> bezeichnet werde, so ergab sich, daß sie von der Stromstärke (Potentialdifferenz) und der Stromdauer abhängig ist. Mit letzterer wächst die Aufladespannung zunächst proportional, dann immer langsamer, um schließlich einem Endwerte zuzustreben. Diese Endspannung war dieselbe, wenn die Aufladung wiederholt wurde und war außerdem unabhängig von der Stromrichtung. Auch konnte ein unterschiedliches Verhalten der benutzten Metalle bezüglich der Aufladung nicht bemerkt werden. Die Endspannungen der Zellen unter sich schwankten jedoch zwischen ca. 10 und 60 Volt. In welcher Weise die Aufladespannung mit der Stromdauer zunimmt, sei im folgenden graphisch wiedergegeben (<xref ref="greinacher-1905-fig-1" text="custom">Fig. 1</xref>). Die Messung der Potentialdifferenzen erfolgte mit einem Dolezalekschen Elektrometer<!-- Original: footnote 1, page 924 --><fn xml:id="greinacher-1905-fn-elektrometer">Das Instrument war derart justiert, daß bei Erdung der Quadranten eine Änderung der Nadelspannung von 0 auf ca. 100 Volt keinen Ausschlag hervorrief. Dies gelang, nachdem die grobe nach Augenmaß vorgenommene Justierung erreicht war, in rascher Zeit sehr vollkommen durch bloßes Verschrauben der hinteren Stellschraube.</fn> in zumeist idiostatischer Schaltung, unter Verwendung einer bereits früher beschriebenen Nullmethode.<!-- Original: footnote 2, page 924 --><fn xml:id="greinacher-1905-fn-lc-7">H. Greinacher, l. c. p. 7 bez. p. 709.</fn> Die angegebenen Kurven Ia und Ib beziehen sich auf eine Zelle (Zn, <m>\mathrm{Cu'}</m>), die durch einstündiges Erhitzen auf ca. 160<degree/> von Wasser befreit war.
+        </p>
+        <p>
+            Es zeigt sich für 220 Volt keine wesentlich höhere Endspannung, da schon unter 110 Volt der Sättigungsstrom erreicht war. Aus demselben Grunde ergab sich die Aufladungsstromstärke am Anfang und am Ende der Aufladung gleich groß, indem schon bei <m>(110 - a)</m> Volt, wenn mit <m>a</m> die Endspannung bezeichnet werde, der Sättigungsstrom vorhanden war. Dies war nicht der Fall bei kleinerer Potentialdifferenz. So ergab sich für eine in der angegebenen Weise behandelte Zelle (Zn, <m>\mathrm{Cu'}</m>), wenn an Zn <m>+\,10{,}4</m> Volt angelegt wurde (<m>\mathrm{Cu'}</m> geerdet), die Stromstärke anfänglich zu <m>0{,}16\,.\,10^{-9}</m> Amp.,
+            <!-- page 925 (PDF 149) -->
+            nach 19 stündiger Aufladung betrug die Endspannung 8,2 Volt und die Stromstärke war, da bloß noch <m>10{,}4 - 8{,}2 = 2{,}2</m> Volt wirkte, auf <m>0{,}06\,.\,10^{-9}</m> Amp. gesunken. Die Stromstärke war elektrometrisch nach einer früher beschriebenen Nullmethode bestimmt.<!-- Original: footnote 1, page 925 --><fn xml:id="greinacher-1905-fn-lc-15">H. Greinacher, l. c. p. 15 bez. p. 714.</fn> Wurde die Zelle nach der Aufladung kurzgeschlossen oder isoliert gelassen, so nahm die Spannung wieder ab, im ersten Fall rascher wie im zweiten. In welcher Weise die Abnahme nach Kurzschließen verlief, ist aus der Kurve II zu ersehen. Demnach betrug für eine Zelle (Zn, <m>\mathrm{Ag'}</m>) die Spannung nach <m>\frac{1}{2}</m> stündigem Kurzschließen beinahe noch die Hälfte. Die Zelle lieferte daher während einer erheblichen Zeitdauer Strom von der Größenordnung des Aufladestromes. Daß die abgegebene Elektrizitätsmenge relativ nicht unbedeutend war, wurde durch Aufladung einer mit der Zelle verbundenen Kapazität nachgewiesen. Es wurde nach Erreichung der Endspannung ein Pol der Zelle geerdet, der andere mit einer Kapazität verbunden. Einige diesbezügliche Messungen seien hier angeführt.
+        </p>
+        <!-- The figure is set on page 925 (PDF 149) across the type area, between "ist aus der" and "Kurve II zu ersehen." -->
+        <!-- Original: Fig. 1. (no caption) -->
+        <figure xml:id="greinacher-1905-fig-1">
+            <caption/>
+            <image source="greinacher-1905-figure-1" width="70%">
+                <description><p>A graph on a square grid. The horizontal axis, labelled Minuten, runs from 0 to 140 in steps of 10; the vertical axis, labelled Volt, runs from 0 to 22 in steps of 2. Two rising curves start at the origin and flatten out: the upper one, marked Ib and 220 V, passes about 7.5 volts at 10 minutes, 14 at 40 and reaches about 16.5 at 120 minutes; the lower one, marked Ia and 110 V, passes about 5.5 volts at 10 minutes, 12 at 60 and reaches about 14 at 120 minutes. A falling curve, marked II, starts at 22 volts at 0 minutes, passes about 16 at 10, 9.5 at 30, 4.5 at 60, and approaches about 0.8 volt at 145 minutes. The measured points are marked by small crosses on the curves.</p></description>
+            </image>
+        </figure>
+        <!-- page 926 (PDF 150) -->
+        <!-- The label Zn/Cu' stands before a brace that groups the first three rows; it is written in the first of them. -->
+        <tabular halign="center" top="major">
+            <col halign="left" right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col halign="left"/>
+            <row bottom="major">
+                <cell/>
+                <cell><line>Auflade-</line><line>spannung</line><line>der Zelle</line><line>Volt</line></cell>
+                <cell><line>Aufladung</line><line>der</line><line>Kapazität</line><line>Volt</line></cell>
+                <cell><line>Kapazität</line><line/><line>Mikrofarad</line></cell>
+                <cell><line>Zeit</line><line/><line>Min.</line></cell>
+                <cell><line>Mittlere Ent-</line><line>ladungs-</line><line>stromstärke</line><line>Amp.</line></cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{Zn/Cu'}</m></cell>
+                <cell>ca. 10</cell>
+                <cell>2,18</cell>
+                <cell>0,1</cell>
+                <cell>40,5</cell>
+                <cell><m>0{,}9\,.\,10^{-10}</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell>ca. 20</cell>
+                <cell>6,23</cell>
+                <cell>0,1</cell>
+                <cell>60</cell>
+                <cell>1,7 „</cell>
+            </row>
+            <row>
+                <cell/>
+                <cell><mdash/></cell>
+                <cell>0,84</cell>
+                <cell>1,0</cell>
+                <cell>86</cell>
+                <cell>1,6 „</cell>
+            </row>
+            <row>
+                <cell><m>\mathrm{Zn/Ag'}</m></cell>
+                <cell>48</cell>
+                <cell>2,31</cell>
+                <cell>0,1</cell>
+                <cell>44</cell>
+                <cell>0,9 „</cell>
+            </row>
+        </tabular>
+        <p>
+            Die Zahlen zeigen, daß der Zelle erhebliche Elektrizitätsmengen entnommen werden konnten. Während aber zu der durch Kurzschließen oder durch entgegengesetzte Aufladung bewirkten Entladung der Zelle eine erhebliche Zeit nötig ist (selbst in letzterem Falle ergab sich bei einem Versuche die Spannung Null erst nach ca. <m>\frac{1}{2}</m> Stunde), so verschwindet die Aufladespannung beinahe augenblicklich, wenn die Glasröhre geöffnet und Zimmerluft eingeführt wird. An Stelle derselben erscheint dann die ursprüngliche elektromotorische Kraft der Zelle wieder.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="greinacher-1905-sec-4">
+        <title/>
+        <p>
+            Auch wenn die Glasröhre mit Wasserstoff oder Kohlendioxyd gefüllt war, zeigte sich eine Aufladung. Um die Resultate vergleichen zu können, wurde dieselbe Glasröhre, in welche eine Zelle (Zn, <m>\mathrm{Ag'}</m>) eingeschmolzen war, der Reihe nach mit Luft, Wasserstoff und Kohlendioxyd untersucht. Vor Neufüllen mit einem der Gase wurde die Röhre zunächst mit Wasser, Alkohol und Äther gereinigt und frisches <m>\mathrm{P_2O_5}</m> eingebracht. Es ergaben sich folgende Endwerte für die Aufladung:
+        </p>
+        <!-- The three sub-headings under "Zn/Ag' in Volt" are set sideways (rotated) on the page. -->
+        <tabular halign="center" top="major">
+            <col halign="left" right="minor"/>
+            <col halign="left" right="minor"/>
+            <col halign="right" right="minor"/>
+            <col halign="right" right="minor"/>
+            <col halign="right" right="minor"/>
+            <col halign="left" right="minor"/>
+            <col/>
+            <row>
+                <cell/>
+                <cell>Behandlung</cell>
+                <cell colspan="3" bottom="minor"><m>\mathrm{Zn/Ag'}</m> in Volt</cell>
+                <cell><line>Strom-</line><line>stärke</line></cell>
+                <cell><line>Dauer</line><line>der Auf-</line><line>ladung</line></cell>
+            </row>
+            <row bottom="major">
+                <cell/>
+                <cell/>
+                <cell><line>vor dem</line><line>Erhitzen</line></cell>
+                <cell><line>vor dem</line><line>Aufladen</line></cell>
+                <cell><line>am Ende</line><line>d. Aufladg.</line></cell>
+                <cell>Amp.</cell>
+                <cell>Stdn.</cell>
+            </row>
+            <row>
+                <cell>Luft . . . .</cell>
+                <cell>2 Std. 160<degree/></cell>
+                <cell><m>-0{,}57</m></cell>
+                <cell><m>-0{,}05</m></cell>
+                <cell><m>+15{,}3</m></cell>
+                <cell><m>0{,}17\,.\,10^{-9}</m></cell>
+                <cell><m>18\frac{1}{2}</m></cell>
+            </row>
+            <row>
+                <cell>Wasserstoff .</cell>
+                <cell><m>1\frac{1}{2}</m> „ 160<degree/></cell>
+                <cell><m>-0{,}64</m></cell>
+                <cell>0,00</cell>
+                <cell><m>+\phantom{1}6{,}1</m></cell>
+                <cell>0,03 „</cell>
+                <cell><m>21\frac{1}{2}</m></cell>
+            </row>
+            <row>
+                <cell>Kohlendioxyd</cell>
+                <cell>1 „ 160<degree/></cell>
+                <cell><m>-0{,}52</m></cell>
+                <cell>0,00</cell>
+                <cell>ca. <m>-30</m></cell>
+                <cell>0,19 „</cell>
+                <cell><m>15\frac{1}{2}</m></cell>
+            </row>
+        </tabular>
+        <p>
+            Die Zahlen bestätigen zunächst die früher gefundenen Ergebnisse, daß der Voltaeffekt nach dem Erhitzen ver<!-- page 927 (PDF 151) -->schwindet. Die Werte für die elektromotorische Kraft der Zelle nach dem Erhitzen sind nach längerem Kurzschließen derselben gefunden. Ferner zeigt sich, daß eine Aufladung der getrockneten Zelle auch für <m>\mathrm{H_2}</m> und <m>\mathrm{CO_2}</m> stattfindet. Verhältnismäßig klein ist sie für <m>\mathrm{H_2}</m>, was mit der geringen Stromintensität von <m>0{,}03\,.\,10^{-9}</m> Amp. übereinstimmt.<!-- A speck after "Verhältnismäßig" on the page, read as dirt. -->
+        </p>
+        <p>
+            Es wurde der Versuch auch in der Weise variiert, daß an Stelle des <m>\mathrm{P_2O_5}</m> Chlorcalcium als Trockenmittel genommen wurde. Die Röhre, enthaltend eine Zelle (Zn, <m>\mathrm{Ag'}</m>), wurde eine Stunde lang auf ca. 170<degree/> erhitzt. Die Glaswand zeigte sich nachher bläulich angelaufen, auch waren feine Tröpfchen, wahrscheinlich von Chlorcalciumlösung bemerkbar. Es ergab sich zunächst, daß nach längerem Kurzschließen die Spannung <m>\mathrm{Zn/Ag'}</m> merklich Null geworden war. Doch dauerte dies länger wie bei Verwendung von <m>\mathrm{P_2O_5}</m>. Sodann wurde durch Anlegung der Zentralenspannung (ca. <m>-\,110</m> Volt an <m>\mathrm{Ag'}</m>) die Zelle aufgeladen (<m>0{,}13\,.\,10^{-9}</m> Amp.). Es ergab sich
+        </p>
+        <tabular halign="center">
+            <col/>
+            <col/>
+            <row>
+                <cell><line><m>\mathrm{Zn/Ag'}</m></line><line>Volt</line></cell>
+                <cell><line>Stromdauer</line><line>Stunden</line></cell>
+            </row>
+            <row>
+                <cell><m>+\,3{,}3</m></cell>
+                <cell><m>5\frac{1}{4}</m></cell>
+            </row>
+            <row>
+                <cell><m>+\,4{,}5</m></cell>
+                <cell>23</cell>
+            </row>
+        </tabular>
+        <p>
+            Demnach ist auch bei Verwendung von <m>\mathrm{CaCl_2}</m> eine Aufladung vorhanden, wenn auch in geringerem Maße wie bei den mit <m>\mathrm{P_2O_5}</m> ausgeführten Versuchen.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="greinacher-1905-sec-5">
+        <title/>
+        <p>
+            Es ergab sich nun die Frage, ob die Aufladung nur an einer der Platten, oder an beiden zugleich stattfindet. Um dies zu prüfen, wurde die Tatsache benutzt, daß eine Aufladung nicht eintrat, im Fall die eine Elektrode auf <m>-110</m> Volt gebracht wurde, während die andere isoliert war, wenn also kein Strom durch die Zelle ging. Aus dem gleichen Grunde lud sich eine Zelle nicht mehr weiter auf, wenn der Aufladestrom dadurch unterbrochen wurde, daß man den geerdeten Pol isolierte, vielmehr nahm die Aufladespannung in gleicher Weise wieder ab, wie wenn man beide Pole isoliert hätte. Man konnte daher die Metalle einzeln auf ihre Aufladung prüfen, indem man eine dritte Elektrode als Sonde einführte. Die Stellung der Metallblechstreifen war, wie <xref ref="greinacher-1905-fig-2" text="custom">Fig. 2</xref> im Schnitt zeigt, derart, daß je zwei der Elektroden zum Auf<!-- page 928 (PDF 152) -->laden und die dritte dann als Sonde benutzt werden konnten. Die Richtigkeit der Messungen wurde dadurch geprüft, daß man die eine der drei Potentialdifferenzen sowohl direkt bestimmte, als aus den beiden anderen berechnete. Als Elektroden kamen Zink- bez. Platinblechstreifen zur Verwendung. Die Zellen wurden in der früheren Weise von Wasser befreit, ferner wurden vor Beginn einer jeden Aufladung alle drei Elektroden längere Zeit geerdet. Es zeigte sich dabei, daß auch Platin nach längerem Kurzschließen keine merkliche Spannung mehr aufwies. Wenn man das Potential der Sonde gleich Null setzt, so ergeben sich folgende Werte für die Aufladung:
+        </p>
+        <!-- The table of page 928 (PDF 152). Each measurement takes two printed lines: the column M (the two charged metals, M_1 at -110 V and M_2 at 0 V) and the column Einzelspannung each hold one metal and its voltage per line, and a brace closes the pair to the Gesamtspannung "ber."; the other columns are printed once, on the pair's middle line, and are written here in its first line. The treatments in the first column stand before braces that group two or four measurements; each is written in the first line of its group. The heading of column M and the heading "Einzelspannung Volt" are set sideways on the page. -->
+        <!-- The fractions of the last column are printed very small (zoomed at 600 dpi). The denominators 2 of 18 1/2 and 29 1/2 have a flat foot; the others are round, read 3, beside the 4 of 17 3/4. The numerators of 17 2/3 and 17 3/4 are too small to read with certainty; each is wider than a 1, and a proper fraction then leaves 2 and 3. -->
+        <tabular halign="center" top="major">
+            <col halign="left" right="minor"/>
+            <col right="minor"/>
+            <col halign="left" right="minor"/>
+            <col halign="right" right="minor"/>
+            <col halign="right" right="minor"/>
+            <col halign="right" right="minor"/>
+            <col right="minor"/>
+            <col halign="right"/>
+            <row>
+                <cell>Behandlung</cell>
+                <cell>Sonde</cell>
+                <cell><line><m>M_1</m>: <m>-\,110</m> V.</line><line><m>M_2</m>: <m>\phantom{-\,11}0</m> „</line></cell>
+                <cell><line>Einzel-</line><line>spannung</line><line>Volt</line></cell>
+                <cell colspan="2" bottom="minor"><line>Gesamt-</line><line>spannung</line><line>Volt</line></cell>
+                <cell><line>Strom-</line><line>stärke</line></cell>
+                <cell><line>Strom-</line><line>dauer</line></cell>
+            </row>
+            <row bottom="major">
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell>ber.</cell>
+                <cell>beob.</cell>
+                <cell>Amp.</cell>
+                <cell>Stdn.</cell>
+            </row>
+            <!-- Group "1 Std. 160°": four measurements. -->
+            <row>
+                <cell>1 Std. 160<degree/></cell>
+                <cell><m>\mathrm{Zn_2}</m></cell>
+                <cell><m>\mathrm{Cu'}</m></cell>
+                <cell><m>-\,3{,}8</m></cell>
+                <cell>20,1</cell>
+                <cell>20,6</cell>
+                <cell><m>0{,}6\,.\,10^{-9}</m></cell>
+                <cell><m>18\frac{1}{2}</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\mathrm{Zn_1}</m></cell>
+                <cell><m>+16{,}3</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell><m>\mathrm{Zn_2}</m></cell>
+                <cell><m>\mathrm{Zn_1}</m></cell>
+                <cell><m>-15{,}3</m></cell>
+                <cell>23,1</cell>
+                <cell>24,1</cell>
+                <cell>„</cell>
+                <cell><m>6\frac{1}{3}</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\mathrm{Cu'}</m></cell>
+                <cell><m>+\,7{,}8</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell><m>\mathrm{Cu'}</m></cell>
+                <cell><m>\mathrm{Zn_1}</m></cell>
+                <cell><m>-\,6{,}4</m></cell>
+                <cell>8,0</cell>
+                <cell>10,3</cell>
+                <cell><m>0{,}4\,.\,10^{-9}</m></cell>
+                <cell><m>23\frac{1}{3}</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\mathrm{Zn_2}</m></cell>
+                <cell><m>+\,1{,}6</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell><m>\mathrm{Cu'}</m></cell>
+                <cell><m>\mathrm{Zn_2}</m></cell>
+                <cell><m>-\,0{,}1</m></cell>
+                <cell>11,6</cell>
+                <cell>13,1</cell>
+                <cell>„</cell>
+                <cell><m>27\frac{1}{3}</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\mathrm{Zn_1}</m></cell>
+                <cell><m>+11{,}5</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <!-- Group "1 1/4 Std. 160°": two measurements. -->
+            <row>
+                <cell><m>1\frac{1}{4}</m> Std. 160<degree/></cell>
+                <cell><m>\mathrm{Zn_1}</m></cell>
+                <cell><m>\mathrm{Cu'}</m></cell>
+                <cell><m>-28{,}3</m></cell>
+                <cell>54,6</cell>
+                <cell>59,0</cell>
+                <cell><m>0{,}6\,.\,10^{-9}</m></cell>
+                <cell><m>19\frac{1}{3}</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\mathrm{Zn_2}</m></cell>
+                <cell><m>+26{,}3</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell><m>\mathrm{Zn_1}</m></cell>
+                <cell><m>\mathrm{Zn_2}</m></cell>
+                <cell><m>-23{,}9</m></cell>
+                <cell>52,3</cell>
+                <cell>57,7</cell>
+                <cell>„</cell>
+                <cell><m>17\frac{2}{3}</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\mathrm{Cu'}</m></cell>
+                <cell><m>+28{,}4</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <!-- "1 1/4 Std. 170°": one measurement, no brace. -->
+            <row>
+                <cell><m>1\frac{1}{4}</m> Std. 170<degree/></cell>
+                <cell>Zn</cell>
+                <cell>Pt</cell>
+                <cell><m>-14{,}6</m></cell>
+                <cell>25,4</cell>
+                <cell>27,9</cell>
+                <cell><mdash/></cell>
+                <cell><m>17\frac{3}{4}</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\mathrm{Cu'}</m></cell>
+                <cell><m>+10{,}8</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <!-- Group "1 1/4 Std. 150°": two measurements. -->
+            <row>
+                <cell><m>1\frac{1}{4}</m> Std. 150<degree/></cell>
+                <cell>Zn</cell>
+                <cell>Pt</cell>
+                <cell><m>-\,2{,}7</m></cell>
+                <cell>7,1</cell>
+                <cell>7,5</cell>
+                <cell><m>0{,}6\,.\,10^{-9}</m></cell>
+                <cell><m>29\frac{1}{2}</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\mathrm{Cu'}</m></cell>
+                <cell><m>+\,4{,}4</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell/>
+                <cell>Pt</cell>
+                <cell><m>\mathrm{Cu'}</m></cell>
+                <cell><m>-\,2{,}8</m></cell>
+                <cell>6,7</cell>
+                <cell>7,6</cell>
+                <cell><mdash/></cell>
+                <cell><m>17\frac{1}{3}</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell>Zn</cell>
+                <cell><m>+\,3{,}9</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <!-- "nochmals 1 Std. 160°" (two lines, closed by a brace): one measurement. -->
+            <row>
+                <cell><line>nochmals</line><line>1 Std. 160<degree/></line></cell>
+                <cell>Zn</cell>
+                <cell>Pt</cell>
+                <cell><m>-12{,}7</m></cell>
+                <cell>20,7</cell>
+                <cell>23,8</cell>
+                <cell><m>0{,}6\,.\,10^{-9}</m></cell>
+                <cell><m>29\frac{1}{2}</m></cell>
+            </row>
+            <row>
+                <cell/>
+                <cell/>
+                <cell><m>\mathrm{Cu'}</m></cell>
+                <cell><m>+\,8{,}0</m></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+        </tabular>
+        <!-- The figure is set on page 928 (PDF 152) at the left of the type area, beside the lines "stimmte, als aus den beiden anderen be-" to "sich folgende Werte für die Aufladung:", above the table. -->
+        <!-- Original: Fig. 2. (no caption) -->
+        <figure xml:id="greinacher-1905-fig-2">
+            <caption/>
+            <image source="greinacher-1905-figure-2" width="25%">
+                <description><p>A small sketch of the three metal strips of the cell, seen in section. A horizontal strip, labelled Cu′, comes in from the left on a wire; its right-hand end is hatched. Two vertical strips stand across it: the upper one, labelled Zn with subscript 2, on a wire rising upwards, lies to the right of the lower one, labelled Zn with subscript 1 and (Pt) beneath, on a wire running downwards; the two overlap where they cross the hatched end of Cu′. Above the drawing is a horizontal line with a small caret at its right end.</p></description>
+            </image>
+        </figure>
+        <!-- page 929 (PDF 153) -->
+        <p>
+            Aus den Zahlen ist zunächst zu entnehmen, daß das Potential der Sonde immer zwischen dem der anderen Metalle liegt, was damit übereinstimmt, daß die Sonde keine Aufladung erfahren hat. Die beobachtete Summe der Endspannungen fällt stets größer aus wie die berechnete, da zuerst die Gesamtspannung und dann die Teilspannungen gemessen wurden, und die Aufladung mit der Zeit abnimmt. Die Messungen ergeben nun, daß die Aufladung an beiden Metallen zumeist von derselben Größenordnung ist. Eine Abhängigkeit von der Stromrichtung oder dem verwendeten Metall ist nicht zu erkennen. Doch ist aus den Messungen mit (Zn, Pt) ersichtlich, daß, wie des öfteren festgestellt werden konnte, die Aufladung größer ausfällt, wenn die Zelle wiederholt bez. auf höhere Temperatur erhitzt worden war.
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="greinacher-1905-sec-6">
+        <title/>
+        <p>
+            Es war nun von Interesse, die Bedingungen kennen zu lernen, unter denen eine Aufladung eintritt. Es lag nach den vorausgegangenen Versuchen nahe, daß eine dünne an die Metalle hin sublimierte Phosphorpentoxydschicht der Grund dafür sei. Die Metallstreifen zeigten sich zwar nach dem Erhitzen häufig kaum verändert, doch wurden des öfteren an ihnen feine Anhydridnadeln bez. kleine Tröpfchen beobachtet.
+        </p>
+        <p>
+            Es wurde versucht, die Zelle ohne direkte Anwesenheit von <m>\mathrm{P_2O_5}</m> zu trocknen und dann aufzuladen. In gleicher Weise wie bei einem früher beschriebenen Versuche<!-- Original: footnote 1, page 929 --><fn xml:id="greinacher-1905-fn-lc-39">H. Greinacher, l. c. p. 39 bez. p. 729.</fn> wurde eine Glasröhre mit einer Zelle (Zn, <m>\mathrm{Ag'}</m>) während einer Stunde auf ca. 230<degree/> erhitzt und in der Hitze mehrmals evakuiert und mit trockener Luft gefüllt. Nach dem Abkühlen wurde die Röhre (bei Atmosphärendruck) abgeschmolzen. Während sich vor dem Erhitzen der Wert <m>\mathrm{Zn/Ag'} = -\,0{,}66</m> Volt ergab, war die Spannung 6 Stunden nach dem Erhitzen auf <m>-\,0{,}14</m> Volt gesunken. Darauf wurde mit 110 Volt aufgeladen (<m>0{,}9\,.\,10^{-10}</m> Amp.), wobei Zn Anode war. Nach <m>16\frac{1}{2}</m> Stunden war die Spannung <m>\mathrm{Zn/Ag'} = +\,1{,}0</m> Volt. Die Aufladung war somit nur verhältnismäßig klein, was der Vorstellung von einer bei den früheren Versuchen vorhandenen <m>\mathrm{P_2O_5}</m>-Schicht entsprach. Wurde die Zelle nun kurzgeschlossen, so sank die Spannung und kehrte ihr Vorzeichen um. Es war schließlich <m>\mathrm{Zn/Ag'} = -\,0{,}1</m> Volt,
+            <!-- page 930 (PDF 154) -->
+            was mit dem früher gefundenen Ergebnis übereinstimmt, daß der Voltaeffekt durch die angegebene Behandlung nicht ganz verschwindet.
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="greinacher-1905-sec-7">
+        <title/>
+        <p>
+            Von der Vorstellung einer an das Metall hin sublimierten <m>\mathrm{P_2O_5}</m>-Schicht ausgehend, wurde der Versuch unternommen, diese Schicht wieder wegzusublimieren. Dann mußte die Aufladung nachher zum mindesten kleiner ausfallen. Es wurde eine Röhre von der früheren Form verwendet, doch waren die Zelle und der das <m>\mathrm{P_2O_5}</m> enthaltende Teil der Röhre durch ein längeres Röhrenstück weiter voneinander entfernt. Nachdem die Röhre in der früheren Weise behandelt war, wurde die Aufladung der Zelle bestimmt. Sodann wurde derjenige Teil der Glasröhre, welcher die Zelle enthielt, in einem Thermostaten erhitzt, während der Teil mit dem <m>\mathrm{P_2O_5}</m> herausragte. Diese Operation wurde eventuell wiederholt. Es wurden jedoch mit den beiden Zellen (Zn, <m>\mathrm{Cu'}</m>) und (Zn, <m>\mathrm{Ag'}</m>) keine entscheidenden Ergebnisse gefunden. Dies mochte möglicherweise daher rühren, daß das an die Metalle hin sublimierte <m>\mathrm{P_2O_5}</m> mit diesem zum Teil irgendwelche Verbindung eingegangen hatte, die nicht wieder wegsublimierte. Dies würde sich dann dadurch vermeiden lassen, daß man nicht oxydable Metalle verwendete. Weitere Versuche in dieser Art sind nicht mehr ausgeführt worden, da wir unsere gemeinschaftliche Arbeit aufzugeben uns veranlaßt sehen.
+        </p>
+    </section>
+
+    <!-- Original: § 8. -->
+    <section xml:id="greinacher-1905-sec-8">
+        <title/>
+        <p>
+            Falls eine dünne Schicht von <m>\mathrm{P_2O_5}</m> vermöge ihrer dielektrischen Eigenschaften die Bedingung für die Aufladung ist, so war anzunehmen, daß eine solche auch stattfindet, wenn man ein anderes Dielektrikum in dünner Schicht auf die Metalle bringt. Um dies zu prüfen, wurde auf einem kreisförmigen Zinkscheibchen alkoholische Schellacklösung verdunstet. Die Zinkplatte wurde in freier Luft einer mit Radiotellur belegten Kupferplatte gegenübergestellt. Es ergab sich die elektromotorische Kraft <m>\mathrm{Zn/Cu'} = -\,1{,}13</m> Volt. Sodann wurde versucht, diese Zelle mit 110 Volt aufzuladen (Zn-Kathode). Es ergab sich, nachdem <m>21\frac{1}{4}</m> Stunden ein Strom von <m>4{,}4\,.\,10^{-9}</m> Amp. durch die Zelle geflossen war, eine Aufladespannung <m>\mathrm{Zn/Cu'} = -\,20{,}1</m> Volt. Wurde die mit Schellack belegte Zinkplatte mit einer unbelegten vertauscht, dann ergab sich <m>\mathrm{Zn/Cu'} = -\,1{,}0</m> Volt. Die ganze Aufladespannung be<!-- page 931 (PDF 155) -->fand sich also am Zink. Wurde wieder die erste Zinkplatte gegenübergestellt, dann ergab sich wieder <m>\mathrm{Zn/Cu'} = -17{,}8</m> Volt. Selbst nach <m>1\frac{1}{2}</m> Stunden betrug die Spannung noch <m>-\,7{,}2</m> Volt. Nach weiteren 23 Stunden war dann die Spannung auf <m>-0{,}91</m> Volt (Voltaeffekt) gesunken.
+        </p>
+        <p>
+            Ähnlich verhielt sich eine auf gleiche Weise mit Schellack überzogene (kreisförmige) Nickelplatte. Wie durch Wägung festgestellt worden war, befand sich auf dieser 28 mg Schellack. Da die Oberfläche <m>6{,}38\ \mathrm{cm}^2</m> betrug, so war, wenn das spezifische Gewicht von Schellack zu 1 genommen wird, die Schichtdicke gleich 0,044 mm. Diese Platte lieferte nach <m>17\frac{1}{2}</m> stündiger Aufladung (Stromstärke <m>8\,.\,10^{-9}</m> Amp.) eine Spannung <m>\mathrm{Ni/Cu'} = +\,15{,}1</m> Volt.
+        </p>
+        <p>
+            Eingehende Versuche mit anderen Isolatorschichten sind nicht gemacht worden, auch ist die Abhängigkeit der Aufladung von der Schichtdicke nicht untersucht worden. Doch machen es die Versuche mit Schellack schon sehr wahrscheinlich, daß auch im früheren Fall (<xref ref="greinacher-1905-sec-2" text="custom">§ 2</xref> bis <xref ref="greinacher-1905-sec-7" text="custom">§ 7</xref>) eine dünne isolierende Schicht vorhanden war. Es ist somit die an den mit <m>\mathrm{P_2O_5}</m> getrockneten Gaszellen beobachtete Aufladeerscheinung ihrer Erklärung insofern näher gebracht, als sie auf das Verhalten einer dünnen isolierenden Schicht zurückgeführt werden kann.
+        </p>
+        <p>
+            Zu bemerken ist noch, daß durch das Aufbringen von Schellack die Stromstärke verkleinert wurde. An Gaszellen hingegen war eine Verschiedenheit der Stromstärke vor und nach Erhitzen mit <m>\mathrm{P_2O_5}</m> nicht bemerkbar. Dies ist wahrscheinlich auf die geringere Schichtdicke zurückzuführen. Der spezifische Widerstand derselben kann bei geringer Dicke sehr groß sein, ohne daß der Widerstand der Schicht gegen den des Gases in Betracht kommt. Wie man sich im einzelnen den Vorgang der Aufladung in dünnen Schichten zu denken hat, muß vorläufig noch dahingestellt bleiben.
+        </p>
+    </section>
+
+    <!-- Original: § 9. -->
+    <section xml:id="greinacher-1905-sec-9">
+        <title/>
+        <p>
+            Um die Frage zu entscheiden, ob die Aufladung an die <m>\alpha</m>-Strahlen des Radiotellurs gebunden ist, wurden noch einige Versuche mit Spitzenstrom gemacht. Eine mit Schellack überzogene Zinkplatte (vgl. <xref ref="greinacher-1905-sec-8" text="custom">§ 8</xref>) wurde während 5 Min. dem Spitzenstrom einer Nadel ausgesetzt. Sodann wurde die Spannung gegenüber <m>\mathrm{Cu'}</m> gemessen. Es ergab sich, wenn Zn mit dem positiven Pol der Elektrisiermaschine verbunden ge<!-- page 932 (PDF 156) -->wesen war, <m>\mathrm{Zn/Cu'} = +\,14</m> Volt, im anderen Fall <m>\mathrm{Zn/Cu'} =</m> ca. <m>-60</m> Volt. Es wurden also wie früher erhebliche Spannungen erhalten, so daß die Aufladung nicht mit den <m>\alpha</m>-Strahlen des Radiotellurs zusammenhängt. Auch die aufgespeicherte Elektrizitätsmenge war von derselben Größenordnung wie in den früheren Fällen. Als die Zinkplatte 15 Min. dem Spitzenstrom (Zn-Anode) ausgesetzt war, lud sich eine mit dem gegenübergestellten <m>\mathrm{Cu'}</m> verbundene Kapazität von 1 Mikrof. in <m>12\frac{1}{2}</m> Min. auf 0,66 Volt auf.
+        </p>
+        <p>
+            Ähnliche Ergebnisse lieferte die bereits erwähnte Nickelplatte. Es war
+        </p>
+        <tabular halign="center">
+            <col/>
+            <col halign="left"/>
+            <col halign="left"/>
+            <row>
+                <cell>Ni</cell>
+                <cell><m>\mathrm{Ni/Cu'}</m></cell>
+                <cell><line>Dauer des</line><line>Spitzenstromes</line></cell>
+            </row>
+            <row>
+                <cell>Anode</cell>
+                <cell><m>+\,11</m> Volt</cell>
+                <cell>5 Min.</cell>
+            </row>
+            <row>
+                <cell>Kathode</cell>
+                <cell><m>-\,16</m> „</cell>
+                <cell>5 „</cell>
+            </row>
+            <row>
+                <cell>Anode</cell>
+                <cell><m>+\,20</m> „</cell>
+                <cell>30 „</cell>
+            </row>
+        </tabular>
+        <p>
+            Eine nach der letzten Messung mit Ni verbundene Kapazität von 0,05 Mikrof. lud sich in 5 Min. auf 4,5 Volt auf.
+        </p>
+    </section>
+
+    <!-- Original: § 10. -->
+    <section xml:id="greinacher-1905-sec-10">
+        <title/>
+        <p>
+            In gleicher Weise wie beim Spitzenstrom war auch bei der Glimmentladung eine Aufladung zu erwarten. Falls die Elektroden in Gegenwart von <m>\mathrm{P_2O_5}</m> erhitzt wurden, mußte dann infolge der durch den Glimmstrom hervorgerufenen Aufladeerscheinung das Kathodengefälle wachsen.<!-- Original: footnote 1, page 932 --><fn xml:id="greinacher-1905-fn-kathodengefaelle">Hierbei ist angenommen, daß das eigentliche Kathodengefälle (gemessenes abzügl. der Aufladung) nach Aufbringen der dünnen Isolatorschicht dasselbe sei, wie vordem.</fn> Bei dem folgenden Versuche wurde als Anode Messing, als Kathode Kupfer gewählt. Das Kathodengefälle wurde mittels einer Platinsonde gemessen. Ein seitliches Ansatzrohr diente zur Aufnahme des <m>\mathrm{P_2O_5}</m>. Die Röhre, in der sich Zimmerluft befand, wurde auf 1<ndash/>3 mm ausgepumpt und abgeschmolzen. Es ergab sich
+        </p>
+        <tabular halign="center">
+            <col halign="left"/>
+            <col/>
+            <row>
+                <cell><line>das Kathoden-</line><line>gefälle</line></cell>
+                <cell><line>Stunden nach</line><line>Abschmelzen</line></cell>
+            </row>
+            <row>
+                <cell>373,5 Volt</cell>
+                <cell>20</cell>
+            </row>
+            <row>
+                <cell>426,9 „</cell>
+                <cell>42</cell>
+            </row>
+            <row>
+                <cell>428,4 „</cell>
+                <cell>48,5</cell>
+            </row>
+            <row>
+                <cell>430,2 „</cell>
+                <cell>64,5</cell>
+            </row>
+        </tabular>
+        <p>
+            Es zeigt sich hier eine von E. Warburg<!-- Original: footnote 2, page 932 --><fn xml:id="greinacher-1905-fn-warburg">E. Warburg, <pubtitle>Wied. Ann.</pubtitle> 40. p. 1. 1890.</fn> beobachtete Erscheinung, daß das Kathodengefälle in trockenem, sauerstoffhaltigem Stickstoff größer ist, wie im feuchten. Nachdem das
+            <!-- page 933 (PDF 157) -->
+            Kathodengefälle konstant geworden war, wurde die Röhre <m>\frac{5}{4}</m> Stunden auf ca. 150<degree/> erhitzt.<!-- "5/4": the numerator is printed very small; zoomed at 600 dpi it has the flag of a 5, but 6 cannot be ruled out. --> Das Kathodengefälle ließ sich nach dieser Behandlung nicht messen, da es inkonstant war. Auch hatte das Glimmlicht ein ganz anderes Aussehen angenommen: Es hatte sich bis beinahe an die Glaswand verbreitert und eine der Entladung in reinem Stickstoff ähnliche Färbung angenommen. Die Erscheinung ließ vermuten, daß infolge einer geringen Verunreinigung des <m>\mathrm{P_2O_5}</m> mit <m>\mathrm{P_2O_3}</m> der Sauerstoff in der Hitze absorbiert worden war, und infolgedessen der Druck abgenommen hatte. Diese Vermutung bestätigte sich auch durch den Versuch.<!-- Original: footnote 1, page 933 --><fn xml:id="greinacher-1905-fn-sauerstoff">Danach wäre es möglich, verdünnte Gase durch Erhitzen mit käuflichem <m>\mathrm{P_2O_5}</m> sowohl von Feuchtigkeit als von Sauerstoff zu befreien.</fn> Es wurde Zimmerluft von Atmosphärendruck in die Röhre eingelassen und diese nach Abschmelzen <m>\frac{3}{4}</m> Stunde auf ca. 150<degree/> erhitzt. Dann war anzunehmen, daß etwa noch vorhandenes <m>\mathrm{P_2O_3}</m> oxydiert war. Nachdem wieder feuchte Luft eingeführt war, ergab sich 18 Stunden nach Evakuieren das Kathodengefälle zu 385,5 Volt. Darauf wurde die Röhre <m>1\frac{3}{4}</m> Stunde auf ca. 140<degree/> erhitzt. Jetzt war, wie erwartet wurde, das Aussehen des Glimmlichtes unverändert geblieben, und ergab sich das Kathodengefälle gleich nach dem Abkühlen zu 436,8 Volt und 22 Stunden nach dem Abkühlen zu 439,9 Volt. Dieser Wert ist um 9,7 Volt höher wie der für trockene Luft gefundene. Da es sich aber nur um einen einmaligen Versuch handelt, so kann diese Vergrößerung des Kathodengefälles nicht mit Sicherheit einer Aufladung zugeschrieben werden. Falls aber eine Aufladung vorhanden ist, würde nach vorangegangenem Kommutieren des Glimmstromes das Kathodengefälle anfänglich kleiner ausfallen, um schließlich wieder auf den alten Wert zu steigen. Dies konnte jedoch, vielleicht weil die Aufladung infolge der relativ großen Stromstärke zu schnell erfolgte, nicht nachgewiesen werden.
+        </p>
+    </section>
+
+    <!-- Original: § 11. -->
+    <section xml:id="greinacher-1905-sec-11">
+        <title/>
+        <p>
+            Es erhob sich noch die Frage, ob die früheren, die Ursache des Voltaeffektes betreffenden Ergebnisse (l. c.) infolge der damals noch nicht berücksichtigten Aufladungserscheinung eine Modifikation erfahren. Man könnte annehmen, daß durch das Erhitzen mit <m>\mathrm{P_2O_5}</m> die elektro<!-- page 934 (PDF 158) -->motorische Kraft nicht verschwinde, sondern daß die früheren Versuchsergebnisse mit Hilfe der Aufladung zu erklären seien. Die Konsequenzen dieser Auffassung wären dann folgende. Gleich nach dem Erhitzen kann die am Elektrometer abgelesene Spannung nicht Null sein, erst infolge Kurzschließens tritt eine Verminderung derselben ein infolge der Aufladung. Die Spannung, die man mißt, ist dann immer elektromotorische Kraft <mdash/> Aufladespannung.<!-- The long dash stands for "minus" here; kept as the printed dash. --> Diese Potentialdifferenz wird nicht auf Null gehen, da die Aufladespannung nur ein Teil der angelegten Spannung ist. Ferner wird nach Aufhören mit Kurzschließen die Spannung rasch wieder anwachsen. Im Fall die Zelle in solchem Sinne aufgeladen wird, daß das Zeichen der Aufladung entgegengesetzt der elektromotorischen Kraft ist, so müßte nach darauf erfolgendem Kurzschließen sich schließlich das Zeichen wieder umdrehen. Falls diese Konsequenzen sich bestätigen, darf auf das Vorhandensein des Voltaeffektes geschlossen werden (vgl. <xref ref="greinacher-1905-sec-6" text="custom">§ 6</xref> Ende und <xref ref="greinacher-1905-sec-8" text="custom">§ 8</xref>, wo nach längerem Kurzschließen die Spannung <m>\mathrm{Zn/Cu'} = -\,0{,}91</m> Volt beträgt).
+        </p>
+        <p>
+            Die entscheidenden Versuche der früheren Arbeit lieferten aber das Ergebnis, daß die Spannung, wenn nicht immer gleich nach Abkühlen, so doch nach längerem Kurzschließen merklich Null war, und daß während der Messung, wobei der eine Pol isoliert war, die Spannung nicht wieder anwuchs. Die bezüglich des Voltaeffektes gefundenen Ergebnisse bleiben daher bestehen. Die neueren Versuche der <xref ref="greinacher-1905-sec-4" text="custom">§§ 4</xref> und <xref ref="greinacher-1905-sec-5" text="custom">5</xref> liefern insofern noch eine Ergänzung zu den früheren Ergebnissen, als es durch sie wahrscheinlich gemacht ist, daß man die elektromotorische Kraft auch bei Verwendung von Edelmetallen und auch bei Benutzung von Wasserstoff gleich Null findet, wenn man erst längere Zeit nach Abkühlen beobachtet.
+        </p>
+        <p>
+            Zum Schluß sei es uns gestattet, Hrn. Geheimrat Warburg für das stete Interesse an der vorliegenden Arbeit sowie seinen fördernden Rat unseren aufrichtigen Dank auszusprechen. Ebenso benützen wir die Gelegenheit, Hrn. Prof. Marckwald für die freundliche Überlassung der Radiotellurpräparate zu danken.
+        </p>
+        <p>
+            Berlin, Physik. Institut d. Universität. Juli 1905.
+        </p>
+        <p>
+            (Eingegangen 3. Juli 1905.)
+        </p>
+    </section>
 </chapter>
