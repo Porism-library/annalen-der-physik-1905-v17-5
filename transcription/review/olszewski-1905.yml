@@ -1,3 +1,40 @@
 entry: olszewski-1905
-decisions: []
+decisions:
+  - pdf_page: 210
+    where: 'p. 986'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'pressien'
+    corrected: 'pression'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 211
+    where: 'p. 987'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Trawers'
+    corrected: 'Travers'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 214
+    where: 'p. 990'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Widertande'
+    corrected: 'Widerstande'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 214
+    where: 'p. 990'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'mit Hife'
+    corrected: 'mit Hilfe'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer (claude) checked all eight pages (PDF 210-217) and reported no findings. A read-through of the transcription turned up nothing to add, so the file is unchanged."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

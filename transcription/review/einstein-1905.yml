@@ -73,4 +73,86 @@ decisions:
     severity: minor
     verdict: fixed
     note: "Joined as Potential<!-- page 921 -->differenz (new page-turn rule)."
+  - pdf_page: 129
+    where: 'p. 905'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\operatorname{arctg}\frac{w_y}{w_x}'
+    corrected: '\operatorname{arctg}\frac{w_\eta}{w_\xi}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 131
+    where: 'p. 907'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<title>Eektrodynamischer'
+    corrected: '<title>Elektrodynamischer'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 133
+    where: 'p. 909'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi(v)\cdot\varphi(-v) = 1'
+    corrected: '\psi(v)\cdot\psi(-v) = 1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 133
+    where: 'p. 909'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi(v) = \varphi(-v)\,;'
+    corrected: '\psi(v) = \psi(-v)\,;'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 133
+    where: 'p. 909'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi(v) = 1\,,'
+    corrected: '\psi(v) = 1\,,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 139
+    where: 'p. 915'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '{\left(1 - \frac{v}{V}\right)^2}\,.'
+    corrected: '{1 - \left(\frac{v}{V}\right)^2}\,.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 140
+    where: 'p. 916'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial L''}{\partial\tau} \amp = \frac{\partial Y''}{\partial\zeta} - \frac{\partial Z''}{\partial\eta}\,,</mrow> <mrow>\frac{1}{V}\left\{u_\eta\rho'' + \frac{\partial Y''}{\partial\tau}\right\} \amp = \frac{\partial L''}{\partial\zeta} - \frac{\partial N''}{\partial\xi}\,, \amp \frac{\partial M''}{\partial\tau} \amp = \frac{\partial Z''}{\partial\xi} - \frac{\partial X''}{\partial\zeta}\,,</mrow> <mrow>\frac{1}{V}\left\{u_\zeta\rho'' + \frac{\partial Z''}{\partial\tau}\right\} \amp = \frac{\partial M''}{\partial\xi} - \frac{\partial L''}{\partial\eta}\,, \amp \frac{\partial N''}{\partial\tau} \amp'
+    corrected: '\frac{1}{V}\,\frac{\partial L''}{\partial\tau} \amp = \frac{\partial Y''}{\partial\zeta} - \frac{\partial Z''}{\partial\eta}\,,</mrow> <mrow>\frac{1}{V}\left\{u_\eta\rho'' + \frac{\partial Y''}{\partial\tau}\right\} \amp = \frac{\partial L''}{\partial\zeta} - \frac{\partial N''}{\partial\xi}\,, \amp \frac{1}{V}\,\frac{\partial M''}{\partial\tau} \amp = \frac{\partial Z''}{\partial\xi} - \frac{\partial X''}{\partial\zeta}\,,</mrow> <mrow>\frac{1}{V}\left\{u_\zeta\rho'' + \frac{\partial Z''}{\partial\tau}\right\} \amp = \frac{\partial M''}{\partial\xi} - \frac{\partial L''}{\partial\eta}\,, \amp \frac{1}{V}\,\frac{\partial N''}{\partial\tau} \amp'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 142
+    where: 'p. 918'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'sprung befinde'
+    corrected: 'ursprung befinde'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 144
+    where: 'p. 920'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_0^v\beta^3 v\,dv = \mu V^2'
+    corrected: '\mu\int_0^v\beta^3 v\,dv = \mu V^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "I fixed eight findings: five words left split at page turns (one of them the printed misprint 'Koordinaten-sprung', now commented), a missed paragraph break, an xref for 'im letzten Paragraph', and v read as ν on PDF 138. I rejected two requests about numbering that PreTeXt cannot reproduce and the comments already record. The β² versus β³ exponent on PDF 143 is left as a question, because in this scan's type a 2 can look like a 3."
+corrections: "2026-12-28: 9 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

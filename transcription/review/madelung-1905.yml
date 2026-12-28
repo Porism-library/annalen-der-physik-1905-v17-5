@@ -1,3 +1,58 @@
 entry: madelung-1905
-decisions: []
+decisions:
+  - pdf_page: 87
+    where: 'p. 863, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Wilsou'
+    corrected: 'Wilson'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 91
+    where: 'p. 867'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>c</m> und <m>a</m> wirken'
+    corrected: '<m>c</m> und <m>d</m> wirken'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 98
+    where: 'p. 874'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'von der 5 mm starken'
+    corrected: 'von der 1,5 mm starken'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 107
+    where: 'p. 883'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'W. Wien, l. c.'
+    corrected: 'M. Wien, l. c.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 108
+    where: 'p. 884'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'R. Rutherford'
+    corrected: 'E. Rutherford'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 110
+    where: 'p. 886'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'In Fig. 22 sind'
+    corrected: 'In Fig. 21 sind'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all 30 pages (PDF 85-114) and reported no findings. There was nothing to settle, the transcription is unchanged, and I added no decisions of my own."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -21,4 +21,14 @@ decisions:
     verdict: rejected
     cause: misread
     note: "The page holds only the graphs Kurve 5–9 and their captions. It has no displayed formulas; the caption lines are what the check took for formulas."
+  - pdf_page: 202
+    where: 'p. 978'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Galvameter'
+    corrected: 'Galvanometer'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "No changes. The one reviewer finding (the \"(§ 4)\" inside a display on PDF 205) is rejected because PreTeXt cannot put an xref inside md. The two check findings about missing displays on PDF 206–207 are rejected: those pages are graphs with captions only."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

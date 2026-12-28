@@ -1,3 +1,22 @@
 entry: aschkinass-1905
-decisions: []
+decisions:
+  - pdf_page: 190
+    where: 'p. 966, footnote'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '100 - R = \frac{0{,}365}'
+    corrected: '100 - R = \frac{36{,}5}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 193
+    where: 'p. 969, (16)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'E_m = \frac{1}{2940^5'
+    corrected: 'E_m = \frac{c_1}{2940^5'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for PDF pages 184-200, and I have none to add, so the transcription is left unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
