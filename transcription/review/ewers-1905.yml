@@ -22,4 +22,50 @@ decisions:
     verdict: rejected
     cause: settled
     note: "Zoomed tight: above the last V there is a faint short mark where the bar should be. It looks like a worn bar, not a missing one, and the sense needs V̄ (as in the rest of the line and in (IIa')). The existing comment already records what the page shows."
+  - pdf_page: 12
+    where: 'p. 788'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'zn variieren'
+    corrected: 'zu variieren'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 23
+    where: 'p. 799'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Vortellung'
+    corrected: 'Vorstellung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 54
+    where: 'p. 830'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Spannnung'
+    corrected: 'Spannung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 56
+    where: 'p. 832, Tab. 13'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '945 \cdot 10^{-8}'
+    corrected: '9{,}45 \cdot 10^{-8}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 70
+    where: 'p. 846'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Formell'
+    corrected: 'Formel'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two small errors fixed: a dropped closing parenthesis on PDF 70, and on PDF 48 'no value' dashes that had been set as minus signs, plus a dropped trailing comma. The bar on the last dV̄ of (IIIa') stays: the print shows a worn bar, which the existing comment already records."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -1,3 +1,13 @@
 entry: reiger-1905-2
-decisions: []
+decisions:
+  - pdf_page: 176
+    where: 'p. 952'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'in Formel (5)'
+    corrected: 'in Formel (4)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 171-183 and reported no findings, and I have nothing to add; the transcription is left unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

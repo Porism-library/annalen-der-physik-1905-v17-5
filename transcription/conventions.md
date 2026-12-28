@@ -19,3 +19,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **Words broken at a page turn**: Join them like any line-end hyphen, with the page comment inside the word and no space around it: `Anfangs<!-- page 900 (PDF 124) -->punkt`. (see PDF 123–124)
 - **Printed numbers**: Parts (I., II.), the § labels running 1 to 10 across both parts, and footnote marks starting again at 1) on each page are kept in `<!-- Original: ... -->` comments. PreTeXt's own numbering prints whatever it prints. (see PDF 116, 120)
 - **References in words**: A reference to a division within the entry, such as "im letzten Paragraph" for § 7, is an `xref` with `text="custom"` around the printed words. (see PDF 138)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

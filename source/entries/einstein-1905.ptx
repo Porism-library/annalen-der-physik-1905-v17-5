@@ -413,10 +413,9 @@
                     <mrow>U^2 \amp = \left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2,</mrow>
                     <mrow>w^2 \amp = w_\xi^2 + w_\eta^2</mrow>
                 </md>
-                und
-                <!-- The subscripts are printed y and x here, not η and ξ as in w_ξ, w_η above. -->
+                und<fn xml:id="einstein-1905-corrected-1">The original prints <m>w_y/w_x</m>, an apparent misprint. These are the components named in the equations before.</fn>
                 <md>
-                    \alpha = \operatorname{arctg}\frac{w_y}{w_x}\,;
+                    \alpha = \operatorname{arctg}\frac{w_\eta}{w_\xi}\,;
                 </md>
                 <!-- page 906 (PDF 130) -->
                 <m>\alpha</m> ist dann als der Winkel zwischen den Geschwindigkeiten <m>v</m> und <m>w</m> anzusehen. Nach einfacher Rechnung ergibt sich:
@@ -453,13 +452,13 @@
     <!-- page 907 (PDF 131) continues: the heading of Part II stands on this page -->
     <!-- Original: II. Eektrodynamischer Teil (as printed, the l missing; zoomed) -->
     <section xml:id="einstein-1905-part-electrodynamic">
-        <title>Eektrodynamischer Teil</title>
+        <title>Elektrodynamischer Teil</title>
 
         <!-- Original: § 6. -->
         <subsection xml:id="einstein-1905-sec-6">
             <title>Transformation der Maxwell-Hertzschen Gleichungen für den leeren Raum. Über die Natur der bei Bewegung in einem Magnetfeld auftretenden elektromotorischen Kräfte</title>
             <p>
-                Die Maxwell-Hertzschen Gleichungen für den leeren Raum mögen gültig sein für das ruhende System <m>K</m>, so daß gelten möge:
+                Die Maxwell-Hertzschen Gleichungen für den leeren Raum mögen gültig sein für das ruhende System <m>K</m><fn xml:id="einstein-1905-corrected-2">The original prints <q>Eektrodynamischer</q> in the heading of this part, an apparent typo.</fn>, so daß gelten möge:
                 <md>
                     <mrow>\frac{1}{V}\,\frac{\partial X}{\partial t} \amp = \frac{\partial N}{\partial y} - \frac{\partial M}{\partial z}\,, \amp \frac{1}{V}\,\frac{\partial L}{\partial t} \amp = \frac{\partial Y}{\partial z} - \frac{\partial Z}{\partial y}\,,</mrow>
                     <mrow>\frac{1}{V}\,\frac{\partial Y}{\partial t} \amp = \frac{\partial L}{\partial z} - \frac{\partial N}{\partial x}\,, \amp \frac{1}{V}\,\frac{\partial M}{\partial t} \amp = \frac{\partial Z}{\partial x} - \frac{\partial X}{\partial z}\,,</mrow>
@@ -501,18 +500,17 @@
             </p>
             <p>
                 <!-- page 909 (PDF 133) -->
-                Bildet man nun die Umkehrung dieses Gleichungssystems, erstens durch Auflösen der soeben erhaltenen Gleichungen, zweitens durch Anwendung der Gleichungen auf die inverse Transformation (von <m>k</m> auf <m>K</m>), welche durch die Geschwindigkeit <m>-v</m> charakterisiert ist, so folgt, indem man berücksichtigt, daß die beiden so erhaltenen Gleichungssysteme identisch sein müssen:
-                <!-- As printed: φ in these three displays, where the factor introduced on page 908 is ψ (zoomed: the open looped φ). -->
+                Bildet man nun die Umkehrung dieses Gleichungssystems, erstens durch Auflösen der soeben erhaltenen Gleichungen, zweitens durch Anwendung der Gleichungen auf die inverse Transformation (von <m>k</m> auf <m>K</m>), welche durch die Geschwindigkeit <m>-v</m> charakterisiert ist, so folgt, indem man berücksichtigt, daß die beiden so erhaltenen Gleichungssysteme identisch sein müssen:<fn xml:id="einstein-1905-corrected-3">The original prints <m>\varphi</m>, an apparent misprint. The factor introduced above is <m>\psi(v)</m>.</fn>
                 <md>
-                    \varphi(v)\cdot\varphi(-v) = 1\,.
+                    \psi(v)\cdot\psi(-v) = 1\,.
                 </md>
-                Ferner folgt aus Symmetriegründen<!-- Original: footnote 1, page 909 --><fn xml:id="einstein-1905-fn-symmetry">Ist z. B. <m>X = Y = Z = L = M = 0</m> und <m>N \neq 0</m>, so ist aus Symmetriegründen klar, daß bei Zeichenwechsel von <m>v</m> ohne Änderung des numerischen Wertes auch <m>Y'</m> sein Vorzeichen ändern muß, ohne seinen numerischen Wert zu ändern.<!-- The page prints the old not-equal sign, = with a vertical stroke; written \neq. --></fn>
+                Ferner folgt aus Symmetriegründen<!-- Original: footnote 1, page 909 --><fn xml:id="einstein-1905-fn-symmetry">Ist z. B. <m>X = Y = Z = L = M = 0</m> und <m>N \neq 0</m>, so ist aus Symmetriegründen klar, daß bei Zeichenwechsel von <m>v</m> ohne Änderung des numerischen Wertes auch <m>Y'</m> sein Vorzeichen ändern muß, ohne seinen numerischen Wert zu ändern.<!-- The page prints the old not-equal sign, = with a vertical stroke; written \neq. --></fn><fn xml:id="einstein-1905-corrected-4">The original prints <m>\varphi</m>, an apparent misprint. The factor introduced above is <m>\psi(v)</m>.</fn>
                 <md>
-                    \varphi(v) = \varphi(-v)\,;
+                    \psi(v) = \psi(-v)\,;
                 </md>
-                es ist also
+                es ist also<fn xml:id="einstein-1905-corrected-5">The original prints <m>\varphi</m>, an apparent misprint. The factor introduced above is <m>\psi(v)</m>.</fn>
                 <md>
-                    \varphi(v) = 1\,,
+                    \psi(v) = 1\,,
                 </md>
                 und unsere Gleichungen nehmen die Form an:
                 <md>
@@ -665,13 +663,12 @@
                     <mrow>\cos\varphi'' \amp = -\cos\varphi'\,,</mrow>
                     <mrow>\nu'' \amp = \nu'\,.</mrow>
                 </md>
-                Endlich erhält man durch Rücktransformieren aufs ruhende System <m>K</m> für das reflektierte Licht:
+                Endlich erhält man durch Rücktransformieren aufs ruhende System <m>K</m> für das reflektierte Licht:<fn xml:id="einstein-1905-corrected-6">The original prints <m>\left(1 - \frac{v}{V}\right)^2</m>, an apparent misprint. The product of the two factors has this denominator, as in the line for <m>A'''</m>.</fn>
                 <!-- page 915 (PDF 139) -->
                 <md>
                     <mrow>A''' \amp = A''\,\frac{1 + \frac{v}{V}\cos\varphi''}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} = A\,\frac{1 - 2\,\frac{v}{V}\cos\varphi + \left(\frac{v}{V}\right)^2}{1 - \left(\frac{v}{V}\right)^2}\,,</mrow>
                     <mrow>\cos\varphi''' \amp = \frac{\cos\varphi'' + \frac{v}{V}}{1 + \frac{v}{V}\cos\varphi''} = -\frac{\left(1 + \left(\frac{v}{V}\right)^2\right)\cos\varphi - 2\,\frac{v}{V}}{1 - 2\,\frac{v}{V}\cos\varphi + \left(\frac{v}{V}\right)^2}\,,</mrow>
-                    <!-- As printed: the last denominator is (1 - v/V)^2, not 1 - (v/V)^2 as in the line for A'''. -->
-                    <mrow>\nu''' \amp = \nu''\,\frac{1 + \frac{v}{V}\cos\varphi''}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} = \nu\,\frac{1 - 2\,\frac{v}{V}\cos\varphi + \left(\frac{v}{V}\right)^2}{\left(1 - \frac{v}{V}\right)^2}\,.</mrow>
+                    <mrow>\nu''' \amp = \nu''\,\frac{1 + \frac{v}{V}\cos\varphi''}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} = \nu\,\frac{1 - 2\,\frac{v}{V}\cos\varphi + \left(\frac{v}{V}\right)^2}{1 - \left(\frac{v}{V}\right)^2}\,.</mrow>
                 </md>
             </p>
             <p>
@@ -708,12 +705,11 @@
                 die <m>4\pi</m>-fache Dichte der Elektrizität und (<m>u_x, u_y, u_z</m>) den Geschwindigkeitsvektor der Elektrizität bedeutet. Denkt man sich die elektrischen Massen unveränderlich an kleine, starre Körper (Ionen, Elektronen) gebunden, so sind diese Gleichungen die elektromagnetische Grundlage der Lorentzschen Elektrodynamik und Optik bewegter Körper.
             </p>
             <p>
-                Transformiert man diese Gleichungen, welche im System <m>K</m> gelten mögen, mit Hilfe der Transformationsgleichungen von <xref ref="einstein-1905-sec-3" text="custom">§ 3</xref> und <xref ref="einstein-1905-sec-6" text="custom">§ 6</xref> auf das System <m>k</m>, so erhält man die Gleichungen:
-                <!-- As printed: the right-hand column has no factor 1/V (zoomed). -->
+                Transformiert man diese Gleichungen, welche im System <m>K</m> gelten mögen, mit Hilfe der Transformationsgleichungen von <xref ref="einstein-1905-sec-3" text="custom">§ 3</xref> und <xref ref="einstein-1905-sec-6" text="custom">§ 6</xref> auf das System <m>k</m>, so erhält man die Gleichungen:<fn xml:id="einstein-1905-corrected-7">The original prints the three equations at the right without the factor <m>\frac{1}{V}</m>, an apparent misprint. The equations in the system <m>K</m> have it.</fn>
                 <md>
-                    <mrow>\frac{1}{V}\left\{u_\xi\rho' + \frac{\partial X'}{\partial\tau}\right\} \amp = \frac{\partial N'}{\partial\eta} - \frac{\partial M'}{\partial\zeta}\,, \amp \frac{\partial L'}{\partial\tau} \amp = \frac{\partial Y'}{\partial\zeta} - \frac{\partial Z'}{\partial\eta}\,,</mrow>
-                    <mrow>\frac{1}{V}\left\{u_\eta\rho' + \frac{\partial Y'}{\partial\tau}\right\} \amp = \frac{\partial L'}{\partial\zeta} - \frac{\partial N'}{\partial\xi}\,, \amp \frac{\partial M'}{\partial\tau} \amp = \frac{\partial Z'}{\partial\xi} - \frac{\partial X'}{\partial\zeta}\,,</mrow>
-                    <mrow>\frac{1}{V}\left\{u_\zeta\rho' + \frac{\partial Z'}{\partial\tau}\right\} \amp = \frac{\partial M'}{\partial\xi} - \frac{\partial L'}{\partial\eta}\,, \amp \frac{\partial N'}{\partial\tau} \amp = \frac{\partial X'}{\partial\eta} - \frac{\partial Y'}{\partial\xi}\,,</mrow>
+                    <mrow>\frac{1}{V}\left\{u_\xi\rho' + \frac{\partial X'}{\partial\tau}\right\} \amp = \frac{\partial N'}{\partial\eta} - \frac{\partial M'}{\partial\zeta}\,, \amp \frac{1}{V}\,\frac{\partial L'}{\partial\tau} \amp = \frac{\partial Y'}{\partial\zeta} - \frac{\partial Z'}{\partial\eta}\,,</mrow>
+                    <mrow>\frac{1}{V}\left\{u_\eta\rho' + \frac{\partial Y'}{\partial\tau}\right\} \amp = \frac{\partial L'}{\partial\zeta} - \frac{\partial N'}{\partial\xi}\,, \amp \frac{1}{V}\,\frac{\partial M'}{\partial\tau} \amp = \frac{\partial Z'}{\partial\xi} - \frac{\partial X'}{\partial\zeta}\,,</mrow>
+                    <mrow>\frac{1}{V}\left\{u_\zeta\rho' + \frac{\partial Z'}{\partial\tau}\right\} \amp = \frac{\partial M'}{\partial\xi} - \frac{\partial L'}{\partial\eta}\,, \amp \frac{1}{V}\,\frac{\partial N'}{\partial\tau} \amp = \frac{\partial X'}{\partial\eta} - \frac{\partial Y'}{\partial\xi}\,,</mrow>
                 </md>
                 wobei
                 <md>
@@ -748,7 +744,7 @@
                 Es besitze nun zweitens das Elektron in einer gewissen Zeitepoche die Geschwindigkeit <m>v</m>. Wir suchen das Gesetz, nach welchem sich das Elektron im unmittelbar darauf folgenden Zeitteilchen bewegt.
             </p>
             <p>
-                Ohne die Allgemeinheit der Betrachtung zu beeinflussen, können und wollen wir annehmen, daß das Elektron in dem Momente, wo wir es ins Auge fassen, sich im Koordinaten<!-- page 918 (PDF 142) -->sprung<!-- As printed: "Koordinaten-" at the foot of page 917, "sprung" at the head of 918; Koordinatenursprung is meant. --> befinde und sich längs der <m>X</m>-Achse des Systems <m>K</m> mit der Geschwindigkeit <m>v</m> bewege. Es ist dann einleuchtend, daß das Elektron im genannten Momente (<m>t = 0</m>) relativ zu einem längs der <m>X</m>-Achse mit der konstanten Geschwindigkeit <m>v</m> parallelbewegten Koordinatensystem <m>k</m> ruht.
+                Ohne die Allgemeinheit der Betrachtung zu beeinflussen, können und wollen wir annehmen, daß das Elektron in dem Momente, wo wir es ins Auge fassen, sich im Koordinaten<!-- page 918 (PDF 142) -->ursprung befinde<fn xml:id="einstein-1905-corrected-8">The original prints <q>Koordinatensprung</q>, an apparent typo.</fn> und sich längs der <m>X</m>-Achse des Systems <m>K</m> mit der Geschwindigkeit <m>v</m> bewege. Es ist dann einleuchtend, daß das Elektron im genannten Momente (<m>t = 0</m>) relativ zu einem längs der <m>X</m>-Achse mit der konstanten Geschwindigkeit <m>v</m> parallelbewegten Koordinatensystem <m>k</m> ruht.
             </p>
             <p>
                 Aus der oben gemachten Voraussetzung in Verbindung mit dem Relativitätsprinzip ist klar, daß sich das Elektron in der unmittelbar folgenden Zeit (für kleine Werte von <m>t</m>) vom System <m>k</m> aus betrachtet nach den Gleichungen bewegt:
@@ -806,10 +802,9 @@
             <p>
                 Wir bestimmen die kinetische Energie des Elektrons. Bewegt sich ein Elektron vom Koordinatenursprung des Systems <m>K</m> aus mit der Anfangsgeschwindigkeit 0 beständig auf der
                 <!-- page 920 (PDF 144) -->
-                <m>X</m>-Achse unter der Wirkung einer elektrostatischen Kraft <m>X</m>, so ist klar, daß die dem elektrostatischen Felde entzogene Energie den Wert <m>\int\varepsilon X\,dx</m> hat. Da das Elektron langsam beschleunigt sein soll und infolgedessen keine Energie in Form von Strahlung abgeben möge, so muß die dem elektrostatischen Felde entzogene Energie gleich der Bewegungsenergie <m>W</m> des Elektrons gesetzt werden. Man erhält daher, indem man beachtet, daß während des ganzen betrachteten Bewegungsvorganges die erste der Gleichungen <xref ref="einstein-1905-eq-A" text="custom">(A)</xref> gilt:
-                <!-- As printed: no factor μ before the second integral. Its upper limit is a worn mark, read v. -->
+                <m>X</m>-Achse unter der Wirkung einer elektrostatischen Kraft <m>X</m>, so ist klar, daß die dem elektrostatischen Felde entzogene Energie den Wert <m>\int\varepsilon X\,dx</m> hat. Da das Elektron langsam beschleunigt sein soll und infolgedessen keine Energie in Form von Strahlung abgeben möge, so muß die dem elektrostatischen Felde entzogene Energie gleich der Bewegungsenergie <m>W</m> des Elektrons gesetzt werden. Man erhält daher, indem man beachtet, daß während des ganzen betrachteten Bewegungsvorganges die erste der Gleichungen <xref ref="einstein-1905-eq-A" text="custom">(A)</xref> gilt:<fn xml:id="einstein-1905-corrected-9">The original prints the second integral without the factor <m>\mu</m>, an apparent misprint. The result has it.</fn>
                 <md>
-                    W = \int\varepsilon X\,dx = \int_0^v\beta^3 v\,dv = \mu V^2\left\{\frac{1}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} - 1\right\}.
+                    W = \int\varepsilon X\,dx = \mu\int_0^v\beta^3 v\,dv = \mu V^2\left\{\frac{1}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} - 1\right\}.
                 </md>
             </p>
             <p>

@@ -7,4 +7,14 @@ decisions:
     verdict: rejected
     cause: settled
     note: "A repeated footnote mark pointing back to the same footnote 1) is a doubled footnote mark, which the standing rules settle: the footnote is set once, at its first mark, and the second mark is recorded in a comment, as the file already does."
+  - pdf_page: 236
+    where: 'p. 1012'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'w_w \cdot \varphi_w'
+    corrected: 'm_w \cdot \varphi_w'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one finding (a repeated footnote mark 1) on PDF 236) is settled by the standing rule for doubled footnote marks and was rejected; the transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

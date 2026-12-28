@@ -15,4 +15,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "Zoomed, the heading reads 'gesetzt' (the bold face's z before the final t). The OCR's 'gesetst' is OCR damage, and the sense is the same either way."
+  - pdf_page: 162
+    where: 'p. 938'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Qnarz'
+    corrected: 'Quarz'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two findings. The § e heading word 'gesetzt' already matches the page (rejected). The archive's 400-dpi photograph shows row 12 of Tabelle 3 as 13,1, not 18,1. The entry is corrected and its reader note (READING 1) is removed."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
