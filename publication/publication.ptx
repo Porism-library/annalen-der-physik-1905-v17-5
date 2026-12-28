@@ -17,6 +17,10 @@
         <footnotes level="0"/>
     </numbering>
     <html>
+        <!-- The web edition's theme and colours, chosen per journal in the catalog (scripts/book-themes.mjs). -->
+        <css theme="boulder" primary-color="#513018" primary-color-dark="#b89c80"/>
+        <!-- The sidebar opens only the article being read, not the sections of every article. -->
+        <tableofcontents focused="yes"/>
         <!-- Open the site at the list of articles, not at the title page. -->
         <index-page ref="book-annalen-der-physik-1905-v17-5"/>
         <!-- A link at the foot of every page; xsl/porism-html.xsl adds the page and its entry to it. -->
