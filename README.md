@@ -1,4 +1,4 @@
-# Annalen der Physik, Vierte Folge, Band 17, Heft 5
+# Annalen der Physik, Fourth Series, Volume 17, Number 5
 
 1905
 
