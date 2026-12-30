@@ -413,7 +413,7 @@
                     <mrow>U^2 \amp = \left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2,</mrow>
                     <mrow>w^2 \amp = w_\xi^2 + w_\eta^2</mrow>
                 </md>
-                und<fn xml:id="einstein-1905-corrected-1">The original prints <m>w_y/w_x</m>, an apparent misprint. These are the components named in the equations before.</fn>
+                und<fn xml:id="einstein-1905-corrected-1">The original prints <m>w_y/w_x</m>, an apparent misprint for <m>w_\eta/w_\xi</m>. These are the components named in the equations before.</fn>
                 <md>
                     \alpha = \operatorname{arctg}\frac{w_\eta}{w_\xi}\,;
                 </md>
@@ -458,7 +458,7 @@
         <subsection xml:id="einstein-1905-sec-6">
             <title>Transformation der Maxwell-Hertzschen Gleichungen für den leeren Raum. Über die Natur der bei Bewegung in einem Magnetfeld auftretenden elektromotorischen Kräfte</title>
             <p>
-                Die Maxwell-Hertzschen Gleichungen für den leeren Raum mögen gültig sein für das ruhende System <m>K</m><fn xml:id="einstein-1905-corrected-2">The original prints <q>Eektrodynamischer</q> in the heading of this part, an apparent typo.</fn>, so daß gelten möge:
+                Die Maxwell-Hertzschen Gleichungen für den leeren Raum mögen gültig sein für das ruhende System <m>K</m><fn xml:id="einstein-1905-corrected-2">The original prints <q>Eektrodynamischer</q> in the heading of this part, an apparent typo for <q>Elektrodynamischer</q>.</fn>, so daß gelten möge:
                 <md>
                     <mrow>\frac{1}{V}\,\frac{\partial X}{\partial t} \amp = \frac{\partial N}{\partial y} - \frac{\partial M}{\partial z}\,, \amp \frac{1}{V}\,\frac{\partial L}{\partial t} \amp = \frac{\partial Y}{\partial z} - \frac{\partial Z}{\partial y}\,,</mrow>
                     <mrow>\frac{1}{V}\,\frac{\partial Y}{\partial t} \amp = \frac{\partial L}{\partial z} - \frac{\partial N}{\partial x}\,, \amp \frac{1}{V}\,\frac{\partial M}{\partial t} \amp = \frac{\partial Z}{\partial x} - \frac{\partial X}{\partial z}\,,</mrow>
@@ -500,15 +500,15 @@
             </p>
             <p>
                 <!-- page 909 (PDF 133) -->
-                Bildet man nun die Umkehrung dieses Gleichungssystems, erstens durch Auflösen der soeben erhaltenen Gleichungen, zweitens durch Anwendung der Gleichungen auf die inverse Transformation (von <m>k</m> auf <m>K</m>), welche durch die Geschwindigkeit <m>-v</m> charakterisiert ist, so folgt, indem man berücksichtigt, daß die beiden so erhaltenen Gleichungssysteme identisch sein müssen:<fn xml:id="einstein-1905-corrected-3">The original prints <m>\varphi</m>, an apparent misprint. The factor introduced above is <m>\psi(v)</m>.</fn>
+                Bildet man nun die Umkehrung dieses Gleichungssystems, erstens durch Auflösen der soeben erhaltenen Gleichungen, zweitens durch Anwendung der Gleichungen auf die inverse Transformation (von <m>k</m> auf <m>K</m>), welche durch die Geschwindigkeit <m>-v</m> charakterisiert ist, so folgt, indem man berücksichtigt, daß die beiden so erhaltenen Gleichungssysteme identisch sein müssen:<fn xml:id="einstein-1905-corrected-3">The original prints <m>\varphi</m>, an apparent misprint for <m>\psi</m>. The factor introduced above is <m>\psi(v)</m>.</fn>
                 <md>
                     \psi(v)\cdot\psi(-v) = 1\,.
                 </md>
-                Ferner folgt aus Symmetriegründen<!-- Original: footnote 1, page 909 --><fn xml:id="einstein-1905-fn-symmetry">Ist z. B. <m>X = Y = Z = L = M = 0</m> und <m>N \neq 0</m>, so ist aus Symmetriegründen klar, daß bei Zeichenwechsel von <m>v</m> ohne Änderung des numerischen Wertes auch <m>Y'</m> sein Vorzeichen ändern muß, ohne seinen numerischen Wert zu ändern.<!-- The page prints the old not-equal sign, = with a vertical stroke; written \neq. --></fn><fn xml:id="einstein-1905-corrected-4">The original prints <m>\varphi</m>, an apparent misprint. The factor introduced above is <m>\psi(v)</m>.</fn>
+                Ferner folgt aus Symmetriegründen<!-- Original: footnote 1, page 909 --><fn xml:id="einstein-1905-fn-symmetry">Ist z. B. <m>X = Y = Z = L = M = 0</m> und <m>N \neq 0</m>, so ist aus Symmetriegründen klar, daß bei Zeichenwechsel von <m>v</m> ohne Änderung des numerischen Wertes auch <m>Y'</m> sein Vorzeichen ändern muß, ohne seinen numerischen Wert zu ändern.<!-- The page prints the old not-equal sign, = with a vertical stroke; written \neq. --></fn><fn xml:id="einstein-1905-corrected-4">The original prints <m>\varphi</m>, an apparent misprint for <m>\psi</m>. The factor introduced above is <m>\psi(v)</m>.</fn>
                 <md>
                     \psi(v) = \psi(-v)\,;
                 </md>
-                es ist also<fn xml:id="einstein-1905-corrected-5">The original prints <m>\varphi</m>, an apparent misprint. The factor introduced above is <m>\psi(v)</m>.</fn>
+                es ist also<fn xml:id="einstein-1905-corrected-5">The original prints <m>\varphi</m>, an apparent misprint for <m>\psi</m>. The factor introduced above is <m>\psi(v)</m>.</fn>
                 <md>
                     \psi(v) = 1\,,
                 </md>
@@ -663,7 +663,7 @@
                     <mrow>\cos\varphi'' \amp = -\cos\varphi'\,,</mrow>
                     <mrow>\nu'' \amp = \nu'\,.</mrow>
                 </md>
-                Endlich erhält man durch Rücktransformieren aufs ruhende System <m>K</m> für das reflektierte Licht:<fn xml:id="einstein-1905-corrected-6">The original prints <m>\left(1 - \frac{v}{V}\right)^2</m>, an apparent misprint. The product of the two factors has this denominator, as in the line for <m>A'''</m>.</fn>
+                Endlich erhält man durch Rücktransformieren aufs ruhende System <m>K</m> für das reflektierte Licht:<fn xml:id="einstein-1905-corrected-6">The original prints <m>\left(1 - \frac{v}{V}\right)^2</m>, an apparent misprint for <m>1 - \left(\frac{v}{V}\right)^2</m>. The product of the two factors has this denominator, as in the line for <m>A'''</m>.</fn>
                 <!-- page 915 (PDF 139) -->
                 <md>
                     <mrow>A''' \amp = A''\,\frac{1 + \frac{v}{V}\cos\varphi''}{\sqrt{1 - \left(\frac{v}{V}\right)^2}} = A\,\frac{1 - 2\,\frac{v}{V}\cos\varphi + \left(\frac{v}{V}\right)^2}{1 - \left(\frac{v}{V}\right)^2}\,,</mrow>
@@ -744,7 +744,7 @@
                 Es besitze nun zweitens das Elektron in einer gewissen Zeitepoche die Geschwindigkeit <m>v</m>. Wir suchen das Gesetz, nach welchem sich das Elektron im unmittelbar darauf folgenden Zeitteilchen bewegt.
             </p>
             <p>
-                Ohne die Allgemeinheit der Betrachtung zu beeinflussen, können und wollen wir annehmen, daß das Elektron in dem Momente, wo wir es ins Auge fassen, sich im Koordinaten<!-- page 918 (PDF 142) -->ursprung befinde<fn xml:id="einstein-1905-corrected-8">The original prints <q>Koordinatensprung</q>, an apparent typo.</fn> und sich längs der <m>X</m>-Achse des Systems <m>K</m> mit der Geschwindigkeit <m>v</m> bewege. Es ist dann einleuchtend, daß das Elektron im genannten Momente (<m>t = 0</m>) relativ zu einem längs der <m>X</m>-Achse mit der konstanten Geschwindigkeit <m>v</m> parallelbewegten Koordinatensystem <m>k</m> ruht.
+                Ohne die Allgemeinheit der Betrachtung zu beeinflussen, können und wollen wir annehmen, daß das Elektron in dem Momente, wo wir es ins Auge fassen, sich im Koordinaten<!-- page 918 (PDF 142) -->ursprung befinde<fn xml:id="einstein-1905-corrected-8">The original prints <q>Koordinatensprung</q>, an apparent typo for <q>Koordinatenursprung</q>.</fn> und sich längs der <m>X</m>-Achse des Systems <m>K</m> mit der Geschwindigkeit <m>v</m> bewege. Es ist dann einleuchtend, daß das Elektron im genannten Momente (<m>t = 0</m>) relativ zu einem längs der <m>X</m>-Achse mit der konstanten Geschwindigkeit <m>v</m> parallelbewegten Koordinatensystem <m>k</m> ruht.
             </p>
             <p>
                 Aus der oben gemachten Voraussetzung in Verbindung mit dem Relativitätsprinzip ist klar, daß sich das Elektron in der unmittelbar folgenden Zeit (für kleine Werte von <m>t</m>) vom System <m>k</m> aus betrachtet nach den Gleichungen bewegt:
