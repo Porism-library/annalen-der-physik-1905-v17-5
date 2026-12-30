@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Transcribed from: Annalen der Physik, Vierte Folge, Band 17, Heft 5, Leipzig, Johann Ambrosius Barth, 1905. -->
+<!-- Transcribed from: Annalen der Physik, Fourth Series, Volume 17, Number 5, Leipzig, Johann Ambrosius Barth, 1905. -->
 <!-- Catalog record: books/annalen-der-physik-1905-v17-5.yml.  Scan: internet-archive sim_annalen-der-physik_1905_17_5. -->
 <!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
 <pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -19,7 +19,7 @@
     </docinfo>
 
     <book xml:id="book-annalen-der-physik-1905-v17-5">
-        <title>Annalen der Physik, Vierte Folge, Band 17, Heft 5</title>
+        <title>Annalen der Physik, Fourth Series, Volume 17, Number 5</title>
 
         <frontmatter>
             <!-- The authors and the colophon's text, kept up to date by the catalog. -->

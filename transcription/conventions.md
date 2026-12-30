@@ -1,4 +1,4 @@
-# Transcription conventions: Annalen der Physik, Vierte Folge, Band 17, Heft 5
+# Transcription conventions: Annalen der Physik, Fourth Series, Volume 17, Number 5
 
 One reading of every glyph for the whole book, so that entries transcribed separately agree.
 Started from the survey's glyph census; reviewers add rules and settle open ones here.
